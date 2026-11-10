@@ -1,0 +1,13 @@
+{
+  "name": "Real Value Portfolio Management & Marketing",
+  "short_name": "Real Value",
+  "description": "AMFI-registered mutual fund distributor in Bharuch, Gujarat (ARN 24454). SIP planning, FIRE strategy and goal-based portfolios.",
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#1a6645",
+  "background_color": "#FCFCFC",
+  "display": "standalone",
+  "start_url": "/"
+}
