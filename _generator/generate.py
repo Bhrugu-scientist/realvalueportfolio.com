@@ -244,9 +244,18 @@ an .answer "Short answer:" box, h2 sections with tables/lists, a .cta block, the
 
 Hard rules:
 - datePublished and dateModified = {TODAY}.
-- canonical/OG url = https://www.realvalueportfolio.com/blog/<slug>.html
-- Educational only. NEVER recommend specific fund names/AMCs as "buy this" — give
-  frameworks and the numbers to check. General principles are fine.
+- canonical/OG url = https://realvalueportfolio.com/blog/<slug>.html
+- Educational only. NEVER name a specific fund scheme or AMC — give frameworks
+  and the numbers to check. General principles are fine.
+- Real Value is a DISTRIBUTOR. Never call Real Value or Bhrugu an "advisor",
+  "adviser" or "advisory" (SEBI IA Reg. 3(3)). Use "AMFI-registered Mutual Fund
+  Distributor". Meta description ends "AMFI-registered MFD, ARN 24454."
+- Every article must contain at least one worked example in ₹ with the maths shown.
+  Label assumed rates/prices as "assumed" or "illustrative". Never invent a
+  statistic, survey, data point, price or quote and present it as fact; only state
+  official figures (tax rules, limits) you are certain of. No vague filler.
+- Where natural, use a Gujarat example (Bharuch, Ankleshwar, Dahej, Vadodara,
+  Surat, Ahmedabad; GIDC salaries, business families, NRI relatives abroad).
 - Always keep the exact .disc disclaimer text (market-risk + ARN 24454).
 - Indian context, INR, plain clear English. Genuinely useful, non-thin content
   (~700-1000 words). Link to 1-2 sibling articles by relative /blog/ path if natural.
@@ -308,25 +317,15 @@ def wire_in(art):
 
     (BLOG / f"{slug}.html").write_text(html, encoding="utf-8")
 
-    # Blog index card — prepend above the first category block (freshest on top)
-    idx = BLOG_INDEX.read_text(encoding="utf-8")
-    card = (
-        f'  <div class="cat">{art["category"]}</div>\n'
-        f'  <a class="post" href="/blog/{slug}.html">\n'
-        f'    <h3>{art["card_title"]}</h3>\n'
-        f'    <p>{art["card_blurb"]}</p>\n'
-        f'  </a>\n\n'
-    )
-    anchor = '  <div class="cat">'
-    if anchor in idx:
-        idx = idx.replace(anchor, card + anchor, 1)
-        BLOG_INDEX.write_text(idx, encoding="utf-8")
+    # Blog index is rebuilt from all articles (see build_index.py).
+    import build_index
+    build_index.build()
 
     # Sitemap entry
     sm = SITEMAP.read_text(encoding="utf-8")
     entry = (
         "  <url>\n"
-        f"    <loc>https://www.realvalueportfolio.com/blog/{slug}.html</loc>\n"
+        f"    <loc>https://realvalueportfolio.com/blog/{slug}.html</loc>\n"
         "    <changefreq>monthly</changefreq>\n"
         "    <priority>0.8</priority>\n"
         "  </url>\n"
@@ -339,6 +338,9 @@ def wire_in(art):
 
 def main():
     published = 0
+    if not next_titles(1):
+        print("CONTENT PLAN EMPTY: add '- [ ] Title' lines to blog/content-plan.md", file=sys.stderr)
+        sys.exit(1)
     for title in next_titles(COUNT * 3):  # headroom for skips
         if published >= COUNT:
             break

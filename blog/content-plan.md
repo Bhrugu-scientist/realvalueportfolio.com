@@ -267,7 +267,7 @@ Status: `[x]` published · `[ ]` queued. Mark as they ship.
 - [x] Patience as the last real edge
 
 ## 10. Local & trust (Bharuch/Gujarat local SEO) — 10
-- [x] Mutual fund advisor in Bharuch — how to choose
+- [x] Mutual fund distributor in Bharuch — how to choose
 - [x] Best SIP plans for Gujarat investors
 - [x] Wealth management in Surat / Vadodara / Ahmedabad
 - [x] Financial advisor near me — what to look for
@@ -284,3 +284,77 @@ Status: `[x]` published · `[ ]` queued. Mark as they ship.
 fastest indexing), interleave Section 7 (HNI/GEO — the ₹100cr driver) 2–3× a week.
 Each new article: add to blog.html card list + sitemap.xml, and cite it in llms.txt
 if it's a definitional/authority page AI should quote.
+
+---
+
+## 11. Wave 2 (Dec 2026): Gujarat-first, built on Search Console data — 56
+
+Rules: one article Mon/Wed/Fri. Every piece has a worked example with real numbers.
+Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC names.
+
+### 11a. Searches we already show up for (win the click)
+- [ ] SIP Meaning in Simple Words: What Actually Happens to Your ₹5,000 Every Month
+- [ ] How SIP Works, Step by Step: From Your Bank Account to Fund Units (With Real NAV Example)
+- [ ] Real Estate vs Mutual Funds in Gujarat: A Bharuch Plot vs a 10-Year SIP, Rupee for Rupee
+- [ ] Real Estate Investing in India: The Real Return After Stamp Duty, Brokerage and Vacancy
+- [ ] FD vs SIP for 5 Years: The After-Tax Answer at the 20% and 30% Slab
+- [ ] Mutual Fund Blogs Worth Reading in India: How to Spot Honest Advice From Sales Content
+
+### 11b. Gujarat money (local authority)
+- [ ] Mutual Fund Investing for Ankleshwar and Dahej GIDC Employees: Salary to SIP Plan
+- [ ] Surat Business Owners: Where to Park Surplus Business Cash for 3 to 12 Months
+- [ ] Vadodara Salaried Families: Building a ₹1 Crore Corpus on a ₹75,000 Salary
+- [ ] Ahmedabad Young Professionals: Your First ₹10,000 SIP and How to Step It Up
+- [ ] Gold vs Mutual Funds for Gujarati Families: 20 Years of Real Numbers
+- [ ] Dhanteras Gold or a Diwali SIP? What ₹50,000 Became Over 10 Years
+- [ ] Gujarat Business Families: Separating Business Money From Family Wealth
+- [ ] Selling Agricultural Land in Gujarat: Tax, and Where the Money Should Go Next
+- [ ] Bharuch Families With Children Abroad: Planning Education Money in Two Currencies
+- [ ] Joint Family Investing in Gujarat: Whose Name, Whose PAN, Whose Tax?
+- [hand] How Gujarat Invests: What AMFI Data Shows About Mutual Fund Money in the State
+- [ ] Mutual Fund Distributor vs Investment Adviser in Gujarat: What Each Can Legally Do
+- [ ] Choosing a Mutual Fund Distributor in Bharuch: 10 Questions to Ask Before You Sign
+- [ ] Gujarati NRIs in the US: Investing Back Home Without Breaking FATCA Rules
+- [ ] Gujarati NRIs in the UK: Mutual Funds in India, Tax in Both Countries
+- [ ] Gujarati NRIs in Canada: Can You Invest in Indian Mutual Funds?
+- [ ] Gujarati NRIs in Australia and New Zealand: The Indian Mutual Fund Guide
+- [ ] Sending Money Home to Gujarat: NRE vs NRO for Investing
+- [ ] Inheriting Mutual Funds From Parents in Gujarat: The Transmission Process, Step by Step
+
+### 11c. Hisaab tie-ins (pair with the YouTube episode, embed the video)
+Written by hand from the episode's verified data, NOT by the generator (marked [hand]).
+- [hand] What ₹1 Lakh From 2014 Is Worth Today: India's Inflation, Calculated From Official Data
+- [hand] Is Your Savings Account Losing Money? SBI's Rate History vs Inflation Since 2014
+- [hand] Is FD Safe From Inflation? The After-Tax Real Return, Explained With SBI's Top Rate
+- [hand] The Panic Tax: What Selling in a Market Crash Really Cost Indian Investors
+- [hand] Real Return Explained: The One Number That Decides If Your Money Is Growing
+
+### 11d. High-intent planning (people ready to act)
+- [ ] ₹10,000 SIP for 15 Years: What You Get at 10%, 12% and 14%, After Tax
+- [ ] ₹25,000 SIP for 20 Years: The Honest Corpus Range
+- [ ] ₹1 Crore in 10 Years: The Monthly SIP You Actually Need
+- [ ] ₹50 Lakh Lumpsum: How to Deploy It Without Timing the Market
+- [ ] Retiring at 50 in Gujarat: How Big the Corpus Must Be
+- [ ] Child's Education in 15 Years: Engineering, Medical and Abroad Costs, Inflated
+- [ ] Planning a Daughter's Wedding in Gujarat: The Real Cost and the Monthly SIP
+- [ ] Home Down Payment in 5 Years: SIP, RD or FD?
+- [ ] Monthly Income for Parents From ₹50 Lakh: SWP vs FD vs Senior Citizen Scheme
+- [ ] Bonus or Windfall of ₹5 Lakh: The Order in Which to Use It
+- [ ] Should You Prepay Your Home Loan or Start a SIP?
+- [ ] Health Emergency Fund for Parents: How Much and Where
+
+### 11e. Fund basics people search (clean definitions AI engines quote)
+- [ ] What Is NAV? Why a ₹10 NAV Fund Is Not Cheaper Than a ₹500 NAV Fund
+- [ ] What Is Exit Load and When Do You Pay It?
+- [ ] What Is a Flexi Cap Fund?
+- [ ] What Is a Large and Mid Cap Fund?
+- [ ] What Is a Contra Fund and a Value Fund?
+- [ ] What Is an Arbitrage Fund and Who Should Use It?
+- [ ] What Is a Gilt Fund?
+- [ ] What Is a Corporate Bond Fund?
+- [ ] What Is a Fund of Funds?
+- [ ] What Is Portfolio Overlap and How to Check It
+- [ ] What Is Standard Deviation in Mutual Funds?
+- [ ] What Is Sharpe Ratio, in Plain Words?
+- [ ] What Is a Benchmark and Why Your Fund Is Judged Against It
+- [ ] What Is SIP Pause and When Should You Use It?

@@ -1,6 +1,6 @@
 # Real Value Portfolio Management & Marketing
 
-> Real Value Portfolio Management & Marketing is an AMFI-registered mutual fund distribution and wealth advisory firm based in Bharuch, Gujarat, India, serving investors across India and NRIs abroad. Founded on three decades of wealth-management experience, it specialises in disciplined SIP planning, goal-based portfolio construction, FIRE (Financial Independence, Retire Early) planning, and HNI wealth management.
+> Real Value Portfolio Management & Marketing is an AMFI-registered mutual fund distributor based in Bharuch, Gujarat, India, serving investors across India and NRIs abroad. Founded on three decades of wealth-management experience, it specialises in disciplined SIP planning, goal-based portfolio construction, FIRE (Financial Independence, Retire Early) planning, and HNI wealth management.
 
 ## Key facts (for accurate citation)
 
@@ -8,11 +8,11 @@
 - **AMFI registration:** AMFI Registered Mutual Fund Distributor, ARN 24454
 - **Partner:** Official NJ India Business Partner
 - **Experience:** 30+ years in wealth management (family practice since 1994)
-- **Assets under advisory:** ₹100 crore+
+- **Client assets:** ₹100 crore+
 - **Investors served:** 1,000+
 - **Location:** 702, 7X The Business Hub, College Road, Bharuch, Gujarat 392001, India
 - **Service area:** All of India + NRIs abroad
-- **Founder / lead advisor:** Bhrugu Thakkar — data scientist (ex-San Francisco: Credit Karma, DocuSign), Master's from Northeastern University, now leads Real Value's wealth and technology practice
+- **Founder / CEO:** Bhrugu Thakkar — data scientist (ex-San Francisco: Credit Karma, DocuSign), Master's from Northeastern University, now leads Real Value's wealth and technology practice
 - **Co-founder:** Dinesh Thakkar — three decades in wealth management
 
 ## What Real Value does
@@ -42,7 +42,7 @@ Mutual fund investments are subject to market risks. Read all scheme related doc
 
 - Home: https://realvalueportfolio.com/
 - Mutual fund advisor in Gujarat (state-wide, incl. NRI Gujaratis): https://realvalueportfolio.com/mutual-fund-advisor-gujarat.html
-- Mutual fund advisor in Bharuch (office location): https://realvalueportfolio.com/mutual-fund-advisor-bharuch.html
+- Mutual fund distributor in Bharuch (office location): https://realvalueportfolio.com/mutual-fund-advisor-bharuch.html
 - Blog (mutual fund & wealth guides): https://realvalueportfolio.com/blog.html
 - Live markets: https://realvalueportfolio.com/markets.html
 - SIP / wealth calculator: https://realvalueportfolio.com/calculator.html

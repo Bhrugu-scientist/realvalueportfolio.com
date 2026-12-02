@@ -397,7 +397,7 @@ footer{background:#0e0e0e;color:rgba(255,255,255,.3);padding:72px 6% 28px;}
   <div class="fg">
     <div class="fbrand">
       <span class="fbn">Real <em>Value</em></span>
-      <p>India's most results-driven mutual fund advisory. We build portfolios engineered to outperform — for 1,000+ investors, ₹90Cr+ AUM, since 1994.</p>
+      <p>Bharuch's mutual fund distributor since 1994. We build portfolios engineered to outperform — for 1,000+ investors, ₹90Cr+ AUM, since 1994.</p>
       <div class="famfi">AMFI Registered Mutual Fund Distributor · ARN 24454<br>GSTN 24ABFPT8225J1ZD · NJ India Business Partner<br>Mutual fund investments are subject to market risks.</div>
     </div>
     <nav class="fcol" aria-label="Tools"><h5>Tools</h5><a href="check.html">Portfolio Check</a><a href="calculator.html">SIP Calculator</a><a href="markets.html">Market Watch</a></nav>
@@ -682,7 +682,7 @@ function scoreQuiz(){
   if(timeline>=2){score+=15;}
   if(timeline===0||timeline===1){score-=10;insights.push({type:'warn',title:'Short timeline needs careful allocation',body:'Money needed in under 3 years should not be in equity funds. A market correction right before you need the money can set you back significantly.'});}
   if(amt>=3){score+=10;}
-  insights.push({type:score>=60?'good':'warn',title:'What a free review will tell you',body:'Our advisors will look at your exact situation — age, goals, timeline, and savings — and give you a specific action plan. No generic advice.'});
+  insights.push({type:score>=60?'good':'warn',title:'What a free review will tell you',body:'We will look at your exact situation — age, goals, timeline, and savings — and give you a specific action plan. No generic advice.'});
   score=Math.max(20,Math.min(85,score));
   var title=score>=65?'You\'re on the right track — but there\'s room to optimise':score>=45?'You have potential, but your money may not be working hard enough':'There are significant gaps to address';
   var body='Based on your answers, here\'s what we see: '+savLabel+', '+amtLabel+' saved, goal in '+timeLabel+'.';
@@ -1054,7 +1054,7 @@ function buildAnalysis(rawFunds){
   if(topOverlap&&topOverlap.pct>=60) insights.push({type:'warn',title:topOverlap.pct+'% overlap between your top funds',body:topOverlap.a+' and '+topOverlap.b+' share '+topOverlap.pct+'% of their top stocks. You\'re paying two expense ratios for what is effectively one fund.'});
   if(lcCount>=3) insights.push({type:'warn',title:'You have '+lcCount+' large cap funds doing the same job',body:'Large cap funds all hold Nifty 50 stocks. Holding 3+ of them means you\'re paying 3× the fees for 1× the returns. Keep one — ideally a low-cost index fund.'});
   if(annualCost>0) insights.push({type:annualCost>50000?'bad':'warn',title:'Your portfolio costs '+fmtINR(annualCost)+' per year in fees',body:'This is your annual expense drag. It comes directly out of your returns every year, regardless of market performance. Over 10 years at 12% growth, this compounds to a significant loss.'});
-  if(!insights.length) insights.push({type:'good',title:'Portfolio looks reasonably structured',body:'No major red flags found. A detailed review with our advisors can identify fine-tuning opportunities for your specific goals.'});
+  if(!insights.length) insights.push({type:'good',title:'Portfolio looks reasonably structured',body:'No major red flags found. A detailed review with our team can identify fine-tuning opportunities for your specific goals.'});
   // Stats
   var stats=[
     {label:'Total Value',value:total?fmtINR(total):'—'},

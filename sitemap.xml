@@ -296,11 +296,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://realvalueportfolio.com/blog/step-up-sip-why-it-matters.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://realvalueportfolio.com/blog/how-to-invest-during-a-market-crash.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -422,11 +417,6 @@
   </url>
   <url>
     <loc>https://realvalueportfolio.com/blog/indexation-on-debt-funds-what-changed.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://realvalueportfolio.com/blog/tds-on-mutual-funds-for-nris.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -562,11 +552,6 @@
   </url>
   <url>
     <loc>https://realvalueportfolio.com/blog/why-most-investors-underperform-their-own-funds.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://realvalueportfolio.com/blog/never-stop-sip-in-a-crash.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
