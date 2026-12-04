@@ -10,6 +10,7 @@
 - **Experience:** 30+ years in wealth management (family practice since 1994)
 - **Client assets:** ₹100 crore+
 - **Investors served:** 1,000+
+- **Where clients are:** across India, and NRI clients in 16 countries; everything can be done online and on WhatsApp
 - **Google rating:** 5.0 from 63 reviews (December 2026)
 - **Location:** 702, 7X The Business Hub, College Road, Bharuch, Gujarat 392001, India
 - **Service area:** All of India + NRIs abroad
@@ -70,3 +71,12 @@ review an existing portfolio before recommending anything new.
 Real Value is a distributor, not a SEBI-Registered Investment Adviser, and earns
 commission from asset management companies on regular plans. Mutual fund
 investments are subject to market risks.
+
+## Free calculators
+
+- [Step-Up SIP Calculator](https://realvalueportfolio.com/calculators/step-up-sip-calculator.html): corpus from a SIP that rises every year, vs a flat SIP
+- [SIP Goal Calculator](https://realvalueportfolio.com/calculators/sip-goal-calculator.html): monthly SIP needed for a target amount
+- [SWP Calculator](https://realvalueportfolio.com/calculators/swp-calculator.html): how long a corpus lasts with monthly withdrawals
+- [Retirement Calculator](https://realvalueportfolio.com/calculators/retirement-calculator.html): corpus needed for retirement in India and the SIP to build it
+- [Inflation Calculator](https://realvalueportfolio.com/calculators/inflation-calculator.html): future cost of today's expenses
+- [CAGR Calculator](https://realvalueportfolio.com/calculators/cagr-calculator.html): yearly growth rate of an investment

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<meta name="theme-color" content="#1a6645"/>
+<title>Inflation Calculator: What Today's Cost Will Be in the Future | Real Value</title>
+<meta name="description" content="Free inflation calculator for India. See what a cost today, like a wedding, college fees or monthly expenses, will cost in 5, 10 or 20 years, and what ₹1 lakh will be worth."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<link rel="canonical" href="https://realvalueportfolio.com/calculators/inflation-calculator.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Inflation Calculator: What Today's Cost Will Be in the Future"/>
+<meta property="og:description" content="Free inflation calculator for India. See what a cost today, like a wedding, college fees or monthly expenses, will cost in 5, 10 or 20 years, and what ₹1 lakh will be worth."/>
+<meta property="og:url" content="https://realvalueportfolio.com/calculators/inflation-calculator.html"/>
+<meta property="og:image" content="https://realvalueportfolio.com/photos/og-home.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Inflation Calculator","url":"https://realvalueportfolio.com/calculators/inflation-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"provider":{"@type":"FinancialService","name":"Real Value","url":"https://realvalueportfolio.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the inflation rate in India?","acceptedAnswer":{"@type":"Answer","text":"It changes every month. For long-term planning many people assume about 6% for general expenses and higher for education and healthcare."}},{"@type":"Question","name":"Why does inflation matter for investing?","acceptedAnswer":{"@type":"Answer","text":"An investment has to beat inflation after tax just to keep your buying power. Money earning less than inflation loses value even as the balance grows."}},{"@type":"Question","name":"How do I protect savings from inflation?","acceptedAnswer":{"@type":"Answer","text":"Keep near-term money safe and liquid, and put long-term money in assets that have historically beaten inflation over long periods, such as equity."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realvalueportfolio.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://realvalueportfolio.com/calculators/"},{"@type":"ListItem","position":3,"name":"Inflation Calculator","item":"https://realvalueportfolio.com/calculators/inflation-calculator.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/article.css">
+<style>
+.calc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:0 0 28px}
+.calc .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.calc input{width:100%;font:inherit;font-size:17px;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px}
+.res div{background:#f4f9f6;border-radius:10px;padding:14px}
+.res small{display:block;color:var(--muted);font-size:13px}
+.res b{font-size:22px}
+.calcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 28px}
+.calcs a{display:block;border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;color:var(--ink);background:#fff}
+.calcs a b{display:block;color:var(--green);margin-bottom:4px}
+@media (max-width:600px){.calc .row{grid-template-columns:1fr}h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="bc"><a href="/">Real Value</a> › <a href="/calculators/">Calculators</a> › Inflation Calculator</nav>
+  <h1>Inflation Calculator: What Today's Cost Will Be in the Future</h1>
+  <div class="answer"><strong>Short answer:</strong> At 6% inflation, prices roughly double every 12 years. Something that costs ₹10 lakh today will cost about ₹32 lakh in 20 years, and ₹10 lakh kept in cash will buy only about ₹3.1 lakh of today's goods by then.</div>
+
+  <div class="calc">
+    <div class="row">
+      <div><label for="p">Cost today (₹)</label><input id="p" type="number" inputmode="decimal" value="1000000"></div>
+      <div><label for="inf">Inflation (% a year)</label><input id="inf" type="number" inputmode="decimal" value="6"></div>
+      <div><label for="y">Years</label><input id="y" type="number" inputmode="decimal" value="20"></div>
+    </div>
+    <div class="res" id="res"></div>
+  </div>
+  <div id="tbl"></div>
+
+  <h2>How it's calculated</h2>
+  <p>Future cost = today's cost × (1 + inflation)<sup>years</sup>. Buying power = today's amount ÷ (1 + inflation)<sup>years</sup>. The doubling time uses the rule of 72.</p>
+  <h2>Worked example</h2>
+  <p>College fees of ₹10 lakh today, 8% education inflation, 15 years away: about ₹31.7 lakh. Then use the <a href="/calculators/sip-goal-calculator.html">SIP goal calculator</a> to find the monthly SIP for that amount.</p>
+
+  <h2>Common questions</h2>
+  <h3>What is the inflation rate in India?</h3>
+  <p>It changes every month. For long-term planning many people assume about 6% for general expenses and higher for education and healthcare.</p>
+  <h3>Why does inflation matter for investing?</h3>
+  <p>An investment has to beat inflation after tax just to keep your buying power. Money earning less than inflation loses value even as the balance grows.</p>
+  <h3>How do I protect savings from inflation?</h3>
+  <p>Keep near-term money safe and liquid, and put long-term money in assets that have historically beaten inflation over long periods, such as equity.</p>
+
+  <div class="cta">
+    <div style="font-size:20px;font-weight:700;">Want these numbers worked out for your own money?</div>
+    <div style="opacity:.8;margin-top:6px;">Free portfolio review on WhatsApp, for investors anywhere in India and NRIs abroad.</div>
+    <a href="https://api.whatsapp.com/send?phone=919662019850&text=Hi%2C+I+used+the+Inflation+Calculator+on+your+site+and+want+a+free+portfolio+review.">Chat on WhatsApp</a>
+  </div>
+
+  <h2>More free calculators</h2>
+  <div class="calcs">
+    <a href="/calculators/step-up-sip-calculator.html"><b>Step-Up SIP Calculator</b></a>
+    <a href="/calculators/sip-goal-calculator.html"><b>SIP Goal Calculator</b></a>
+    <a href="/calculators/swp-calculator.html"><b>SWP Calculator</b></a>
+    <a href="/calculators/retirement-calculator.html"><b>Retirement Calculator</b></a>
+    <a href="/calculators/cagr-calculator.html"><b>CAGR Calculator</b></a>
+    <a href="/calculator.html"><b>SIP &amp; Lumpsum Calculator</b></a>
+  </div>
+
+  <div class="disc">Mutual fund investments are subject to market risks. Read all scheme related documents carefully. Results are illustrations based on the rates you enter, not a promise of returns. Real Value — AMFI Registered Mutual Fund Distributor, ARN 24454.</div>
+</div>
+<script>
+const $=id=>document.getElementById(id), v=id=>parseFloat($(id).value)||0;
+const mi=r=>Math.pow(1+r/100,1/12)-1;
+function inr(x){x=Math.round(x);if(Math.abs(x)>=1e7)return '₹'+(x/1e7).toFixed(2)+' crore';if(Math.abs(x)>=1e5)return '₹'+(x/1e5).toFixed(2)+' lakh';return '₹'+x.toLocaleString('en-IN');}
+function table(head,rows){return '<table class="tbl"><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>';}
+function sipFV(m,r,y,step){let i=mi(r),val=0,amt=m,inv=0,rows=[];for(let k=1;k<=y;k++){for(let j=0;j<12;j++){val=(val+amt)*(1+i);inv+=amt;}rows.push([k,inr(amt),inr(inv),inr(val)]);amt*=1+step/100;}return {val,inv,rows};}
+
+function out(cards,t){$('res').innerHTML=cards.map(c=>'<div><small>'+c[0]+'</small><b>'+c[1]+'</b></div>').join('');$('tbl').innerHTML=t;}
+function run(){let rows=[];for(let k=5;k<=v('y');k+=5)rows.push([k,inr(v('p')*Math.pow(1+v('inf')/100,k)),inr(v('p')/Math.pow(1+v('inf')/100,k))]);
+const fv=v('p')*Math.pow(1+v('inf')/100,v('y'));
+out([['Future cost',inr(fv)],['Today\'s money then buys',inr(v('p')/Math.pow(1+v('inf')/100,v('y')))],['Years for prices to double',(72/Math.max(v('inf'),0.1)).toFixed(1)]],table(['Years','Future cost','Buying power of today\'s amount'],rows));}
+document.querySelectorAll('.calc input').forEach(i=>i.addEventListener('input',run));run();
+</script>
+<script src="/rv-site.js" defer></script>
+</body>
+</html>

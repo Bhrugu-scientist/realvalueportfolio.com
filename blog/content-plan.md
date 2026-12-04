@@ -300,6 +300,39 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Surat Business Owners: Where to Park Surplus Business Cash for 3 to 12 Months
 - [x] Vadodara Salaried Families: Building a ₹1 Crore Corpus on a ₹75,000 Salary
 - [x] Ahmedabad Young Professionals: Your First ₹10,000 SIP and How to Step It Up
+- [ ] How to Invest ₹10 Lakh in India in 2026: A Plan by Time Horizon
+- [ ] How to Invest ₹50 Lakh Lumpsum Without Regretting the Timing
+- [ ] What to Do With ₹1 Crore: Safety, Income and Growth Buckets
+- [ ] Mutual Fund Returns in India: What Is a Realistic Return to Expect?
+- [ ] Can You Lose Money in a SIP? What History Shows and What Protects You
+- [ ] How Safe Are Mutual Funds in India? SEBI Rules, Custodians and Your Units
+- [ ] What Is NAV in Mutual Funds, and Why a Low NAV Is Not Cheap
+- [ ] Exit Load in Mutual Funds: What It Is and How to Avoid Paying It
+- [ ] Does the SIP Date Matter? 1st vs 15th vs 28th of the Month
+- [ ] How to Pause, Stop or Change a SIP Without Breaking Your Plan
+- [ ] How Many Mutual Funds Should You Hold? Fund Overlap Explained
+- [ ] Portfolio Management Services (PMS) vs Mutual Funds: Which Suits You?
+- [ ] Who Can Legally Give Investment Advice in India, and How to Check
+- [ ] Where to Invest Monthly on a ₹30,000 Salary
+- [ ] Where to Invest Monthly on a ₹1 Lakh Salary
+- [ ] Best Investment Options in India Compared: FD, PPF, NPS, Gold, Property, Mutual Funds
+- [ ] NPS vs Mutual Funds for Retirement: Lock-in, Tax and Flexibility
+- [ ] SIP vs RD: Same Monthly Habit, Very Different Results
+- [ ] Gold ETF vs Gold Mutual Fund vs Physical Gold
+- [ ] Where to Invest for 1 Year, 3 Years and 5 Years
+- [ ] Saving for a Home Down Payment in 5 Years: The Monthly Plan
+- [ ] Child Education Planning in India: Cost, Inflation and the SIP You Need
+- [ ] Investing for Senior Citizens: Monthly Income Without Taking Big Risks
+- [ ] Mutual Funds for Homemakers: Investing in Your Own Name
+- [ ] Mutual Funds for Doctors: Irregular Income, High Tax, Little Time
+- [ ] Mutual Funds for Government Employees: Beyond GPF and NPS
+- [ ] Retiring at 45 in India: How Much You Need and How to Get There
+- [ ] Switching Mutual Funds: When It Makes Sense and What Tax You Pay
+- [ ] How to Start a SIP Online, Step by Step (KYC to First Instalment)
+- [ ] Is It a Good Time to Invest in Mutual Funds? How to Think About It
+- [ ] How to Invest in Mutual Funds From the UAE and Gulf Countries
+- [ ] How to Invest in Indian Mutual Funds From Singapore
+- [ ] Mutual Fund Investing Online With a Distributor: How It Works From Any City
 - [ ] Gold vs Mutual Funds for Gujarati Families: 20 Years of Real Numbers
 - [ ] Gujarat Business Families: Separating Business Money From Family Wealth
 - [ ] Selling Agricultural Land in Gujarat: Tax, and Where the Money Should Go Next

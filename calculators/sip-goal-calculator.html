@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<meta name="theme-color" content="#1a6645"/>
+<title>SIP Goal Calculator: How Much SIP Do I Need for My Target? | Real Value</title>
+<meta name="description" content="How much SIP do you need for ₹1 crore, a house or your child's education? Enter the target, years and expected return to get the monthly SIP, with or without step-up."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<link rel="canonical" href="https://realvalueportfolio.com/calculators/sip-goal-calculator.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="SIP Goal Calculator: How Much SIP Do I Need for My Target?"/>
+<meta property="og:description" content="How much SIP do you need for ₹1 crore, a house or your child's education? Enter the target, years and expected return to get the monthly SIP, with or without step-up."/>
+<meta property="og:url" content="https://realvalueportfolio.com/calculators/sip-goal-calculator.html"/>
+<meta property="og:image" content="https://realvalueportfolio.com/photos/og-home.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"SIP Goal Calculator","url":"https://realvalueportfolio.com/calculators/sip-goal-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"provider":{"@type":"FinancialService","name":"Real Value","url":"https://realvalueportfolio.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much SIP is needed for ₹1 crore in 10 years?","acceptedAnswer":{"@type":"Answer","text":"At an assumed 12% a year, about ₹44,600 a month as a flat SIP. A 10% yearly step-up lowers the starting amount to about ₹30,600."}},{"@type":"Question","name":"How much SIP is needed for ₹1 crore in 20 years?","acceptedAnswer":{"@type":"Answer","text":"At an assumed 12% a year, about ₹10,900 a month as a flat SIP."}},{"@type":"Question","name":"Should the target include inflation?","acceptedAnswer":{"@type":"Answer","text":"Yes. A goal that costs ₹50 lakh today will cost much more in 15 years. Inflate the cost first, then calculate the SIP."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realvalueportfolio.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://realvalueportfolio.com/calculators/"},{"@type":"ListItem","position":3,"name":"SIP Goal Calculator","item":"https://realvalueportfolio.com/calculators/sip-goal-calculator.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/article.css">
+<style>
+.calc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:0 0 28px}
+.calc .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.calc input{width:100%;font:inherit;font-size:17px;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px}
+.res div{background:#f4f9f6;border-radius:10px;padding:14px}
+.res small{display:block;color:var(--muted);font-size:13px}
+.res b{font-size:22px}
+.calcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 28px}
+.calcs a{display:block;border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;color:var(--ink);background:#fff}
+.calcs a b{display:block;color:var(--green);margin-bottom:4px}
+@media (max-width:600px){.calc .row{grid-template-columns:1fr}h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="bc"><a href="/">Real Value</a> › <a href="/calculators/">Calculators</a> › SIP Goal Calculator</nav>
+  <h1>SIP Goal Calculator: How Much SIP Do I Need for My Target?</h1>
+  <div class="answer"><strong>Short answer:</strong> Enter the amount you need, when you need it, and an assumed return. At 12% a year, ₹1 crore in 15 years needs about ₹21,000 a month as a flat SIP, or about ₹12,100 a month to start if you raise it 10% every year.</div>
+
+  <div class="calc">
+    <div class="row">
+      <div><label for="t">Target amount (₹)</label><input id="t" type="number" inputmode="decimal" value="10000000"></div>
+      <div><label for="y">Years</label><input id="y" type="number" inputmode="decimal" value="15"></div>
+      <div><label for="r">Expected return (% a year)</label><input id="r" type="number" inputmode="decimal" value="12"></div>
+      <div><label for="s">Yearly step-up (%) — 0 for flat</label><input id="s" type="number" inputmode="decimal" value="0"></div>
+    </div>
+    <div class="res" id="res"></div>
+  </div>
+  <div id="tbl"></div>
+
+  <h2>How it's calculated</h2>
+  <p>The calculator searches for the starting monthly SIP whose future value, invested at the start of each month at the monthly equivalent of your annual return, equals your target. If you enter a step-up, the SIP rises by that percentage every 12 months.</p>
+  <h2>Worked example</h2>
+  <p>₹1 crore in 15 years at an assumed 12%: a flat SIP of about ₹21,000 a month, or about ₹12,100 a month rising 10% each year. If your goal's cost will rise with inflation, first find its future cost with the <a href="/calculators/inflation-calculator.html">inflation calculator</a>.</p>
+
+  <h2>Common questions</h2>
+  <h3>How much SIP is needed for ₹1 crore in 10 years?</h3>
+  <p>At an assumed 12% a year, about ₹44,600 a month as a flat SIP. A 10% yearly step-up lowers the starting amount to about ₹30,600.</p>
+  <h3>How much SIP is needed for ₹1 crore in 20 years?</h3>
+  <p>At an assumed 12% a year, about ₹10,900 a month as a flat SIP.</p>
+  <h3>Should the target include inflation?</h3>
+  <p>Yes. A goal that costs ₹50 lakh today will cost much more in 15 years. Inflate the cost first, then calculate the SIP.</p>
+
+  <div class="cta">
+    <div style="font-size:20px;font-weight:700;">Want these numbers worked out for your own money?</div>
+    <div style="opacity:.8;margin-top:6px;">Free portfolio review on WhatsApp, for investors anywhere in India and NRIs abroad.</div>
+    <a href="https://api.whatsapp.com/send?phone=919662019850&text=Hi%2C+I+used+the+SIP+Goal+Calculator+on+your+site+and+want+a+free+portfolio+review.">Chat on WhatsApp</a>
+  </div>
+
+  <h2>More free calculators</h2>
+  <div class="calcs">
+    <a href="/calculators/step-up-sip-calculator.html"><b>Step-Up SIP Calculator</b></a>
+    <a href="/calculators/swp-calculator.html"><b>SWP Calculator</b></a>
+    <a href="/calculators/retirement-calculator.html"><b>Retirement Calculator</b></a>
+    <a href="/calculators/inflation-calculator.html"><b>Inflation Calculator</b></a>
+    <a href="/calculators/cagr-calculator.html"><b>CAGR Calculator</b></a>
+    <a href="/calculator.html"><b>SIP &amp; Lumpsum Calculator</b></a>
+  </div>
+
+  <div class="disc">Mutual fund investments are subject to market risks. Read all scheme related documents carefully. Results are illustrations based on the rates you enter, not a promise of returns. Real Value — AMFI Registered Mutual Fund Distributor, ARN 24454.</div>
+</div>
+<script>
+const $=id=>document.getElementById(id), v=id=>parseFloat($(id).value)||0;
+const mi=r=>Math.pow(1+r/100,1/12)-1;
+function inr(x){x=Math.round(x);if(Math.abs(x)>=1e7)return '₹'+(x/1e7).toFixed(2)+' crore';if(Math.abs(x)>=1e5)return '₹'+(x/1e5).toFixed(2)+' lakh';return '₹'+x.toLocaleString('en-IN');}
+function table(head,rows){return '<table class="tbl"><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>';}
+function sipFV(m,r,y,step){let i=mi(r),val=0,amt=m,inv=0,rows=[];for(let k=1;k<=y;k++){for(let j=0;j<12;j++){val=(val+amt)*(1+i);inv+=amt;}rows.push([k,inr(amt),inr(inv),inr(val)]);amt*=1+step/100;}return {val,inv,rows};}
+
+function out(cards,t){$('res').innerHTML=cards.map(c=>'<div><small>'+c[0]+'</small><b>'+c[1]+'</b></div>').join('');$('tbl').innerHTML=t;}
+function run(){let lo=1,hi=v('t'),m=0;for(let k=0;k<80;k++){m=(lo+hi)/2;if(sipFV(m,v('r'),v('y'),v('s')).val<v('t'))lo=m;else hi=m;}
+const a=sipFV(m,v('r'),v('y'),v('s'));
+out([['Monthly SIP needed',inr(m)],['Total you invest',inr(a.inv)],['Growth',inr(a.val-a.inv)]],table(['Year','Monthly SIP','Invested so far','Value'],a.rows));}
+document.querySelectorAll('.calc input').forEach(i=>i.addEventListener('input',run));run();
+</script>
+<script src="/rv-site.js" defer></script>
+</body>
+</html>

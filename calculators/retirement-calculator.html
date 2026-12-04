@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<meta name="theme-color" content="#1a6645"/>
+<title>Retirement Calculator India: Corpus You Need and the SIP to Get There | Real Value</title>
+<meta name="description" content="Free retirement calculator for India. Enter today's monthly expenses, years to retirement, inflation and returns to see the corpus you need and the monthly SIP to build it."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<link rel="canonical" href="https://realvalueportfolio.com/calculators/retirement-calculator.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Retirement Calculator India: Corpus You Need and the SIP to Get There"/>
+<meta property="og:description" content="Free retirement calculator for India. Enter today's monthly expenses, years to retirement, inflation and returns to see the corpus you need and the monthly SIP to build it."/>
+<meta property="og:url" content="https://realvalueportfolio.com/calculators/retirement-calculator.html"/>
+<meta property="og:image" content="https://realvalueportfolio.com/photos/og-home.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Retirement Calculator","url":"https://realvalueportfolio.com/calculators/retirement-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"provider":{"@type":"FinancialService","name":"Real Value","url":"https://realvalueportfolio.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much money do I need to retire in India?","acceptedAnswer":{"@type":"Answer","text":"It depends on your expenses, inflation, retirement age and how long the money must last. The calculator works it out from today's monthly expenses."}},{"@type":"Question","name":"What inflation rate should I use for retirement planning?","acceptedAnswer":{"@type":"Answer","text":"Many planners use 6% for household expenses in India, and higher for healthcare. Test a higher rate to see how sensitive the plan is."}},{"@type":"Question","name":"Does EPF or NPS count towards the retirement corpus?","acceptedAnswer":{"@type":"Answer","text":"Yes. Subtract the expected value of EPF, NPS and other savings from the corpus needed, and build the rest through SIPs."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realvalueportfolio.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://realvalueportfolio.com/calculators/"},{"@type":"ListItem","position":3,"name":"Retirement Calculator","item":"https://realvalueportfolio.com/calculators/retirement-calculator.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/article.css">
+<style>
+.calc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:0 0 28px}
+.calc .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.calc input{width:100%;font:inherit;font-size:17px;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px}
+.res div{background:#f4f9f6;border-radius:10px;padding:14px}
+.res small{display:block;color:var(--muted);font-size:13px}
+.res b{font-size:22px}
+.calcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 28px}
+.calcs a{display:block;border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;color:var(--ink);background:#fff}
+.calcs a b{display:block;color:var(--green);margin-bottom:4px}
+@media (max-width:600px){.calc .row{grid-template-columns:1fr}h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="bc"><a href="/">Real Value</a> › <a href="/calculators/">Calculators</a> › Retirement Calculator</nav>
+  <h1>Retirement Calculator India: Corpus You Need and the SIP to Get There</h1>
+  <div class="answer"><strong>Short answer:</strong> Your corpus must pay inflation-rising expenses for your whole retirement. At 6% inflation, ₹50,000 a month today becomes about ₹2.87 lakh a month in 30 years. Lasting 25 years at an assumed 8% return after retirement takes a corpus of about ₹6.9 crore.</div>
+
+  <div class="calc">
+    <div class="row">
+      <div><label for="e">Monthly expenses today (₹)</label><input id="e" type="number" inputmode="decimal" value="50000"></div>
+      <div><label for="n">Years until retirement</label><input id="n" type="number" inputmode="decimal" value="30"></div>
+      <div><label for="d">Years in retirement</label><input id="d" type="number" inputmode="decimal" value="25"></div>
+      <div><label for="inf">Inflation (% a year)</label><input id="inf" type="number" inputmode="decimal" value="6"></div>
+      <div><label for="r1">Return before retirement (%)</label><input id="r1" type="number" inputmode="decimal" value="12"></div>
+      <div><label for="r2">Return after retirement (%)</label><input id="r2" type="number" inputmode="decimal" value="8"></div>
+      <div><label for="s">Yearly SIP step-up (%)</label><input id="s" type="number" inputmode="decimal" value="10"></div>
+    </div>
+    <div class="res" id="res"></div>
+  </div>
+  <div id="tbl"></div>
+
+  <h2>How it's calculated</h2>
+  <p>Step 1: today's expenses are inflated to your retirement year. Step 2: the corpus is the amount that, earning your post-retirement return, can pay those expenses every month for your retirement years while they keep rising with inflation. Step 3: the calculator finds the starting SIP (with your step-up) that grows to that corpus by your pre-retirement return.</p>
+  <h2>Worked example</h2>
+  <p>₹50,000 a month today, retiring in 30 years, 25 years of retirement, 6% inflation, assumed 12% before and 8% after retirement: you need about ₹6.9 crore. Retiring early? See <a href="/blog/how-to-never-run-out-of-money-in-retirement.html">how to never run out of money in retirement</a>.</p>
+
+  <h2>Common questions</h2>
+  <h3>How much money do I need to retire in India?</h3>
+  <p>It depends on your expenses, inflation, retirement age and how long the money must last. The calculator works it out from today's monthly expenses.</p>
+  <h3>What inflation rate should I use for retirement planning?</h3>
+  <p>Many planners use 6% for household expenses in India, and higher for healthcare. Test a higher rate to see how sensitive the plan is.</p>
+  <h3>Does EPF or NPS count towards the retirement corpus?</h3>
+  <p>Yes. Subtract the expected value of EPF, NPS and other savings from the corpus needed, and build the rest through SIPs.</p>
+
+  <div class="cta">
+    <div style="font-size:20px;font-weight:700;">Want these numbers worked out for your own money?</div>
+    <div style="opacity:.8;margin-top:6px;">Free portfolio review on WhatsApp, for investors anywhere in India and NRIs abroad.</div>
+    <a href="https://api.whatsapp.com/send?phone=919662019850&text=Hi%2C+I+used+the+Retirement+Calculator+on+your+site+and+want+a+free+portfolio+review.">Chat on WhatsApp</a>
+  </div>
+
+  <h2>More free calculators</h2>
+  <div class="calcs">
+    <a href="/calculators/step-up-sip-calculator.html"><b>Step-Up SIP Calculator</b></a>
+    <a href="/calculators/sip-goal-calculator.html"><b>SIP Goal Calculator</b></a>
+    <a href="/calculators/swp-calculator.html"><b>SWP Calculator</b></a>
+    <a href="/calculators/inflation-calculator.html"><b>Inflation Calculator</b></a>
+    <a href="/calculators/cagr-calculator.html"><b>CAGR Calculator</b></a>
+    <a href="/calculator.html"><b>SIP &amp; Lumpsum Calculator</b></a>
+  </div>
+
+  <div class="disc">Mutual fund investments are subject to market risks. Read all scheme related documents carefully. Results are illustrations based on the rates you enter, not a promise of returns. Real Value — AMFI Registered Mutual Fund Distributor, ARN 24454.</div>
+</div>
+<script>
+const $=id=>document.getElementById(id), v=id=>parseFloat($(id).value)||0;
+const mi=r=>Math.pow(1+r/100,1/12)-1;
+function inr(x){x=Math.round(x);if(Math.abs(x)>=1e7)return '₹'+(x/1e7).toFixed(2)+' crore';if(Math.abs(x)>=1e5)return '₹'+(x/1e5).toFixed(2)+' lakh';return '₹'+x.toLocaleString('en-IN');}
+function table(head,rows){return '<table class="tbl"><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>';}
+function sipFV(m,r,y,step){let i=mi(r),val=0,amt=m,inv=0,rows=[];for(let k=1;k<=y;k++){for(let j=0;j<12;j++){val=(val+amt)*(1+i);inv+=amt;}rows.push([k,inr(amt),inr(inv),inr(val)]);amt*=1+step/100;}return {val,inv,rows};}
+
+function out(cards,t){$('res').innerHTML=cards.map(c=>'<div><small>'+c[0]+'</small><b>'+c[1]+'</b></div>').join('');$('tbl').innerHTML=t;}
+function run(){const e0=v('e')*Math.pow(1+v('inf')/100,v('n'));
+let i=mi(v('r2')),g=Math.pow(1+v('inf')/100,1/12)-1,pv=0,w=e0;
+for(let k=0;k<v('d')*12;k++){pv+=w/Math.pow(1+i,k);w*=(1+g);}
+let lo=1,hi=pv,m=0;for(let k=0;k<80;k++){m=(lo+hi)/2;if(sipFV(m,v('r1'),v('n'),v('s')).val<pv)lo=m;else hi=m;}
+const a=sipFV(m,v('r1'),v('n'),v('s'));
+out([['Monthly expense at retirement',inr(e0)],['Corpus needed',inr(pv)],['Starting monthly SIP',inr(m)],['Flat SIP instead',inr((()=>{let l=1,h=pv,x=0;for(let k=0;k<80;k++){x=(l+h)/2;if(sipFV(x,v('r1'),v('n'),0).val<pv)l=x;else h=x;}return x;})())]],
+table(['Year','Monthly SIP','Invested so far','Value'],a.rows));}
+document.querySelectorAll('.calc input').forEach(i=>i.addEventListener('input',run));run();
+</script>
+<script src="/rv-site.js" defer></script>
+</body>
+</html>
