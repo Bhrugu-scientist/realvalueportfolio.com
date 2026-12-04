@@ -193,6 +193,16 @@ def guarantee_disc(html):
     return html.replace("</body>", DISC + "\n</body>", 1)
 
 
+SITE_JS = '<script src="/rv-site.js" defer></script>'
+
+
+def guarantee_site_js(html):
+    """Analytics + WhatsApp CTAs (rv-site.js) on every article."""
+    if "rv-site.js" in html:
+        return html
+    return html.replace("</body>", SITE_JS + "\n</body>", 1)
+
+
 ARTICLE_SCHEMA = {
     "type": "object",
     "additionalProperties": False,
@@ -294,7 +304,7 @@ def generate(title):
             f"no text output for: {title} (stop_reason={getattr(msg, 'stop_reason', '?')})"
         )
     art = json.loads(text)
-    art["html"] = guarantee_disc(art["html"])
+    art["html"] = guarantee_site_js(guarantee_disc(art["html"]))
     return art
 
 
