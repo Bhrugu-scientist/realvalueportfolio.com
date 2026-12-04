@@ -298,7 +298,7 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Real Estate vs Mutual Funds in Gujarat: A Bharuch Plot vs a 10-Year SIP, Rupee for Rupee
 - [x] Mutual Fund Investing for Ankleshwar and Dahej GIDC Employees: Salary to SIP Plan
 - [x] Surat Business Owners: Where to Park Surplus Business Cash for 3 to 12 Months
-- [ ] Vadodara Salaried Families: Building a ₹1 Crore Corpus on a ₹75,000 Salary
+- [x] Vadodara Salaried Families: Building a ₹1 Crore Corpus on a ₹75,000 Salary
 - [x] Ahmedabad Young Professionals: Your First ₹10,000 SIP and How to Step It Up
 - [ ] Gold vs Mutual Funds for Gujarati Families: 20 Years of Real Numbers
 - [ ] Gujarat Business Families: Separating Business Money From Family Wealth
