@@ -304,7 +304,12 @@ def generate(title):
             f"no text output for: {title} (stop_reason={getattr(msg, 'stop_reason', '?')})"
         )
     art = json.loads(text)
-    art["html"] = guarantee_site_js(guarantee_disc(art["html"]))
+    raw = art.get("html", "")
+    u = getattr(msg, "usage", None)
+    print(f"gen '{title[:50]}': stop={getattr(msg, 'stop_reason', '?')} "
+          f"out_tokens={getattr(u, 'output_tokens', '?')} html_len={len(raw)} "
+          f"has_body_close={'</body>' in raw} tail={raw[-160:]!r}", file=sys.stderr)
+    art["html"] = guarantee_site_js(guarantee_disc(raw))
     return art
 
 
@@ -364,8 +369,7 @@ def main():
             miss = missing_tokens(art["html"])
             if miss:
                 print(f"skip (invalid, missing {miss}): {title}", file=sys.stderr)
-                mark_published(title)  # don't retry a bad title forever
-                continue
+                continue  # leave it in the plan; a bad generation is retried next run
             wire_in(art)
             mark_published(title)
             published += 1
