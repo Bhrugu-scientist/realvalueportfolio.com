@@ -270,13 +270,24 @@ Hard rules:
 - Indian context, INR, plain clear English. Genuinely useful, non-thin content
   (~700-1000 words). Link to 1-2 sibling articles by relative /blog/ path if natural.
 - Return valid, complete, self-contained HTML — no markdown, no code fences.
+- In visible text, write quotation marks as curly quotes (“ ” ‘ ’), never a
+  straight double quote. The html field must run all the way to </html>.
 
 Return JSON: slug (kebab-case, from the title), category (a 2-4 word section
 label like "Understanding Returns"), card_title (the blog-index headline, lower
 sentence case), card_blurb (one-line teaser), html (the full article file)."""
 
 
-def generate(title):
+def generate(title, attempts=2):
+    for i in range(attempts):
+        art = _generate_once(title)
+        if "</body>" in art["html"] and 'class="answer"' in art["html"]:
+            return art
+        print(f"incomplete html (attempt {i + 1}), retrying: {title}", file=sys.stderr)
+    return art
+
+
+def _generate_once(title):
     gold = strip_og_meta(GOLD.read_text(encoding="utf-8"))
     # Raw json_schema → use messages.create + json.loads(content text). (parse()
     # populates parsed_output only when given output_format=<type>, not a schema.)
