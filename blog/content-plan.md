@@ -293,25 +293,25 @@ Rules: one article Mon/Wed/Fri. Every piece has a worked example with real numbe
 Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC names.
 
 ### 11a. Searches we already show up for (win the click)
-- [ ] NJ Wealth Partner Office in Bharuch: What an NJ Business Partner Does for You
-- [ ] Choosing a Mutual Fund Distributor in Bharuch: 10 Questions to Ask Before You Sign
-- [ ] Real Estate vs Mutual Funds in Gujarat: A Bharuch Plot vs a 10-Year SIP, Rupee for Rupee
-- [ ] Mutual Fund Investing for Ankleshwar and Dahej GIDC Employees: Salary to SIP Plan
-- [ ] Surat Business Owners: Where to Park Surplus Business Cash for 3 to 12 Months
+- [x] NJ Wealth Partner Office in Bharuch: What an NJ Business Partner Does for You
+- [x] Choosing a Mutual Fund Distributor in Bharuch: 10 Questions to Ask Before You Sign
+- [x] Real Estate vs Mutual Funds in Gujarat: A Bharuch Plot vs a 10-Year SIP, Rupee for Rupee
+- [x] Mutual Fund Investing for Ankleshwar and Dahej GIDC Employees: Salary to SIP Plan
+- [x] Surat Business Owners: Where to Park Surplus Business Cash for 3 to 12 Months
 - [ ] Vadodara Salaried Families: Building a ₹1 Crore Corpus on a ₹75,000 Salary
 - [ ] Ahmedabad Young Professionals: Your First ₹10,000 SIP and How to Step It Up
 - [ ] Gold vs Mutual Funds for Gujarati Families: 20 Years of Real Numbers
 - [ ] Gujarat Business Families: Separating Business Money From Family Wealth
 - [ ] Selling Agricultural Land in Gujarat: Tax, and Where the Money Should Go Next
-- [ ] Bharuch Families With Children Abroad: Planning Education Money in Two Currencies
+- [x] Bharuch Families With Children Abroad: Planning Education Money in Two Currencies
 - [ ] Joint Family Investing in Gujarat: Whose Name, Whose PAN, Whose Tax?
-- [ ] Mutual Fund Distributor vs Investment Adviser in Gujarat: What Each Can Legally Do
+- [x] Mutual Fund Distributor vs Investment Adviser in Gujarat: What Each Can Legally Do
 - [ ] Gujarati NRIs in the US: Investing Back Home Without Breaking FATCA Rules
 - [ ] Gujarati NRIs in the UK: Mutual Funds in India, Tax in Both Countries
 - [ ] Gujarati NRIs in Canada: Can You Invest in Indian Mutual Funds?
 - [ ] Gujarati NRIs in Australia and New Zealand: The Indian Mutual Fund Guide
 - [ ] Sending Money Home to Gujarat: NRE vs NRO for Investing
-- [ ] Inheriting Mutual Funds From Parents in Gujarat: The Transmission Process, Step by Step
+- [x] Inheriting Mutual Funds From Parents in Gujarat: The Transmission Process, Step by Step
 - [ ] Retiring at 50 in Gujarat: How Big the Corpus Must Be
 - [ ] Planning a Daughter's Wedding in Gujarat: The Real Cost and the Monthly SIP
 - [ ] SIP Meaning in Simple Words: What Actually Happens to Your ₹5,000 Every Month
