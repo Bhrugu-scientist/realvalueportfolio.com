@@ -6,7 +6,7 @@ name: Publish daily articles
 
 on:
   schedule:
-    - cron: "30 3 * * 1,3,5"   # 09:00 IST Mon/Wed/Fri (03:30 UTC)
+    - cron: "30 3 * * *"   # 09:00 IST daily (03:30 UTC)
   workflow_dispatch: {}     # manual "Run workflow" button for testing
 
 concurrency:
@@ -35,7 +35,7 @@ jobs:
       - name: Generate + wire articles
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          RVP_COUNT: "1"
+          RVP_COUNT: "2"
           RVP_MODEL: "claude-sonnet-5"
           CHROME_BIN: ${{ steps.setup-chrome.outputs.chrome-path }}
         run: python _generator/generate.py
