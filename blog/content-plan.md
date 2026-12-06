@@ -302,8 +302,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Ahmedabad Young Professionals: Your First ₹10,000 SIP and How to Step It Up
 - [x] How to Invest ₹10 Lakh in India in 2026: A Plan by Time Horizon
 - [x] How to Invest ₹50 Lakh Lumpsum Without Regretting the Timing
-- [ ] What to Do With ₹1 Crore: Safety, Income and Growth Buckets
-- [ ] Mutual Fund Returns in India: What Is a Realistic Return to Expect?
+- [x] What to Do With ₹1 Crore: Safety, Income and Growth Buckets
+- [x] Mutual Fund Returns in India: What Is a Realistic Return to Expect?
 - [ ] Can You Lose Money in a SIP? What History Shows and What Protects You
 - [ ] How Safe Are Mutual Funds in India? SEBI Rules, Custodians and Your Units
 - [ ] What Is NAV in Mutual Funds, and Why a Low NAV Is Not Cheap
