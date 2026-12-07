@@ -304,8 +304,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] How to Invest ₹50 Lakh Lumpsum Without Regretting the Timing
 - [x] What to Do With ₹1 Crore: Safety, Income and Growth Buckets
 - [x] Mutual Fund Returns in India: What Is a Realistic Return to Expect?
-- [ ] Can You Lose Money in a SIP? What History Shows and What Protects You
-- [ ] How Safe Are Mutual Funds in India? SEBI Rules, Custodians and Your Units
+- [x] Can You Lose Money in a SIP? What History Shows and What Protects You
+- [x] How Safe Are Mutual Funds in India? SEBI Rules, Custodians and Your Units
 - [ ] What Is NAV in Mutual Funds, and Why a Low NAV Is Not Cheap
 - [ ] Exit Load in Mutual Funds: What It Is and How to Avoid Paying It
 - [ ] Does the SIP Date Matter? 1st vs 15th vs 28th of the Month
