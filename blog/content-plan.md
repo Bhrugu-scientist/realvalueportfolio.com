@@ -308,8 +308,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] How Safe Are Mutual Funds in India? SEBI Rules, Custodians and Your Units
 - [x] What Is NAV in Mutual Funds, and Why a Low NAV Is Not Cheap
 - [x] Exit Load in Mutual Funds: What It Is and How to Avoid Paying It
-- [ ] Does the SIP Date Matter? 1st vs 15th vs 28th of the Month
-- [ ] How to Pause, Stop or Change a SIP Without Breaking Your Plan
+- [x] Does the SIP Date Matter? 1st vs 15th vs 28th of the Month
+- [x] How to Pause, Stop or Change a SIP Without Breaking Your Plan
 - [ ] How Many Mutual Funds Should You Hold? Fund Overlap Explained
 - [ ] Portfolio Management Services (PMS) vs Mutual Funds: Which Suits You?
 - [ ] Who Can Legally Give Investment Advice in India, and How to Check
