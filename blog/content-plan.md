@@ -310,8 +310,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Exit Load in Mutual Funds: What It Is and How to Avoid Paying It
 - [x] Does the SIP Date Matter? 1st vs 15th vs 28th of the Month
 - [x] How to Pause, Stop or Change a SIP Without Breaking Your Plan
-- [ ] How Many Mutual Funds Should You Hold? Fund Overlap Explained
-- [ ] Portfolio Management Services (PMS) vs Mutual Funds: Which Suits You?
+- [x] How Many Mutual Funds Should You Hold? Fund Overlap Explained
+- [x] Portfolio Management Services (PMS) vs Mutual Funds: Which Suits You?
 - [ ] Who Can Legally Give Investment Advice in India, and How to Check
 - [ ] Where to Invest Monthly on a ₹30,000 Salary
 - [ ] Where to Invest Monthly on a ₹1 Lakh Salary
