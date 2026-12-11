@@ -312,8 +312,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] How to Pause, Stop or Change a SIP Without Breaking Your Plan
 - [x] How Many Mutual Funds Should You Hold? Fund Overlap Explained
 - [x] Portfolio Management Services (PMS) vs Mutual Funds: Which Suits You?
-- [ ] Who Can Legally Give Investment Advice in India, and How to Check
-- [ ] Where to Invest Monthly on a ₹30,000 Salary
+- [x] Who Can Legally Give Investment Advice in India, and How to Check
+- [x] Where to Invest Monthly on a ₹30,000 Salary
 - [ ] Where to Invest Monthly on a ₹1 Lakh Salary
 - [ ] Best Investment Options in India Compared: FD, PPF, NPS, Gold, Property, Mutual Funds
 - [ ] NPS vs Mutual Funds for Retirement: Lock-in, Tax and Flexibility
