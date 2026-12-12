@@ -314,8 +314,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Portfolio Management Services (PMS) vs Mutual Funds: Which Suits You?
 - [x] Who Can Legally Give Investment Advice in India, and How to Check
 - [x] Where to Invest Monthly on a ₹30,000 Salary
-- [ ] Where to Invest Monthly on a ₹1 Lakh Salary
-- [ ] Best Investment Options in India Compared: FD, PPF, NPS, Gold, Property, Mutual Funds
+- [x] Where to Invest Monthly on a ₹1 Lakh Salary
+- [x] Best Investment Options in India Compared: FD, PPF, NPS, Gold, Property, Mutual Funds
 - [ ] NPS vs Mutual Funds for Retirement: Lock-in, Tax and Flexibility
 - [ ] SIP vs RD: Same Monthly Habit, Very Different Results
 - [ ] Gold ETF vs Gold Mutual Fund vs Physical Gold
