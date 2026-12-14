@@ -318,8 +318,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Best Investment Options in India Compared: FD, PPF, NPS, Gold, Property, Mutual Funds
 - [x] NPS vs Mutual Funds for Retirement: Lock-in, Tax and Flexibility
 - [x] SIP vs RD: Same Monthly Habit, Very Different Results
-- [ ] Gold ETF vs Gold Mutual Fund vs Physical Gold
-- [ ] Where to Invest for 1 Year, 3 Years and 5 Years
+- [x] Gold ETF vs Gold Mutual Fund vs Physical Gold
+- [x] Where to Invest for 1 Year, 3 Years and 5 Years
 - [ ] Saving for a Home Down Payment in 5 Years: The Monthly Plan
 - [ ] Child Education Planning in India: Cost, Inflation and the SIP You Need
 - [ ] Investing for Senior Citizens: Monthly Income Without Taking Big Risks
