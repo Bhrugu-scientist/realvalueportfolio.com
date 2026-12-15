@@ -320,8 +320,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] SIP vs RD: Same Monthly Habit, Very Different Results
 - [x] Gold ETF vs Gold Mutual Fund vs Physical Gold
 - [x] Where to Invest for 1 Year, 3 Years and 5 Years
-- [ ] Saving for a Home Down Payment in 5 Years: The Monthly Plan
-- [ ] Child Education Planning in India: Cost, Inflation and the SIP You Need
+- [x] Saving for a Home Down Payment in 5 Years: The Monthly Plan
+- [x] Child Education Planning in India: Cost, Inflation and the SIP You Need
 - [ ] Investing for Senior Citizens: Monthly Income Without Taking Big Risks
 - [ ] Mutual Funds for Homemakers: Investing in Your Own Name
 - [ ] Mutual Funds for Doctors: Irregular Income, High Tax, Little Time
