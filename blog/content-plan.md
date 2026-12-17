@@ -324,8 +324,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Child Education Planning in India: Cost, Inflation and the SIP You Need
 - [x] Investing for Senior Citizens: Monthly Income Without Taking Big Risks
 - [x] Mutual Funds for Homemakers: Investing in Your Own Name
-- [ ] Mutual Funds for Doctors: Irregular Income, High Tax, Little Time
-- [ ] Mutual Funds for Government Employees: Beyond GPF and NPS
+- [x] Mutual Funds for Doctors: Irregular Income, High Tax, Little Time
+- [x] Mutual Funds for Government Employees: Beyond GPF and NPS
 - [ ] Retiring at 45 in India: How Much You Need and How to Get There
 - [ ] Switching Mutual Funds: When It Makes Sense and What Tax You Pay
 - [ ] How to Start a SIP Online, Step by Step (KYC to First Instalment)
