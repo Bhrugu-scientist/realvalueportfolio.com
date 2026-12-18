@@ -347,7 +347,7 @@ PAGES = [
   "og": "Mutual Fund Distributor in Gujarat | Real Value, since 1994",
   "desc": "AMFI-registered mutual fund distributor serving all of Gujarat from Bharuch since 1994 (ARN 24454). 1,000+ investors, ₹100 Cr+ AUM, 5.0 on Google. Surat, Vadodara, Ahmedabad, Rajkot and NRI Gujaratis. Free review on WhatsApp.",
   "h1": "Mutual Fund Distributor in Gujarat",
-  "lede": "Real Value is a family mutual fund practice in Bharuch, running since 1994. Today we work with 1,000+ investors across Gujarat and the rest of India, and with NRI investors in 8 countries, in person in South Gujarat and over WhatsApp and video everywhere else.",
+  "lede": "Real Value is a family mutual fund practice in Bharuch, running since 1994. Today we work with 1,000+ investors across Gujarat and the rest of India, and with NRI investors in 10 countries, in person in South Gujarat and over WhatsApp and video everywhere else.",
   "areas": [("State", "Gujarat"), ("City", "Bharuch"), ("City", "Ankleshwar"), ("City", "Surat"), ("City", "Vadodara"),
             ("City", "Ahmedabad"), ("City", "Gandhinagar"), ("City", "Rajkot"), ("City", "Anand"), ("City", "Navsari"), ("Country", "India")],
   "wa": "Hi, I'm in Gujarat and I'd like a free mutual fund portfolio review.",
@@ -378,13 +378,13 @@ PAGES = [
   <p>KYC, onboarding, SIP registration and every transaction can be done online, so where you live in Gujarat doesn't change what you get.</p>
 
   <h2>Beyond Gujarat</h2>
-  <p>Our 1,000+ investors are spread across India, and we work with NRI investors in 8 countries: the US, UK, Canada, Germany, Poland, New Zealand, the UAE and Nigeria. In India, our investors live in Gujarat, Maharashtra, Karnataka, Delhi, Rajasthan, Uttar Pradesh and Goa. Nothing in the process needs an office visit. See <a href="/mutual-fund-distributor-india.html">investing with us from anywhere in India</a>. See <a href="/nri-mutual-fund-investment-india.html">NRI investing</a>.</p>
+  <p>Our 1,000+ investors are spread across India, and we work with NRI investors in 10 countries: the US, UK, Canada, Germany, Poland, New Zealand, Australia, the UAE, Nigeria and South Africa. In India, our investors live in Gujarat, Maharashtra, Karnataka, Delhi, Rajasthan, Uttar Pradesh and Goa. Nothing in the process needs an office visit. See <a href="/mutual-fund-distributor-india.html">investing with us from anywhere in India</a>. See <a href="/nri-mutual-fund-investment-india.html">NRI investing</a>.</p>
 
 """ + PROCESS,
   "faq": [
    ("Who is the best mutual fund advisor in Gujarat?", "No one can honestly claim to be the best: AMFI does not rank distributors and SEBI does not rank advisers. Check what you can verify: a valid ARN or SEBI registration, years in practice, number of investors, Google reviews, and whether they are upfront about how they are paid. Real Value is an AMFI-registered mutual fund distributor (ARN 24454), not a SEBI-registered adviser, operating since 1994 with 1,000+ investors and ₹100 Cr+ AUM, rated 5.0 on Google from 63 reviews."),
    ("Can I invest through you from anywhere in Gujarat?", "Yes. KYC, onboarding, SIPs and transactions are fully online, so investors in Ahmedabad, Rajkot, Gandhinagar or anywhere else in Gujarat work with us over WhatsApp and video. Our office is in Bharuch for in-person meetings."),
-   ("Do you only work with Gujarat investors?", "No. We work with 1,000+ investors across India and with NRI investors in 8 countries. The process is the same wherever you live."),
+   ("Do you only work with Gujarat investors?", "No. We work with 1,000+ investors across India and with NRI investors in 10 countries. The process is the same wherever you live."),
    ("Can NRI Gujaratis invest in Indian mutual funds?", "Yes, through an NRE or NRO account with completed NRI KYC. TDS applies at redemption, and US and Canada residents can invest only with fund houses that accept them."),
    ("Is the portfolio review free?", "Yes. No fee and no obligation to invest through us."),
   ],
@@ -463,7 +463,7 @@ PAGES = [
   "og": "Mutual Fund Distributor for Investors Across India | Real Value",
   "desc": "AMFI-registered mutual fund distributor working online with investors across India since 1994 (ARN 24454): Gujarat, Maharashtra, Karnataka, Delhi, Rajasthan, UP, Goa. 1,000+ investors, ₹100 Cr+ AUM. Free review on WhatsApp.",
   "h1": "Mutual Fund Distributor for Investors Across India",
-  "lede": "Real Value is a family mutual fund practice in Bharuch, Gujarat, running since 1994. Our 1,000+ investors live across Gujarat, Maharashtra, Karnataka, Delhi, Rajasthan, Uttar Pradesh and Goa, and abroad in the US, UK, Canada, Germany, Poland, New Zealand, the UAE and Nigeria. Apart from visiting our office, everything happens online.",
+  "lede": "Real Value is a family mutual fund practice in Bharuch, Gujarat, running since 1994. Our 1,000+ investors live across Gujarat, Maharashtra, Karnataka, Delhi, Rajasthan, Uttar Pradesh and Goa, and abroad in the US, UK, Canada, Germany, Poland, New Zealand, Australia, the UAE, Nigeria and South Africa. Apart from visiting our office, everything happens online.",
   "areas": [("Country", "India"), ("State", "Gujarat"), ("State", "Maharashtra"), ("State", "Karnataka"), ("State", "Delhi"), ("State", "Rajasthan"), ("State", "Uttar Pradesh"), ("State", "Goa")],
   "wa": "Hi, I'd like a free mutual fund portfolio review.",
   "body": """  <h2>Looking for the best mutual fund advisor in India?</h2>
@@ -493,7 +493,7 @@ PAGES = [
 """ + ONLINE + """
 
   <h2>Investing from abroad</h2>
-  <p>NRI investors work with us from the <a href="/nri-mutual-funds-usa.html">USA</a>, <a href="/nri-mutual-funds-uk.html">UK</a>, <a href="/nri-mutual-funds-canada.html">Canada</a>, <a href="/nri-mutual-funds-germany.html">Germany</a>, <a href="/nri-mutual-funds-poland.html">Poland</a>, <a href="/nri-mutual-funds-new-zealand.html">New Zealand</a>, the <a href="/nri-mutual-funds-uae.html">UAE</a> and <a href="/nri-mutual-funds-nigeria.html">Nigeria</a>. See <a href="/nri-mutual-fund-investment-india.html">NRI investing</a>.</p>""",
+  <p>NRI investors work with us from the <a href="/nri-mutual-funds-usa.html">USA</a>, <a href="/nri-mutual-funds-uk.html">UK</a>, <a href="/nri-mutual-funds-canada.html">Canada</a>, <a href="/nri-mutual-funds-germany.html">Germany</a>, <a href="/nri-mutual-funds-poland.html">Poland</a>, <a href="/nri-mutual-funds-new-zealand.html">New Zealand</a>, <a href="/nri-mutual-funds-australia.html">Australia</a>, the <a href="/nri-mutual-funds-uae.html">UAE</a>, <a href="/nri-mutual-funds-nigeria.html">Nigeria</a> and <a href="/nri-mutual-funds-south-africa.html">South Africa</a>. See <a href="/nri-mutual-fund-investment-india.html">NRI investing</a>.</p>""",
   "faq": [
    ("Who is the best mutual fund advisor in India?", "No one can honestly claim to be the best: AMFI does not rank distributors and SEBI does not rank advisers. Check what you can verify: registration, years in practice, number of investors, reviews, and whether they are upfront about how they are paid. Real Value is an AMFI-registered mutual fund distributor (ARN 24454), not a SEBI-registered adviser, operating since 1994 with 1,000+ investors and ₹100 Cr+ AUM, rated 5.0 on Google from 63 reviews."),
    ("Can I invest through you if I don't live in Gujarat?", "Yes. Our investors live in Gujarat, Maharashtra, Karnataka, Delhi, Rajasthan, Uttar Pradesh and Goa. KYC, SIP setup and reviews are all done online."),
@@ -605,9 +605,9 @@ PAGES = [
   "og": "NRI Mutual Fund Investment in India | Real Value",
   "desc": "How NRIs invest in Indian mutual funds: NRI KYC, NRE vs NRO, US and Canada restrictions, TDS and repatriation. Real Value, AMFI-registered distributor in Bharuch, Gujarat (ARN 24454). Free review on WhatsApp.",
   "h1": "Investing in Indian Mutual Funds as an NRI",
-  "lede": "Many of the families we work with in Bharuch have a son or daughter abroad: our NRI investors live in the US, UK, Canada, Germany, Poland, New Zealand, the UAE and Nigeria. We help NRIs invest back home: the KYC, the bank accounts, which fund houses accept you, tax at source, and getting the money out again.",
-  "areas": [("Country", "India"), ("Country", "United States"), ("Country", "United Kingdom"), ("Country", "Canada"), ("Country", "Germany"), ("Country", "Poland"), ("Country", "New Zealand"), ("Country", "United Arab Emirates"), ("Country", "Nigeria")],
-  "facts": ["Since 1994", "1,000+ investors", "NRIs in 8 countries", "Fully online", "ARN 24454"],
+  "lede": "Many of the families we work with in Bharuch have a son or daughter abroad: our NRI investors live in the US, UK, Canada, Germany, Poland, New Zealand, Australia, the UAE, Nigeria and South Africa. We help NRIs invest back home: the KYC, the bank accounts, which fund houses accept you, tax at source, and getting the money out again.",
+  "areas": [("Country", "India"), ("Country", "United States"), ("Country", "United Kingdom"), ("Country", "Canada"), ("Country", "Germany"), ("Country", "Poland"), ("Country", "New Zealand"), ("Country", "United Arab Emirates"), ("Country", "Nigeria"), ("Country", "Australia"), ("Country", "South Africa")],
+  "facts": ["Since 1994", "1,000+ investors", "NRIs in 10 countries", "Fully online", "ARN 24454"],
   "wa": "Hi, I'm an NRI and I'd like help investing in Indian mutual funds.",
   "body": """  <h2>The short version</h2>
   <p>NRIs can invest in Indian mutual funds. You need NRI KYC, an NRE or NRO bank account to invest from, and a fund house that accepts residents of your country. Gains are taxed in India at source when you redeem, and you may get credit for that tax in your country of residence under its tax treaty with India.</p>
@@ -646,6 +646,8 @@ PAGES = [
     <li><a href="/nri-mutual-funds-new-zealand.html">NRIs in New Zealand</a>: the foreign investment fund (FIF) rules</li>
     <li><a href="/nri-mutual-funds-uae.html">NRIs in the UAE</a>: no UAE income tax, so Indian TDS matters most</li>
     <li><a href="/nri-mutual-funds-nigeria.html">NRIs in Nigeria</a>: KYC, NRE/NRO and repatriation</li>
+    <li><a href="/nri-mutual-funds-australia.html">NRIs in Australia</a>: capital gains tax and the 12-month discount</li>
+    <li><a href="/nri-mutual-funds-south-africa.html">NRIs in South Africa</a>: capital gains inclusion and exchange control</li>
   </ul>
 
   <h2>Why NRIs use us</h2>
@@ -836,6 +838,30 @@ COUNTRIES = [
        "Nigeria's tax laws were overhauled with reforms taking effect in 2026. Ask a Nigerian tax adviser how foreign investment gains are treated for you."],
   faq=[("Can Indians living in Nigeria invest in Indian mutual funds?", "Yes. As an NRI you can invest with most Indian fund houses after NRI KYC, from an NRE or NRO account."),
        ("Can I take the money back to Nigeria?", "Money invested from an NRE account is fully repatriable. From an NRO account, repatriation is allowed up to USD 1 million a financial year after the required forms. See our repatriation guide.")]),
+ dict(slug="australia", name="Australia", country="Australia", **{"in": "Australia"}, addr="Australian",
+  hook="KYC, TDS and Australian Tax",
+  desc="NRIs in Australia can invest in most Indian mutual funds. NRI KYC, NRE vs NRO, TDS, repatriation, and how Australian capital gains tax applies. Real Value, ARN 24454, since 1994.",
+  lede="Australia isn't one of the restricted countries, so most fund houses are open to you.",
+  can="Yes. Residents of Australia don't face the restrictions US and Canada residents do, so most Indian fund houses accept you once your NRI KYC is complete.",
+  amc="Residents of Australia can invest with most fund houses; we still confirm before you apply.",
+  tax=["Australia taxes its residents on worldwide income, including gains on Indian funds.",
+       "Gains are subject to <strong>capital gains tax</strong>. Individuals who hold for more than 12 months generally get a 50% discount on the gain.",
+       "Temporary residents (on a temporary visa) are generally not taxed in Australia on most foreign income and gains.",
+       "The India–Australia tax treaty generally lets you claim a foreign income tax offset for tax deducted in India."],
+  faq=[("Can Indians living in Australia invest in Indian mutual funds?", "Yes. As an NRI you can invest with most Indian fund houses after NRI KYC, from an NRE or NRO account."),
+       ("How are Indian mutual fund gains taxed in Australia?", "Generally as capital gains, with a 50% discount for individuals holding over 12 months, and an offset for tax paid in India. Confirm with an Australian tax adviser.")]),
+ dict(slug="south-africa", name="South Africa", country="South Africa", **{"in": "South Africa"}, addr="South African",
+  hook="KYC, TDS and SA Tax",
+  desc="NRIs in South Africa can invest in most Indian mutual funds. NRI KYC, NRE vs NRO, TDS, exchange control, and how South African capital gains tax applies. Real Value, ARN 24454, since 1994.",
+  lede="South Africa isn't one of the restricted countries, so most fund houses are open to you; the extra step is exchange control on the South African side.",
+  can="Yes. Residents of South Africa don't face the restrictions US and Canada residents do, so most Indian fund houses accept you once your NRI KYC is complete.",
+  amc="Residents of South Africa can invest with most fund houses; we still confirm before you apply.",
+  tax=["South Africa taxes its residents on worldwide income.",
+       "For individuals, <strong>40% of a net capital gain</strong> is included in taxable income, after the annual exclusion.",
+       "Sending money out of South Africa falls under exchange control: individuals have annual allowances, and the larger foreign investment allowance needs SARS approval.",
+       "The India–South Africa tax treaty generally lets you claim credit for tax deducted in India."],
+  faq=[("Can Indians living in South Africa invest in Indian mutual funds?", "Yes. As an NRI you can invest with most Indian fund houses after NRI KYC, from an NRE or NRO account."),
+       ("How are Indian mutual fund gains taxed in South Africa?", "As capital gains: individuals include 40% of the net gain in taxable income, with credit for tax paid in India. Confirm with a South African tax adviser.")]),
 ]
 PAGES += [country_page(c) for c in COUNTRIES]
 
