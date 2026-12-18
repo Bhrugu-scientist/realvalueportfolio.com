@@ -79,10 +79,11 @@ DISC = ("<strong>Mutual fund investments are subject to market risks. Read all s
         "earn commission from asset management companies on the regular plans we transact; you are free to invest in direct plans on your own.")
 
 NAV = ('<nav class="top"><a href="/">← Real Value</a> · <a href="/mutual-fund-distributor-gujarat.html">Gujarat</a> · '
-       '<a href="/mutual-fund-distributor-bharuch.html">Bharuch</a> · <a href="/mutual-fund-distributor-ankleshwar.html">Ankleshwar</a> · '
-       '<a href="/mutual-fund-distributor-vadodara.html">Vadodara</a> · <a href="/mutual-fund-distributor-surat.html">Surat</a> · '
-       '<a href="/mutual-fund-distributor-ahmedabad.html">Ahmedabad</a> · <a href="/mutual-fund-distributor-rajkot.html">Rajkot</a> · '
-       '<a href="/nri-mutual-fund-investment-india.html">NRI</a> · <a href="/blog.html">Guides</a></nav>')
+       '<a href="/mutual-fund-distributor-india.html">India</a> · <a href="/mutual-fund-distributor-bharuch.html">Bharuch</a> · '
+       '<a href="/mutual-fund-distributor-surat.html">Surat</a> · <a href="/mutual-fund-distributor-vadodara.html">Vadodara</a> · '
+       '<a href="/mutual-fund-distributor-ahmedabad.html">Ahmedabad</a> · <a href="/mutual-fund-distributor-mumbai.html">Mumbai</a> · '
+       '<a href="/mutual-fund-distributor-delhi.html">Delhi</a> · <a href="/nri-mutual-fund-investment-india.html">NRI</a> · '
+       '<a href="/blog.html">Guides</a></nav>')
 
 OFFICE = """<div class="card addr">
     <strong>Real Value Portfolio Management &amp; Marketing</strong>
@@ -177,6 +178,23 @@ def page(p):
 </html>
 """
 
+
+CHECK = """  <table class="tbl">
+    <tr><th>Check</th><th>How</th><th>Real Value</th></tr>
+    <tr><td>Registration</td><td>Search the ARN on AMFI's “Locate a Mutual Fund Distributor”</td><td>ARN 24454</td></tr>
+    <tr><td>Track record</td><td>How long they've been through crashes with clients</td><td>Since 1994: 2000, 2008, 2020</td></tr>
+    <tr><td>Scale</td><td>How many families trust them</td><td>1,000+ investors, ₹100 Cr+ AUM</td></tr>
+    <tr><td>Reputation</td><td>Google reviews from real clients</td><td>5.0 from 63 reviews</td></tr>
+    <tr><td>Honesty about pay</td><td>Ask how they earn</td><td>Commission from fund houses on regular plans. We say so upfront.</td></tr>
+  </table>"""
+
+ONLINE = """  <h2>How it works online</h2>
+  <ol class="steps">
+    <li><strong>A call first.</strong> Video or phone, at a time that suits you. We ask what the money is for before anything else.</li>
+    <li><strong>Send what you hold.</strong> A CAS statement or app screenshots over WhatsApp. We review overlap, cost and fit, free.</li>
+    <li><strong>KYC and setup online.</strong> KYC, the SIP bank mandate and your online account are all done without a branch visit.</li>
+    <li><strong>We stay on it.</strong> Annual reviews, step-ups, and a call when markets fall and everyone wants to sell.</li>
+  </ol>"""
 
 PROCESS = """  <h2>How it works</h2>
   <ol class="steps">
@@ -360,7 +378,7 @@ PAGES = [
   <p>KYC, onboarding, SIP registration and every transaction can be done online, so where you live in Gujarat doesn't change what you get.</p>
 
   <h2>Beyond Gujarat</h2>
-  <p>Our 1,000+ investors are spread across India, and we work with NRI investors in 16 countries, including the US, UK, Canada, the Gulf and East Africa. Nothing in the process needs an office visit, so it works the same from Mumbai or New Jersey as from Bharuch. See <a href="/nri-mutual-fund-investment-india.html">NRI investing</a>.</p>
+  <p>Our 1,000+ investors are spread across India, and we work with NRI investors in 16 countries, including the US, UK, Canada, Germany and Poland. In India, our investors live in Gujarat, Maharashtra, Delhi, Rajasthan, Uttar Pradesh and Goa. Nothing in the process needs an office visit. See <a href="/mutual-fund-distributor-india.html">investing with us from anywhere in India</a>. See <a href="/nri-mutual-fund-investment-india.html">NRI investing</a>.</p>
 
 """ + PROCESS,
   "faq": [
@@ -438,15 +456,125 @@ PAGES = [
   "next": '<a href="/mutual-fund-distributor-gujarat.html">Across Gujarat</a> · <a href="/mutual-fund-distributor-surat.html">Surat business families</a> · <a href="/blog/hni-wealth-management-gujarat.html">Wealth management in Gujarat</a>',
  },
  {
+  "slug": "mutual-fund-distributor-india",
+  "crumb": "Mutual Fund Distributor Across India",
+  "place": "India",
+  "title": "Online Mutual Fund Distributor Across India | Since 1994, 1,000+ Investors | Real Value",
+  "og": "Mutual Fund Distributor for Investors Across India | Real Value",
+  "desc": "AMFI-registered mutual fund distributor working online with investors across India since 1994 (ARN 24454): Gujarat, Maharashtra, Delhi, Rajasthan, Uttar Pradesh, Goa. 1,000+ investors, ₹100 Cr+ AUM. Free review on WhatsApp.",
+  "h1": "Mutual Fund Distributor for Investors Across India",
+  "lede": "Real Value is a family mutual fund practice in Bharuch, Gujarat, running since 1994. Our 1,000+ investors live across Gujarat, Maharashtra, Delhi, Rajasthan, Uttar Pradesh and Goa, and abroad in the US, UK, Canada, Germany and Poland. Apart from visiting our office, everything happens online.",
+  "areas": [("Country", "India"), ("State", "Gujarat"), ("State", "Maharashtra"), ("State", "Delhi"), ("State", "Rajasthan"), ("State", "Uttar Pradesh"), ("State", "Goa")],
+  "wa": "Hi, I'd like a free mutual fund portfolio review.",
+  "body": """  <h2>Looking for the best mutual fund advisor in India?</h2>
+  <p>Nobody can honestly claim that title. AMFI doesn't rank distributors and SEBI doesn't rank advisers, and anyone calling themselves the best is telling you about their marketing. Here is what you can actually check, in about ten minutes:</p>
+""" + CHECK + """
+  <p>One distinction matters. A <strong>mutual fund distributor</strong> (that's us) helps you choose, buy and hold funds and earns commission on regular plans. A <strong>SEBI-registered investment adviser</strong> charges a fee and can recommend direct plans. Read <a href="/blog/mutual-fund-distributor-vs-investment-adviser.html">distributor vs adviser</a>.</p>
+
+  <h2>Where our investors are</h2>
+  <table class="tbl">
+    <tr><th>State</th><th>How we work</th></tr>
+    <tr><td><a href="/mutual-fund-distributor-gujarat.html">Gujarat</a></td><td>In person at our Bharuch office for South Gujarat; online everywhere else</td></tr>
+    <tr><td>Maharashtra: <a href="/mutual-fund-distributor-mumbai.html">Mumbai &amp; Pune</a></td><td>Online, over WhatsApp and video</td></tr>
+    <tr><td><a href="/mutual-fund-distributor-delhi.html">Delhi NCR</a></td><td>Online, over WhatsApp and video</td></tr>
+    <tr><td>Rajasthan</td><td>Online, over WhatsApp and video</td></tr>
+    <tr><td>Uttar Pradesh</td><td>Online, over WhatsApp and video</td></tr>
+    <tr><td>Goa</td><td>Online, over WhatsApp and video</td></tr>
+  </table>
+
+  <h2>Why investors outside Gujarat use a Bharuch practice</h2>
+  <ul>
+    <li><strong>One person who knows your whole picture.</strong> Not a call centre and not an app. The same family has run this practice for three decades.</li>
+    <li><strong>Behaviour over products.</strong> Most investors lose more to stopping SIPs in a fall than to fund choice. Our job is to keep the plan on track when markets don't.</li>
+    <li><strong>Families split across cities and countries.</strong> Parents in Gujarat, children in Mumbai or abroad: we plan the family's money together.</li>
+  </ul>
+
+""" + ONLINE + """
+
+  <h2>Investing from abroad</h2>
+  <p>NRI investors work with us from the <a href="/nri-mutual-funds-usa.html">USA</a>, <a href="/nri-mutual-funds-uk.html">UK</a>, <a href="/nri-mutual-funds-canada.html">Canada</a>, <a href="/nri-mutual-funds-germany.html">Germany</a> and <a href="/nri-mutual-funds-poland.html">Poland</a>. See <a href="/nri-mutual-fund-investment-india.html">NRI investing</a>.</p>""",
+  "faq": [
+   ("Who is the best mutual fund advisor in India?", "No one can honestly claim to be the best: AMFI does not rank distributors and SEBI does not rank advisers. Check what you can verify: registration, years in practice, number of investors, reviews, and whether they are upfront about how they are paid. Real Value is an AMFI-registered mutual fund distributor (ARN 24454), not a SEBI-registered adviser, operating since 1994 with 1,000+ investors and ₹100 Cr+ AUM, rated 5.0 on Google from 63 reviews."),
+   ("Can I invest through you if I don't live in Gujarat?", "Yes. Our investors live in Gujarat, Maharashtra, Delhi, Rajasthan, Uttar Pradesh and Goa. KYC, SIP setup and reviews are all done online."),
+   ("Do I ever need to visit Bharuch?", "No. You're welcome at our College Road office, but nothing in the process requires a visit."),
+   ("Is the portfolio review free?", "Yes. No fee and no obligation to invest through us."),
+  ],
+  "next": '<a href="/mutual-fund-distributor-gujarat.html">Across Gujarat</a> · <a href="/nri-mutual-fund-investment-india.html">NRI investing</a> · <a href="/blog/how-much-invest-per-month.html">How much to invest per month</a>',
+ },
+ {
+  "slug": "mutual-fund-distributor-mumbai",
+  "crumb": "Mutual Fund Distributor for Mumbai & Pune",
+  "place": "Mumbai, Maharashtra, India",
+  "title": "Mutual Fund Distributor for Mumbai &amp; Pune | Online, Since 1994 | Real Value (ARN 24454)",
+  "og": "Mutual Fund Distributor for Mumbai &amp; Pune | Real Value",
+  "desc": "Mutual fund distributor working online with Mumbai and Pune investors (ARN 24454, since 1994). SIP plans next to EMIs, ESOP and RSU concentration, portfolio clean-ups. 1,000+ investors. Free review on WhatsApp.",
+  "h1": "Mutual Fund Distributor for Mumbai &amp; Pune",
+  "lede": "Real Value works online with investors in Mumbai and Pune from our office in Bharuch, Gujarat. Same process, same people, over WhatsApp and video.",
+  "areas": [("City", "Mumbai"), ("City", "Pune"), ("City", "Thane"), ("City", "Navi Mumbai"), ("State", "Maharashtra")],
+  "wa": "Hi, I'm in Mumbai/Pune and I'd like a free mutual fund portfolio review.",
+  "body": """  <h2>What Mumbai and Pune investors usually need</h2>
+  <h3>SIPs that survive a home loan</h3>
+  <p>A big EMI is the norm in both cities, and it's the first thing that kills a SIP. We size the SIP against your EMI and fixed costs, so it's an amount you can keep paying in your worst month, then step it up as the loan shrinks and the salary grows.</p>
+  <h3>Too much in your employer's stock</h3>
+  <p>ESOPs and RSUs can quietly become most of your net worth. We look at how much rides on one company, and plan a diversified portfolio next to it.</p>
+  <h3>Five apps, twelve funds</h3>
+  <p>Funds bought on different apps over the years usually own the same companies. A consolidated statement shows the overlap; then we simplify.</p>
+  <h3>Parents elsewhere, money everywhere</h3>
+  <p>Many families have parents in Gujarat or elsewhere and children abroad. We plan the family's money together, across cities and countries.</p>
+
+""" + ONLINE + """
+
+  <h2>Working with us from Mumbai or Pune</h2>
+  <p>We don't have an office in Maharashtra, and we don't pretend to. Our office is in Bharuch, on the Mumbai–Ahmedabad rail line, if you'd ever like to meet. Nothing needs a visit.</p>""",
+  "faq": [
+   ("Do you have an office in Mumbai or Pune?", "No. Our office is in Bharuch, Gujarat. We work with Mumbai and Pune investors over video, phone and WhatsApp; KYC and SIPs are done online."),
+   ("How much SIP can I afford with a home loan?", "Start from what's left after EMI and fixed costs in a bad month, not a good one. Set a SIP you can always pay, then step it up with each increment. We work this out with you in the free review."),
+   ("Is the review free?", "Yes, no fee and no obligation."),
+  ],
+  "next": '<a href="/mutual-fund-distributor-india.html">Investors across India</a> · <a href="/blog/step-up-top-up-sip.html">Step-up SIPs</a> · <a href="/blog/how-much-invest-per-month.html">How much to invest per month</a>',
+ },
+ {
+  "slug": "mutual-fund-distributor-delhi",
+  "crumb": "Mutual Fund Distributor for Delhi NCR",
+  "place": "Delhi, India",
+  "title": "Mutual Fund Distributor for Delhi NCR | Online, Since 1994 | Real Value (ARN 24454)",
+  "og": "Mutual Fund Distributor for Delhi NCR | Real Value",
+  "desc": "Mutual fund distributor working online with Delhi, Gurugram and Noida investors (ARN 24454, since 1994). SIPs, retirement income, property-heavy family wealth. 1,000+ investors. Free review on WhatsApp.",
+  "h1": "Mutual Fund Distributor for Delhi NCR",
+  "lede": "Real Value works online with investors in Delhi, Gurugram, Noida and the rest of NCR from our office in Bharuch, Gujarat. The whole process runs over WhatsApp and video.",
+  "areas": [("City", "New Delhi"), ("City", "Gurugram"), ("City", "Noida"), ("City", "Ghaziabad"), ("City", "Faridabad"), ("State", "Delhi")],
+  "wa": "Hi, I'm in Delhi NCR and I'd like a free mutual fund portfolio review.",
+  "body": """  <h2>What Delhi NCR investors usually need</h2>
+  <h3>Wealth that isn't all property</h3>
+  <p>A lot of NCR family wealth sits in flats and plots. Property is hard to sell in parts and impossible to rebalance. A mutual fund portfolio is the liquid slice you can actually adjust when a goal moves.</p>
+  <h3>Corporate salaries in Gurugram and Noida</h3>
+  <p>Fast-rising pay, bonuses and job switches. The plan: a SIP sized for a bad month, a step-up with every hike, and a rule for what happens to each bonus.</p>
+  <h3>Government and PSU employees</h3>
+  <p>A pension or NPS covers part of retirement. We work out the gap between that and your expenses, and how much to invest to close it.</p>
+  <h3>Retirement income</h3>
+  <p>For people near or in retirement: a monthly withdrawal plan from mutual funds, compared honestly with FDs and other options, with tax worked out.</p>
+
+""" + ONLINE + """
+
+  <h2>Working with us from Delhi</h2>
+  <p>We don't have an office in Delhi. Our office is in Bharuch, Gujarat, and Delhi investors work with us entirely online.</p>""",
+  "faq": [
+   ("Do you have an office in Delhi?", "No. Our office is in Bharuch, Gujarat. We work with Delhi NCR investors over video, phone and WhatsApp; KYC and SIPs are done online."),
+   ("I'm retiring soon. Can mutual funds pay me monthly?", "A systematic withdrawal plan (SWP) can pay a fixed amount each month. Whether it suits you depends on your corpus, other income and risk; we compare it with FDs for your case."),
+   ("Is the review free?", "Yes, no fee and no obligation."),
+  ],
+  "next": '<a href="/mutual-fund-distributor-india.html">Investors across India</a> · <a href="/blog/swp-monthly-income.html">SWP for monthly income</a> · <a href="/blog/how-to-never-run-out-of-money-in-retirement.html">Making retirement money last</a>',
+ },
+ {
   "slug": "nri-mutual-fund-investment-india",
   "crumb": "NRI Mutual Fund Investment in India",
   "title": "NRI Mutual Fund Investment in India | For Gujarati NRIs in the US, UK, Canada | Real Value",
   "og": "NRI Mutual Fund Investment in India | Real Value",
   "desc": "How NRIs invest in Indian mutual funds: NRI KYC, NRE vs NRO, US and Canada restrictions, TDS and repatriation. Real Value, AMFI-registered distributor in Bharuch, Gujarat (ARN 24454). Free review on WhatsApp.",
   "h1": "Investing in Indian Mutual Funds as an NRI",
-  "lede": "Many of the families we work with in Bharuch have a son or daughter in New Jersey, London, Toronto or Melbourne. We help NRIs invest back home: the KYC, the bank accounts, which fund houses accept you, tax at source, and getting the money out again.",
-  "areas": [("Country", "India"), ("Country", "United States"), ("Country", "United Kingdom"), ("Country", "Canada"), ("Country", "Australia"), ("Country", "United Arab Emirates")],
-  "facts": ["ARN 24454", "Since 1994", "US · UK · Canada · UAE · Australia", "Fully online"],
+  "lede": "Many of the families we work with in Bharuch have a son or daughter in the US, UK, Canada, Germany or Poland. We help NRIs invest back home: the KYC, the bank accounts, which fund houses accept you, tax at source, and getting the money out again.",
+  "areas": [("Country", "India"), ("Country", "United States"), ("Country", "United Kingdom"), ("Country", "Canada"), ("Country", "Germany"), ("Country", "Poland")],
+  "facts": ["Since 1994", "1,000+ investors", "US · UK · Canada · Germany · Poland", "Fully online", "ARN 24454"],
   "wa": "Hi, I'm an NRI and I'd like help investing in Indian mutual funds.",
   "body": """  <h2>The short version</h2>
   <p>NRIs can invest in Indian mutual funds. You need NRI KYC, an NRE or NRO bank account to invest from, and a fund house that accepts residents of your country. Gains are taxed in India at source when you redeem, and you may get credit for that tax in your country of residence under its tax treaty with India.</p>
@@ -473,6 +601,16 @@ PAGES = [
 
   <h2>Tax, in one paragraph</h2>
   <p>When you redeem, the fund house deducts tax at source (TDS) on your gains. The rate depends on the type of fund and how long you held it. Your country of residence may also tax the gain, and a tax treaty (DTAA) usually lets you claim credit for the Indian tax. US residents in particular should speak to a tax professional about how Indian funds are treated there. Read our <a href="/blog/nri-mutual-fund-taxation-and-tds.html">NRI tax and TDS guide</a>.</p>
+
+  <h2>Rules by country</h2>
+  <p>The India side is the same everywhere. What changes is whether fund houses accept you and how your home country taxes the gains:</p>
+  <ul>
+    <li><a href="/nri-mutual-funds-usa.html">NRIs in the USA</a>: FATCA, a smaller list of fund houses, PFIC rules</li>
+    <li><a href="/nri-mutual-funds-uk.html">NRIs in the UK</a>: most fund houses accept you; reporting-fund rules</li>
+    <li><a href="/nri-mutual-funds-canada.html">NRIs in Canada</a>: a smaller list of fund houses, foreign property reporting</li>
+    <li><a href="/nri-mutual-funds-germany.html">NRIs in Germany</a>: German investment fund tax and the advance lump sum</li>
+    <li><a href="/nri-mutual-funds-poland.html">NRIs in Poland</a>: the 19% capital gains tax and treaty credit</li>
+  </ul>
 
   <h2>Why NRIs use us</h2>
   <ul>
@@ -522,6 +660,113 @@ PAGES = [
   "next": '<a href="/mutual-fund-distributor-bharuch.html">Mutual fund distributor in Bharuch</a> · <a href="/blog/consolidated-account-statement-cas.html">Your consolidated account statement</a> · <a href="/blog.html">All guides</a>',
  },
 ]
+
+
+# ---- NRI country pages: the India side is shared; the home-country section is
+# deliberately short and only states rules we are sure of, with a pointer to a
+# local tax adviser. Countries = where Real Value actually has NRI investors.
+def country_page(c):
+    body = f"""  <h2>Can NRIs in {c['in']} invest in Indian mutual funds?</h2>
+  <p>{c['can']}</p>
+
+  <h2>The India side, step by step</h2>
+  <ol class="steps">
+    <li><strong>NRI KYC.</strong> PAN, passport, {c['addr']} address proof, a photo and a FATCA/CRS declaration. Verification is usually by video, so you don't need to fly home.</li>
+    <li><strong>An NRE or NRO account.</strong> NRE for money earned abroad (fully repatriable); NRO for income earned in India.</li>
+    <li><strong>The right fund houses.</strong> {c['amc']}</li>
+    <li><strong>SIP or lumpsum.</strong> Same funds and process as a resident once the paperwork is done.</li>
+    <li><strong>Tax at source in India.</strong> When you redeem, TDS is deducted on your gains first. Details in our <a href="/blog/nri-mutual-fund-taxation-and-tds.html">NRI tax and TDS guide</a>.</li>
+  </ol>
+
+  <h2>Tax in {c['name']}: what to know</h2>
+  <ul>
+{''.join(f'    <li>{x}</li>' + chr(10) for x in c['tax'])}  </ul>
+  <p>We handle the India side. For your {c['name']} tax return, speak to a tax adviser in {c['name']} who knows foreign funds, and bring them your capital gains statement, which we help you get.</p>
+
+  <h2>Why NRIs in {c['name']} use us</h2>
+  <ul>
+    <li><strong>We already work with NRI investors in {c['name']}.</strong> The paperwork for your country isn't new to us.</li>
+    <li><strong>Time zones handled.</strong> WhatsApp, and calls scheduled for your evening.</li>
+    <li><strong>Your parents can visit us.</strong> Our office is on College Road in Bharuch; family members in India are welcome.</li>
+  </ul>"""
+    return {
+        "slug": f"nri-mutual-funds-{c['slug']}",
+        "crumb": f"Indian Mutual Funds for NRIs in {c['name']}",
+        "place": "India",
+        "title": f"Indian Mutual Funds for NRIs in {c['name']}: {c['hook']} | Real Value",
+        "og": f"Indian Mutual Funds for NRIs in {c['name']} | Real Value",
+        "desc": c["desc"],
+        "h1": f"Indian Mutual Funds for NRIs in {c['name']}",
+        "lede": f"Real Value works with NRI investors in {c['name']} from our office in Bharuch, Gujarat, running since 1994. {c['lede']}",
+        "areas": [("Country", c["country"]), ("Country", "India")],
+        "facts": ["Since 1994", "1,000+ investors", f"NRI investors in {c['name']}", "Fully online", "ARN 24454"],
+        "wa": f"Hi, I'm an NRI in {c['name']} and I'd like help investing in Indian mutual funds.",
+        "body": body,
+        "faq": c["faq"] + [("Is the review free?", "Yes. No fee and no obligation.")],
+        "next": '<a href="/nri-mutual-fund-investment-india.html">NRI investing overview</a> · <a href="/blog/kyc-for-nri-investors.html">NRI KYC</a> · <a href="/blog/nri-repatriation-of-mutual-fund-proceeds.html">Repatriation</a>',
+    }
+
+
+COUNTRIES = [
+ dict(slug="usa", name="the USA", country="United States", **{"in": "the USA"}, addr="US",
+  hook="FATCA, PFIC and Which Fund Houses Accept You",
+  desc="Yes, NRIs in the USA can invest in Indian mutual funds, but only with fund houses that accept US residents. FATCA, PFIC, TDS and repatriation explained. Real Value, ARN 24454, since 1994.",
+  lede="US residents can invest in India; the hard part is choosing fund houses that accept you and understanding how the US taxes Indian funds.",
+  can="Yes. Because of FATCA reporting, only some Indian fund houses accept investments from US residents, and some ask for extra declarations at the time of investing. The menu is smaller, not empty. We check which fund houses currently accept your situation before you fill a single form.",
+  amc="For US residents this is the step that matters most. We confirm current acceptance before you apply; it changes from time to time.",
+  tax=["The US taxes its residents on worldwide income, so gains on Indian funds are reportable in the US too.",
+       "Indian mutual funds are generally treated as <strong>PFICs</strong> (passive foreign investment companies) under US tax law. PFIC rules can mean a higher US tax bill and a Form 8621 filing. This is the single most important thing to discuss with a US tax professional before you invest.",
+       "If your foreign accounts together cross USD 10,000 at any point in the year, you file an FBAR.",
+       "The India–US tax treaty generally lets you claim credit for tax already deducted in India."],
+  faq=[("Can a US citizen or green card holder invest in Indian mutual funds?", "Yes, with fund houses that accept US residents. Some ask for additional declarations. We tell you which ones currently accept your situation."),
+       ("Are Indian mutual funds PFICs for US tax?", "Generally, yes. PFIC rules can increase your US tax and require Form 8621. Speak to a US tax professional before investing.")]),
+ dict(slug="uk", name="the UK", country="United Kingdom", **{"in": "the UK"}, addr="UK",
+  hook="KYC, TDS and UK Tax",
+  desc="NRIs in the UK can invest in most Indian mutual funds. NRI KYC, NRE vs NRO, TDS, repatriation, and why UK reporting-fund rules matter. Real Value, ARN 24454, since 1994.",
+  lede="UK residents don't face the restrictions that US and Canada residents do, so most fund houses are open to you.",
+  can="Yes. UK residents don't face the FATCA-related restrictions that US and Canada residents do, so most Indian fund houses accept you once your NRI KYC is complete.",
+  amc="UK residents can invest with most fund houses; we still confirm before you apply.",
+  tax=["The UK generally taxes its residents on worldwide income and gains.",
+       "Most Indian mutual funds are not on HMRC's list of <strong>reporting funds</strong>. Gains on non-reporting offshore funds are generally taxed as income, not as capital gains, which usually means a higher rate.",
+       "The India–UK tax treaty generally lets you claim credit for tax deducted in India."],
+  faq=[("Can NRIs in the UK invest in Indian mutual funds?", "Yes. UK residents can invest with most Indian fund houses after completing NRI KYC, from an NRE or NRO account."),
+       ("How are Indian mutual fund gains taxed in the UK?", "Most Indian funds are non-reporting funds for HMRC, so gains are generally taxed as income rather than capital gains. Confirm with a UK tax adviser.")]),
+ dict(slug="canada", name="Canada", country="Canada", **{"in": "Canada"}, addr="Canadian",
+  hook="Which Fund Houses Accept You, T1135 and Tax",
+  desc="NRIs in Canada can invest in Indian mutual funds with fund houses that accept Canadian residents. KYC, TDS, T1135 reporting and repatriation. Real Value, ARN 24454, since 1994.",
+  lede="Canadian residents can invest in India, but the list of fund houses that accept you is shorter than for most countries.",
+  can="Yes. Like US residents, Canada residents can invest only with fund houses that accept them, and some ask for additional documents. We check current acceptance before you apply.",
+  amc="For Canada residents this is the step that matters most. We confirm current acceptance before you apply.",
+  tax=["Canada taxes its residents on worldwide income, so gains on Indian funds are reportable in Canada.",
+       "If the total cost of your foreign property (including Indian mutual funds) is more than CAD 100,000 at any time in the year, you file Form <strong>T1135</strong>.",
+       "The India–Canada tax treaty generally lets you claim a foreign tax credit for tax deducted in India."],
+  faq=[("Can NRIs in Canada invest in Indian mutual funds?", "Yes, with fund houses that accept Canadian residents. The list is smaller than for most countries; we tell you which ones currently accept you."),
+       ("Do I need to report Indian mutual funds in Canada?", "If the cost of your foreign property is over CAD 100,000 at any time in the year, you file Form T1135. Confirm details with a Canadian tax adviser.")]),
+ dict(slug="germany", name="Germany", country="Germany", **{"in": "Germany"}, addr="German",
+  hook="KYC, TDS and German Fund Tax",
+  desc="NRIs in Germany can invest in most Indian mutual funds. NRI KYC, NRE vs NRO, TDS, and how German investment fund tax (Vorabpauschale) applies. Real Value, ARN 24454, since 1994.",
+  lede="Germany isn't one of the restricted countries, so most fund houses are open to you; the extra work is on the German tax side.",
+  can="Yes. Residents of Germany don't face the restrictions US and Canada residents do, so most Indian fund houses accept you once your NRI KYC is complete.",
+  amc="Residents of Germany can invest with most fund houses; we still confirm before you apply.",
+  tax=["Germany taxes its residents on worldwide investment income, including gains on Indian funds.",
+       "Indian mutual funds fall under Germany's Investment Tax Act (<strong>InvStG</strong>) as foreign investment funds. That includes the annual advance lump sum (<strong>Vorabpauschale</strong>) on accumulating funds, and a partial exemption (<strong>Teilfreistellung</strong>) for funds that qualify as equity funds.",
+       "Foreign funds are usually declared in Anlage KAP-INV of your German return.",
+       "The India–Germany tax treaty generally lets you claim credit for tax deducted in India."],
+  faq=[("Can Indians living in Germany invest in Indian mutual funds?", "Yes. As an NRI you can invest with most Indian fund houses after NRI KYC, from an NRE or NRO account."),
+       ("How does Germany tax Indian mutual funds?", "As foreign investment funds under the InvStG, including the Vorabpauschale and partial exemptions for equity funds. Confirm with a German tax adviser (Steuerberater).")]),
+ dict(slug="poland", name="Poland", country="Poland", **{"in": "Poland"}, addr="Polish",
+  hook="KYC, TDS and Polish Tax",
+  desc="NRIs in Poland can invest in most Indian mutual funds. NRI KYC, NRE vs NRO, TDS, repatriation, and Poland's 19% tax on capital gains. Real Value, ARN 24454, since 1994.",
+  lede="Poland isn't one of the restricted countries, so most fund houses are open to you.",
+  can="Yes. Residents of Poland don't face the restrictions US and Canada residents do, so most Indian fund houses accept you once your NRI KYC is complete.",
+  amc="Residents of Poland can invest with most fund houses; we still confirm before you apply.",
+  tax=["Poland taxes its residents on worldwide income.",
+       "Capital gains, including gains on foreign funds, are generally taxed at a flat <strong>19%</strong> and declared on <strong>PIT-38</strong>.",
+       "The India–Poland tax treaty generally lets you credit tax deducted in India against Polish tax."],
+  faq=[("Can Indians living in Poland invest in Indian mutual funds?", "Yes. As an NRI you can invest with most Indian fund houses after NRI KYC, from an NRE or NRO account."),
+       ("How are Indian mutual fund gains taxed in Poland?", "Generally at the flat 19% capital gains rate, declared on PIT-38, with credit for Indian tax under the treaty. Confirm with a Polish tax adviser.")]),
+]
+PAGES += [country_page(c) for c in COUNTRIES]
 
 
 def main():
