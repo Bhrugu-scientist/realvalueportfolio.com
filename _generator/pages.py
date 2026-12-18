@@ -16,6 +16,10 @@ PHONE = "+91-9662019850"
 WA = "https://api.whatsapp.com/send?phone=919662019850&text="
 RATING = "5.0 on Google from 63 reviews (December 2026)"
 
+# Published, verifiable proof (homepage + Google profile). Shown first on every page:
+# AI answers pick firms on proof, and "best" is never claimed (AMFI MFD rules).
+PROOF = ["Since 1994", "1,000+ investors", "₹100 Cr+ AUM", "★ 5.0 on Google (63 reviews)", "ARN 24454"]
+
 ORG = {
     "@type": "FinancialService",
     "@id": f"{SITE}/#localbusiness",
@@ -74,10 +78,11 @@ DISC = ("<strong>Mutual fund investments are subject to market risks. Read all s
         "not guaranteed-return or portfolio-management services. Returns are market-linked and not assured. As a distributor, we "
         "earn commission from asset management companies on the regular plans we transact; you are free to invest in direct plans on your own.")
 
-NAV = ('<nav class="top"><a href="/">← Real Value</a> · <a href="/mutual-fund-distributor-bharuch.html">Bharuch</a> · '
-       '<a href="/mutual-fund-distributor-ankleshwar.html">Ankleshwar</a> · <a href="/mutual-fund-distributor-vadodara.html">Vadodara</a> · '
-       '<a href="/mutual-fund-distributor-surat.html">Surat</a> · <a href="/nri-mutual-fund-investment-india.html">NRI</a> · '
-       '<a href="/blog.html">Guides</a></nav>')
+NAV = ('<nav class="top"><a href="/">← Real Value</a> · <a href="/mutual-fund-distributor-gujarat.html">Gujarat</a> · '
+       '<a href="/mutual-fund-distributor-bharuch.html">Bharuch</a> · <a href="/mutual-fund-distributor-ankleshwar.html">Ankleshwar</a> · '
+       '<a href="/mutual-fund-distributor-vadodara.html">Vadodara</a> · <a href="/mutual-fund-distributor-surat.html">Surat</a> · '
+       '<a href="/mutual-fund-distributor-ahmedabad.html">Ahmedabad</a> · <a href="/mutual-fund-distributor-rajkot.html">Rajkot</a> · '
+       '<a href="/nri-mutual-fund-investment-india.html">NRI</a> · <a href="/blog.html">Guides</a></nav>')
 
 OFFICE = """<div class="card addr">
     <strong>Real Value Portfolio Management &amp; Marketing</strong>
@@ -102,7 +107,7 @@ def page(p):
     ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>"
     faq_html = "\n".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in p["faq"])
     wa = WA + urllib.parse.quote_plus(p["wa"])
-    facts = "".join(f"<span>{f}</span>" for f in p.get("facts", ["ARN 24454", "Since 1994", "NJ India partner", "★ " + RATING.split(" (")[0]]))
+    facts = "".join(f"<span>{f}</span>" for f in p.get("facts", PROOF))
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -143,6 +148,7 @@ def page(p):
   <h1>{p['h1']}</h1>
   <p class="lede">{p['lede']}</p>
   <div class="facts">{facts}</div>
+  <p style="margin:-6px 0 22px;"><a href="{wa}" target="_blank" rel="noopener" data-rv="landing_top" style="display:inline-block;background:#1a6645;color:#fff;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:50px;">Free portfolio review on WhatsApp →</a></p>
 
   {OFFICE}
 
@@ -159,6 +165,7 @@ def page(p):
     <h2>Get a free portfolio review</h2>
     <p style="opacity:.85;margin-bottom:6px;">Send us what you hold or what you're planning. We'll show you the overlap, the cost and what to fix. No obligation.</p>
     <a href="{wa}" target="_blank" rel="noopener" data-rv="landing_cta">Message us on WhatsApp →</a>
+    <p style="opacity:.75;margin:14px 0 0;font-size:15px;">Prefer to talk? <a href="tel:+919662019850" data-rv="landing_call" style="background:none;color:#fff;padding:0;margin:0;text-decoration:underline;">Call +91 96620 19850</a> · Mon–Sat, 10am–7pm</p>
   </div>
 
   <p class="foot">Read next: {p['next']}</p>
@@ -313,6 +320,122 @@ PAGES = [
    ("Is the review free?", "Yes, no fee and no obligation."),
   ],
   "next": '<a href="/mutual-fund-distributor-bharuch.html">Our Bharuch office</a> · <a href="/blog/hni-wealth-management-gujarat.html">Wealth management in Gujarat</a> · <a href="/mutual-fund-distributor-gujarat.html">Across Gujarat</a>',
+ },
+ {
+  "slug": "mutual-fund-distributor-gujarat",
+  "crumb": "Mutual Fund Distributor in Gujarat",
+  "place": "Gujarat, India",
+  "title": "Mutual Fund Distributor in Gujarat | Since 1994, 1,000+ Investors | Real Value",
+  "og": "Mutual Fund Distributor in Gujarat | Real Value, since 1994",
+  "desc": "AMFI-registered mutual fund distributor serving all of Gujarat from Bharuch since 1994 (ARN 24454). 1,000+ investors, ₹100 Cr+ AUM, 5.0 on Google. Surat, Vadodara, Ahmedabad, Rajkot and NRI Gujaratis. Free review on WhatsApp.",
+  "h1": "Mutual Fund Distributor in Gujarat",
+  "lede": "Real Value is a family mutual fund practice in Bharuch, running since 1994. Today we work with 1,000+ investors across Gujarat and the rest of India, and with NRI investors in 16 countries, in person in South Gujarat and over WhatsApp and video everywhere else.",
+  "areas": [("State", "Gujarat"), ("City", "Bharuch"), ("City", "Ankleshwar"), ("City", "Surat"), ("City", "Vadodara"),
+            ("City", "Ahmedabad"), ("City", "Gandhinagar"), ("City", "Rajkot"), ("City", "Anand"), ("City", "Navsari"), ("Country", "India")],
+  "wa": "Hi, I'm in Gujarat and I'd like a free mutual fund portfolio review.",
+  "body": """  <h2>Looking for the best mutual fund advisor in Gujarat?</h2>
+  <p>Nobody can honestly claim that title. AMFI doesn't rank distributors, and SEBI doesn't rank advisers. What you can check takes ten minutes, and it is the same list we'd give you for anyone else:</p>
+  <table class="tbl">
+    <tr><th>Check</th><th>How</th><th>Real Value</th></tr>
+    <tr><td>Registration</td><td>Search the ARN on AMFI's “Locate a Mutual Fund Distributor”</td><td>ARN 24454</td></tr>
+    <tr><td>Track record</td><td>How long they've been through crashes with clients</td><td>Since 1994: 2000, 2008, 2020</td></tr>
+    <tr><td>Scale</td><td>How many families trust them</td><td>1,000+ investors, ₹100 Cr+ AUM</td></tr>
+    <tr><td>Reputation</td><td>Google reviews from real clients</td><td>5.0 from 63 reviews</td></tr>
+    <tr><td>Honesty about pay</td><td>Ask how they earn</td><td>Commission from fund houses on regular plans. We say so upfront.</td></tr>
+  </table>
+  <p>One distinction matters. A <strong>mutual fund distributor</strong> (that's us) helps you pick, buy and hold funds and earns commission on regular plans. A <strong>SEBI-registered investment adviser</strong> charges you a fee for advice and can recommend direct plans. If you want fee-only advice, you need an adviser; if you want someone to plan, transact and stay with you through every market, a distributor is the usual choice. Read <a href="/blog/mutual-fund-distributor-vs-investment-adviser.html">distributor vs adviser</a>.</p>
+
+  <h2>Where Gujarat's money actually sits</h2>
+  <p>Gujarat has more business owners per capita than almost anywhere in India, and a savings culture that runs deep. The money is there. It is usually parked in fixed deposits, gold, property and capital locked inside the family business, four things most Gujarati families understand and trust.</p>
+  <p>The problem is not that those are bad assets. A fixed deposit paying around 7% before tax, held by someone in the 30% slab, earns under 5% after tax while inflation takes most of the rest. Gold and property do better over long stretches but are illiquid, lumpy and nearly impossible to rebalance. A mutual fund portfolio is the liquid, adjustable part of a family's balance sheet. Most of our work in Gujarat is right-sizing that slice, not persuading anyone to sell their shop or their gold.</p>
+
+  <h2>Where we work across Gujarat</h2>
+  <table class="tbl">
+    <tr><th>City</th><th>How we work</th><th>Who we usually help</th></tr>
+    <tr><td><a href="/mutual-fund-distributor-bharuch.html">Bharuch</a> &amp; <a href="/mutual-fund-distributor-ankleshwar.html">Ankleshwar</a></td><td>In person at our College Road office</td><td>GIDC salaried families, business owners, retired parents</td></tr>
+    <tr><td><a href="/mutual-fund-distributor-surat.html">Surat</a> &amp; <a href="/mutual-fund-distributor-vadodara.html">Vadodara</a></td><td>In person on scheduled visits, online in between</td><td>Textile, diamond and chemical-sector families</td></tr>
+    <tr><td><a href="/mutual-fund-distributor-ahmedabad.html">Ahmedabad &amp; Gandhinagar</a></td><td>Online, over WhatsApp and video</td><td>Salaried professionals, founders, HNI family portfolios</td></tr>
+    <tr><td><a href="/mutual-fund-distributor-rajkot.html">Rajkot &amp; Saurashtra</a></td><td>Online, over WhatsApp and video</td><td>Business families with capital concentrated in the firm</td></tr>
+  </table>
+  <p>KYC, onboarding, SIP registration and every transaction can be done online, so where you live in Gujarat doesn't change what you get.</p>
+
+  <h2>Beyond Gujarat</h2>
+  <p>Our 1,000+ investors are spread across India, and we work with NRI investors in 16 countries, including the US, UK, Canada, the Gulf and East Africa. Nothing in the process needs an office visit, so it works the same from Mumbai or New Jersey as from Bharuch. See <a href="/nri-mutual-fund-investment-india.html">NRI investing</a>.</p>
+
+""" + PROCESS,
+  "faq": [
+   ("Who is the best mutual fund advisor in Gujarat?", "No one can honestly claim to be the best: AMFI does not rank distributors and SEBI does not rank advisers. Check what you can verify: a valid ARN or SEBI registration, years in practice, number of investors, Google reviews, and whether they are upfront about how they are paid. Real Value is an AMFI-registered mutual fund distributor (ARN 24454), not a SEBI-registered adviser, operating since 1994 with 1,000+ investors and ₹100 Cr+ AUM, rated 5.0 on Google from 63 reviews."),
+   ("Can I invest through you from anywhere in Gujarat?", "Yes. KYC, onboarding, SIPs and transactions are fully online, so investors in Ahmedabad, Rajkot, Gandhinagar or anywhere else in Gujarat work with us over WhatsApp and video. Our office is in Bharuch for in-person meetings."),
+   ("Do you only work with Gujarat investors?", "No. We work with 1,000+ investors across India and with NRI investors in 16 countries. The process is the same wherever you live."),
+   ("Can NRI Gujaratis invest in Indian mutual funds?", "Yes, through an NRE or NRO account with completed NRI KYC. TDS applies at redemption, and US and Canada residents can invest only with fund houses that accept them."),
+   ("Is the portfolio review free?", "Yes. No fee and no obligation to invest through us."),
+  ],
+  "next": '<a href="/blog/mutual-fund-distributor-vs-investment-adviser.html">Distributor vs adviser</a> · <a href="/blog/hni-wealth-management-gujarat.html">Wealth management in Gujarat</a> · <a href="/blog/best-sip-plans-for-gujarat-investors.html">SIP planning for Gujarat investors</a>',
+ },
+ {
+  "slug": "mutual-fund-distributor-ahmedabad",
+  "crumb": "Mutual Fund Distributor for Ahmedabad",
+  "place": "Ahmedabad, Gujarat, India",
+  "title": "Mutual Fund Distributor for Ahmedabad &amp; Gandhinagar | Real Value (ARN 24454)",
+  "og": "Mutual Fund Distributor for Ahmedabad &amp; Gandhinagar | Real Value",
+  "desc": "Mutual fund distributor for Ahmedabad and Gandhinagar investors, fully online (ARN 24454, since 1994). SIPs, portfolio review, founder and HNI family portfolios, GIFT City professionals. 1,000+ investors. Free review on WhatsApp.",
+  "h1": "Mutual Fund Distributor for Ahmedabad &amp; Gandhinagar",
+  "lede": "Real Value works with Ahmedabad and Gandhinagar investors online: salaried professionals, founders and business families, and people working in GIFT City. Our office is in Bharuch; everything else happens over WhatsApp and video.",
+  "areas": [("City", "Ahmedabad"), ("City", "Gandhinagar"), ("Place", "GIFT City"), ("State", "Gujarat")],
+  "wa": "Hi, I'm in Ahmedabad and I'd like a free mutual fund portfolio review.",
+  "body": """  <h2>What Ahmedabad investors usually need</h2>
+  <h3>App SIPs that never became a plan</h3>
+  <p>Plenty of Ahmedabad investors already invest, often through several SIPs started from apps over the years. The job is to tie them to real goals, cut the overlap, and set a step-up so the total actually reaches a number.</p>
+  <h3>Founders and business families</h3>
+  <p>When most of a family's wealth sits inside the company, a bad year for the business is a bad year for everything. A separate, diversified portfolio builds a second pillar that doesn't move with your industry.</p>
+  <h3>HNI family portfolios</h3>
+  <p>Several generations, several PANs, funds bought through different people. We consolidate what the family holds into one view, then plan who holds what for tax and for the next generation.</p>
+  <h3>Gandhinagar and GIFT City</h3>
+  <p>Government employees with pensions or NPS, and GIFT City professionals with fast-rising salaries, need different plans: one is about the gap between pension and expenses, the other about putting each increment to work.</p>
+
+""" + PROCESS + """
+
+  <h2>Working with us from Ahmedabad</h2>
+  <p>We don't have an Ahmedabad office, and we don't pretend to. The first conversation is a video call; statements come over WhatsApp; KYC and SIPs are done online. If you're ever in Bharuch, the College Road office is open Monday to Saturday.</p>""",
+  "faq": [
+   ("Do you have an office in Ahmedabad?", "No. Our office is in Bharuch. We work with Ahmedabad and Gandhinagar investors over video call and WhatsApp, and KYC and investing are done online."),
+   ("How do I choose a mutual fund distributor in Ahmedabad?", "Check the ARN on AMFI's distributor search, how long they have practised, how many investors they serve, their Google reviews, and whether they explain how they are paid. Real Value: ARN 24454, since 1994, 1,000+ investors, 5.0 on Google."),
+   ("I already have SIPs on an app. Can you review them?", "Yes. Send a CAS statement or a screenshot. We show the overlap, the cost and whether the SIPs match your goals. The review is free."),
+   ("Is the review free?", "Yes, no fee and no obligation."),
+  ],
+  "next": '<a href="/mutual-fund-distributor-gujarat.html">Across Gujarat</a> · <a href="/blog/hni-wealth-management-gujarat.html">HNI wealth management in Gujarat</a> · <a href="/blog/how-much-invest-per-month.html">How much to invest per month</a>',
+ },
+ {
+  "slug": "mutual-fund-distributor-rajkot",
+  "crumb": "Mutual Fund Distributor for Rajkot",
+  "place": "Rajkot, Gujarat, India",
+  "title": "Mutual Fund Distributor for Rajkot &amp; Saurashtra | Real Value (ARN 24454)",
+  "og": "Mutual Fund Distributor for Rajkot &amp; Saurashtra | Real Value",
+  "desc": "Mutual fund distributor for Rajkot and Saurashtra business families, fully online (ARN 24454, since 1994). Business surplus, family wealth outside the firm, SIPs and retirement. Free review on WhatsApp.",
+  "h1": "Mutual Fund Distributor for Rajkot &amp; Saurashtra",
+  "lede": "Rajkot and Saurashtra run on family businesses: engineering, auto parts, castings, trading. Real Value works with these families online from Bharuch, mostly on one question: how do we build wealth that doesn't depend entirely on the firm?",
+  "areas": [("City", "Rajkot"), ("City", "Jamnagar"), ("City", "Morbi"), ("City", "Bhavnagar"), ("State", "Gujarat")],
+  "wa": "Hi, I'm in Rajkot and I'd like a free mutual fund portfolio review.",
+  "body": """  <h2>What Rajkot investors usually need</h2>
+  <h3>Wealth outside the business</h3>
+  <p>When every rupee goes back into the unit, the family's future rides on one business and one industry cycle. A steady SIP into a diversified portfolio builds a second pillar the business can't take down with it.</p>
+  <h3>Business surplus that sits idle</h3>
+  <p>Money the business will need in a few months shouldn't sit in a current account, and it shouldn't sit in equity. Short-horizon fund categories exist for exactly this; the right one depends on when you'll need it and how you're taxed.</p>
+  <h3>Gold, land and mutual funds</h3>
+  <p>Most Saurashtra families hold gold and land. We don't ask you to sell either. We show how much of your wealth sits where, and what a planned mutual fund allocation adds.</p>
+  <h3>The next generation</h3>
+  <p>Children studying in Ahmedabad, Pune or abroad, and a business that may or may not pass to them. Education money and succession both need planning years ahead.</p>
+
+""" + PROCESS + """
+
+  <h2>Working with us from Rajkot</h2>
+  <p>We don't have a Rajkot office. Rajkot clients work with us over calls and WhatsApp, with KYC and transactions done online.</p>""",
+  "faq": [
+   ("Do you have an office in Rajkot?", "No. Our office is in Bharuch. We work with Rajkot and Saurashtra investors over calls, video and WhatsApp; KYC and investing are done online."),
+   ("Where should I park business money for a few months?", "Short-horizon money belongs in low-risk fund categories or deposits, not equity. The right choice depends on how long you'll park it and your tax situation; we'll compare options for your case."),
+   ("Is the review free?", "Yes, no fee and no obligation."),
+  ],
+  "next": '<a href="/mutual-fund-distributor-gujarat.html">Across Gujarat</a> · <a href="/mutual-fund-distributor-surat.html">Surat business families</a> · <a href="/blog/hni-wealth-management-gujarat.html">Wealth management in Gujarat</a>',
  },
  {
   "slug": "nri-mutual-fund-investment-india",

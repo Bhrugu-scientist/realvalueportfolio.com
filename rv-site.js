@@ -55,6 +55,16 @@
       document.body.appendChild(a);
     }
 
+    // Article bottom CTAs used to link to /#contact (an extra page, and untracked).
+    // Send them straight to WhatsApp with a message that names the article.
+    if (isArticle) {
+      document.querySelectorAll('.cta a[href*="#contact"]').forEach(function (b) {
+        b.href = WA + encodeURIComponent(msg);
+        b.target = "_blank"; b.rel = "noopener";
+        b.setAttribute("data-rv", "article_bottom");
+      });
+    }
+
     var ans = isArticle && document.querySelector(".answer");
     if (ans && !document.querySelector(".rv-mid")) {
       var box = document.createElement("div");
@@ -62,6 +72,25 @@
       box.innerHTML = "<p><strong>Want this worked out for your own money?</strong> Send us your goal on WhatsApp. Free review, no obligation.</p>" +
         '<a target="_blank" rel="noopener" data-rv="article_mid" href="' + WA + encodeURIComponent(msg) + '">Chat on WhatsApp</a>';
       ans.parentNode.insertBefore(box, ans.nextSibling);
+    }
+
+    // CTA exposure: log each placement once when it is actually seen, so clicks
+    // can be read as a rate per placement (cta_view -> whatsapp_click by label).
+    if (window.IntersectionObserver && window.posthog) {
+      var seen = {};
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          var label = en.target.getAttribute("data-rv") || "cta";
+          io.unobserve(en.target);
+          if (seen[label]) return;
+          seen[label] = 1;
+          posthog.capture("cta_view", { label: label, page: location.pathname });
+        });
+      }, { threshold: 0.6 });
+      document.querySelectorAll('a[data-rv]').forEach(function (el) {
+        if (el.className !== "rv-wa") io.observe(el);
+      });
     }
   });
 })();

@@ -22,6 +22,7 @@ MERGED = {
     "never-stop-sip-in-a-crash": "never-stop-sip-market-fall",
     "step-up-sip-why-it-matters": "step-up-top-up-sip",
     "tds-on-mutual-funds-for-nris": "nri-mutual-fund-taxation-and-tds",
+    "growth-vs-dividend-idcw-option": "tax-on-dividend-idcw-option",
 }
 
 # Most-searched articles (Search Console), shown first.

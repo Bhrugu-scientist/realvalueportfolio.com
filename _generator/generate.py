@@ -320,8 +320,17 @@ def _generate_once(title):
     print(f"gen '{title[:50]}': stop={getattr(msg, 'stop_reason', '?')} "
           f"out_tokens={getattr(u, 'output_tokens', '?')} html_len={len(raw)} "
           f"has_body_close={'</body>' in raw} tail={raw[-160:]!r}", file=sys.stderr)
-    art["html"] = guarantee_site_js(guarantee_disc(raw))
+    art["html"] = guarantee_site_js(guarantee_disc(scrub_advisor(raw)))
     return art
+
+
+# Real Value is a distributor: the model sometimes still writes "AMFI-registered
+# advisor". Rewrite it deterministically (SEBI-registered advisers are left alone).
+_ADVISOR = re.compile(r"AMFI[- ]registered (?:financial |mutual fund |investment )?advis[oe]r", re.I)
+
+
+def scrub_advisor(html):
+    return _ADVISOR.sub("AMFI-registered mutual fund distributor", html)
 
 
 def missing_tokens(html):
