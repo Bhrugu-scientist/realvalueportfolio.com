@@ -328,8 +328,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Mutual Funds for Government Employees: Beyond GPF and NPS
 - [x] Retiring at 45 in India: How Much You Need and How to Get There
 - [x] Switching Mutual Funds: When It Makes Sense and What Tax You Pay
-- [ ] How to Start a SIP Online, Step by Step (KYC to First Instalment)
-- [ ] Is It a Good Time to Invest in Mutual Funds? How to Think About It
+- [x] How to Start a SIP Online, Step by Step (KYC to First Instalment)
+- [x] Is It a Good Time to Invest in Mutual Funds? How to Think About It
 - [ ] How to Invest in Mutual Funds From the UAE and Gulf Countries
 - [ ] How to Invest in Indian Mutual Funds From Singapore
 - [ ] Mutual Fund Investing Online With a Distributor: How It Works From Any City
