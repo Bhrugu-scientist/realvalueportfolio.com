@@ -927,4 +927,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://realvalueportfolio.com/blog/how-to-invest-mutual-funds-from-uae-gulf.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://realvalueportfolio.com/blog/invest-indian-mutual-funds-from-singapore.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

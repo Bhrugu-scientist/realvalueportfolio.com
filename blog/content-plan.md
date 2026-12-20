@@ -330,8 +330,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Switching Mutual Funds: When It Makes Sense and What Tax You Pay
 - [x] How to Start a SIP Online, Step by Step (KYC to First Instalment)
 - [x] Is It a Good Time to Invest in Mutual Funds? How to Think About It
-- [ ] How to Invest in Mutual Funds From the UAE and Gulf Countries
-- [ ] How to Invest in Indian Mutual Funds From Singapore
+- [x] How to Invest in Mutual Funds From the UAE and Gulf Countries
+- [x] How to Invest in Indian Mutual Funds From Singapore
 - [ ] Mutual Fund Investing Online With a Distributor: How It Works From Any City
 - [ ] Gold vs Mutual Funds for Gujarati Families: 20 Years of Real Numbers
 - [ ] Gujarat Business Families: Separating Business Money From Family Wealth
