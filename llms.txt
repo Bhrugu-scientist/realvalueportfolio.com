@@ -74,6 +74,11 @@ Real Value is a distributor, not a SEBI-Registered Investment Adviser, and earns
 commission from asset management companies on regular plans. Mutual fund
 investments are subject to market risks.
 
+## Fund data and tools
+
+- [Mutual fund returns](https://realvalueportfolio.com/mutual-funds/): every open-ended Indian mutual fund with direct and regular returns, SIP XIRR, calendar-year returns, worst fall and category rank, updated weekly from AMFI NAVs
+- [CAS Analyser](https://realvalueportfolio.com/tools/cas-analyser.html): upload a CAMS/KFintech CAS to see XIRR, asset mix, overlapping funds and laggards; runs in the browser
+
 ## Free calculators
 
 - [Step-Up SIP Calculator](https://realvalueportfolio.com/calculators/step-up-sip-calculator.html): corpus from a SIP that rises every year, vs a flat SIP

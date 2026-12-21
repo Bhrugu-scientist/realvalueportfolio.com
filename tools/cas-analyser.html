@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<meta name="theme-color" content="#1a6645"/>
+<title>CAS Analyser: Check Your Mutual Fund Portfolio Free (Private) | Real Value</title>
+<meta name="description" content="Upload your CAMS/KFintech CAS and see your real return (XIRR), category mix, overlapping funds and laggards in seconds. Runs in your browser: your statement is never uploaded."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<link rel="canonical" href="https://realvalueportfolio.com/tools/cas-analyser.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Free CAS Analyser: Your Real Mutual Fund Returns in Seconds"/>
+<meta property="og:description" content="See your XIRR, category mix, overlapping funds and laggards from your CAS. Private: runs in your browser."/>
+<meta property="og:url" content="https://realvalueportfolio.com/tools/cas-analyser.html"/>
+<meta property="og:image" content="https://realvalueportfolio.com/photos/og-home.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"CAS Analyser","url":"https://realvalueportfolio.com/tools/cas-analyser.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"provider":{"@type":"FinancialService","name":"Real Value","url":"https://realvalueportfolio.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a CAS in mutual funds?","acceptedAnswer":{"@type":"Answer","text":"A Consolidated Account Statement (CAS) lists every mutual fund you hold across all fund houses under one PAN, with each purchase, redemption and the current value. CAMS and KFintech issue it free on request."}},
+{"@type":"Question","name":"How do I download my CAS?","acceptedAnswer":{"@type":"Answer","text":"Request it on the CAMS website (camsonline.com) or MF Central (mfcentral.com). Choose the detailed statement, a period from your first investment to today, enter your email and set a password. The PDF arrives by email within minutes."}},
+{"@type":"Question","name":"What is the password of my CAS PDF?","acceptedAnswer":{"@type":"Answer","text":"For a CAS requested from CAMS or KFintech, it is the password you chose when you requested it. For the monthly CAS from NSDL or CDSL, it is usually your PAN in capital letters."}},
+{"@type":"Question","name":"Is it safe to upload my CAS here?","acceptedAnswer":{"@type":"Answer","text":"Your file is not uploaded. The analyser reads the PDF inside your own browser, and nothing about your holdings is sent to any server. You can disconnect from the internet after the page loads and it still works."}},
+{"@type":"Question","name":"What is XIRR?","acceptedAnswer":{"@type":"Answer","text":"XIRR is your actual yearly return, taking into account the date and size of every investment and withdrawal. It is the right way to measure SIP returns, where money goes in at different times."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realvalueportfolio.com/"},{"@type":"ListItem","position":2,"name":"CAS Analyser","item":"https://realvalueportfolio.com/tools/cas-analyser.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/article.css">
+<style>
+.wrap{max-width:860px}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:0 0 28px}
+.tool .row{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
+.tool label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.tool input{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btns button{font:inherit;font-weight:600;font-size:16px;padding:11px 22px;border-radius:999px;border:1px solid var(--green);cursor:pointer}
+#go{background:var(--green);color:#fff}#demo{background:#fff;color:var(--green)}
+.priv{font-size:14px;color:var(--muted);margin-top:12px}
+#status{margin-top:14px;font-size:15px}#status.err{color:#b3261e}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.kpis div{background:#f4f9f6;border-radius:10px;padding:14px}.kpis small{display:block;color:var(--muted);font-size:13px}.kpis b{font-size:22px}
+.bar{display:flex;height:18px;border-radius:9px;overflow:hidden;margin:6px 0 8px}
+.leg{font-size:14px;color:var(--muted)}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 6px 0 12px}
+.flags{list-style:none;padding:0;margin:0 0 20px}.flags li{border-left:4px solid #e0a030;background:#fff8eb;padding:12px 14px;border-radius:6px;margin-bottom:8px;font-size:15px}
+.tbl td.n,.tbl th.n{text-align:right;white-space:nowrap}.pos{color:#1a6645}.neg{color:#b3261e}
+.tag{font-size:12px;border-radius:999px;padding:2px 8px;background:#eef3f0;color:var(--green);white-space:nowrap}
+@media (max-width:600px){.tool .row{grid-template-columns:1fr}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="bc"><a href="/">Real Value</a> › <a href="/mutual-funds/">Mutual funds</a> › CAS Analyser</nav>
+  <h1>CAS Analyser: Your Real Mutual Fund Returns</h1>
+  <div class="answer"><strong>Upload your CAS and see, in seconds:</strong> your actual return (XIRR) on every fund and the whole portfolio, your equity/debt mix, funds that overlap, and funds lagging their category. It runs entirely in your browser. Your statement is never uploaded.</div>
+
+  <div class="tool">
+    <div class="row">
+      <div><label for="file">CAS PDF (CAMS + KFintech, detailed)</label><input id="file" type="file" accept="application/pdf"></div>
+      <div><label for="pw">PDF password</label><input id="pw" type="password" autocomplete="off" placeholder="The one you set, or your PAN"></div>
+    </div>
+    <div class="btns"><button id="go">Analyse my portfolio</button><button id="demo">See a sample</button></div>
+    <div class="priv">🔒 Private: the PDF is read on your device. Nothing about your holdings is sent to us or anyone else.</div>
+    <div id="status"></div>
+    <div id="out"></div>
+  </div>
+
+  <h2>How to get your CAS (2 minutes)</h2>
+  <ol>
+    <li>Open <strong>camsonline.com</strong> (Investors → Statements → CAS – CAMS+KFintech) or <strong>mfcentral.com</strong>.</li>
+    <li>Choose <strong>Detailed</strong> statement (with transactions), and a period from your <strong>first investment</strong> to today.</li>
+    <li>Enter the email registered with your funds and <strong>set a password</strong>. The PDF arrives by email in a few minutes.</li>
+    <li>Upload it above with that password.</li>
+  </ol>
+  <p>The monthly statement from NSDL or CDSL (for demat holders) uses a different format. For this tool, request the CAMS + KFintech one.</p>
+
+  <h2>What the analyser checks</h2>
+  <ul>
+    <li><strong>Real return (XIRR):</strong> your true yearly return, counting the date of every SIP, lump sum and withdrawal.</li>
+    <li><strong>Asset mix:</strong> how much is in equity, hybrid, debt and index funds.</li>
+    <li><strong>Overlap:</strong> three or more funds in the same category usually hold many of the same stocks.</li>
+    <li><strong>Laggards:</strong> funds trailing the median of their category by 2 percentage points a year or more, using <a href="/mutual-funds/">our fund data</a>.</li>
+    <li><strong>Clutter:</strong> too many funds, and tiny holdings that don't move your return.</li>
+  </ul>
+
+  <div class="cta">
+    <div style="font-size:20px;font-weight:700;">Want a person to go through it with you?</div>
+    <div style="opacity:.8;margin-top:6px;">Free portfolio review on WhatsApp, for investors anywhere in India and NRIs abroad.</div>
+    <a data-rv="cas_bottom" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?phone=919662019850&text=Hi%2C+I+used+the+CAS+analyser+on+your+site+and+want+a+free+portfolio+review.">Chat on WhatsApp</a>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <h3>What is a CAS in mutual funds?</h3>
+  <p>A Consolidated Account Statement (CAS) lists every mutual fund you hold across all fund houses under one PAN, with each purchase, redemption and the current value. CAMS and KFintech issue it free on request.</p>
+  <h3>What is the password of my CAS PDF?</h3>
+  <p>For a CAS requested from CAMS or KFintech, it is the password you chose when you requested it. For the monthly CAS from NSDL or CDSL, it is usually your PAN in capital letters.</p>
+  <h3>Is it safe to upload my CAS here?</h3>
+  <p>Your file is not uploaded. The analyser reads the PDF inside your own browser and nothing about your holdings is sent to any server. You can disconnect from the internet after the page loads and it still works.</p>
+  <h3>What is XIRR?</h3>
+  <p>XIRR is your actual yearly return, taking into account the date and size of every investment and withdrawal. It is the right way to measure SIP returns. Try the <a href="/calculators/cagr-calculator.html">CAGR calculator</a> for a single lump sum.</p>
+
+  <div class="disc">Mutual fund investments are subject to market risks. Read all scheme related documents carefully. Past performance does not guarantee future returns. The analysis is information based on your statement and AMFI NAV data, not a recommendation to buy or sell any scheme. Real Value — AMFI Registered Mutual Fund Distributor, ARN 24454.</div>
+</div>
+<script src="/tools/cas.js"></script>
+<script>
+(function(){
+const $=id=>document.getElementById(id), st=$("status"), out=$("out");
+const inr=x=>{x=Math.round(x);if(Math.abs(x)>=1e7)return '₹'+(x/1e7).toFixed(2)+' cr';if(Math.abs(x)>=1e5)return '₹'+(x/1e5).toFixed(2)+' lakh';return '₹'+x.toLocaleString('en-IN');};
+const pc=x=>x==null?'–':(x*100).toFixed(1)+'%', cl=x=>x==null?'':(x>=0?'pos':'neg');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let DATA=null;
+async function data(){ if(DATA) return DATA; try{ DATA=await (await fetch('/tools/data/funds.json')).json(); }catch(e){ DATA={isin:{},perf:{},cats:{}}; } return DATA; }
+function say(t,err){ st.textContent=t; st.className=err?'err':''; }
+const COL={Equity:'#1a6645',Hybrid:'#4A7EFF',Debt:'#e0a030',Index:'#7fb89a',Solution:'#a37bd6',Other:'#9a9a9a'};
+function render(a){
+  if(!a.holdings.length){ say("No holdings with a current value were found in this statement.",true); return; }
+  const g=Object.entries(a.groups).sort((x,y)=>y[1]-x[1]);
+  let h='<h2 style="margin-top:24px">Your portfolio on '+a.asOf.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})+'</h2>';
+  h+='<div class="kpis"><div><small>Current value</small><b>'+inr(a.total)+'</b></div><div><small>Invested (cost)</small><b>'+inr(a.cost)+'</b></div>'+
+     '<div><small>Gain</small><b class="'+cl(a.gain)+'">'+inr(a.gain)+'</b></div><div><small>Your XIRR</small><b class="'+cl(a.xirr)+'">'+pc(a.xirr)+'</b></div></div>';
+  h+='<div class="bar">'+g.map(([k,v])=>'<span style="width:'+(v/a.total*100)+'%;background:'+(COL[k]||'#999')+'"></span>').join('')+'</div>';
+  h+='<div class="leg">'+g.map(([k,v])=>'<i style="background:'+(COL[k]||'#999')+'"></i>'+k+' '+(v/a.total*100).toFixed(0)+'%').join('')+'</div>';
+  if(a.flags.length) h+='<h3>Worth a look</h3><ul class="flags">'+a.flags.map(f=>'<li>'+esc(f[1])+'</li>').join('')+'</ul>';
+  else h+='<p>No obvious issues: no overlapping categories, laggards or clutter.</p>';
+  h+='<h3>Your funds</h3><div style="overflow-x:auto"><table class="tbl"><tr><th>Fund</th><th class="n">Value</th><th class="n">Weight</th><th class="n">Your XIRR</th><th class="n">Fund 3y vs category</th></tr>'+
+    a.holdings.map(x=>'<tr><td>'+(x.slug?'<a href="/mutual-funds/'+x.slug+'.html">'+esc(x.name)+'</a>':esc(x.name))+'<br><span class="tag">'+esc(x.catName)+'</span> <span class="tag">'+(x.direct?'Direct':'Regular')+'</span></td>'+
+      '<td class="n">'+inr(x.value)+'</td><td class="n">'+(x.value/a.total*100).toFixed(1)+'%</td><td class="n '+cl(x.xirr)+'">'+pc(x.xirr)+'</td>'+
+      '<td class="n">'+(x.r3!=null?'<span class="'+(x.catR3!=null&&x.r3<x.catR3-0.02?'neg':'')+'">'+pc(x.r3)+'</span> vs '+pc(x.catR3):'–')+'</td></tr>').join('')+'</table></div>';
+  const msg='Hi, I used the CAS analyser on your site: '+a.holdings.length+' funds, XIRR '+pc(a.xirr)+(a.flags.length?', '+a.flags.length+' things flagged':'')+'. I would like a free review.';
+  h+='<div class="cta"><div style="font-size:20px;font-weight:700;">Want a person to go through this with you?</div><div style="opacity:.8;margin-top:6px;">Free review on WhatsApp. Only what you choose to share is sent.</div>'+
+     '<a data-rv="cas_result" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?phone=919662019850&text='+encodeURIComponent(msg)+'">Chat on WhatsApp</a></div>';
+  out.innerHTML=h; say('');
+  if(window.posthog) posthog.capture('cas_analysed',{funds:a.holdings.length,flags:a.flags.length,sample:!!a.sample});
+}
+$("go").onclick=async()=>{
+  const f=$("file").files[0]; if(!f){ say("Choose your CAS PDF first.",true); return; }
+  say("Reading your statement on this device…");
+  try{
+    const pdfjs=await import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs');
+    pdfjs.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+    const [lines,d]=await Promise.all([RVCAS.pdfLines(pdfjs,new Uint8Array(await f.arrayBuffer()),$("pw").value.trim()),data()]);
+    const p=RVCAS.parse(lines);
+    if(p.error==='depository'){ say("This is an NSDL/CDSL statement. Please request the CAMS + KFintech detailed CAS (steps below).",true); return; }
+    if(!p.holdings.length){ say("Couldn't find any fund holdings. Make sure it's the CAMS + KFintech detailed CAS.",true); return; }
+    if(p.kind==='summary') say("This looks like a summary statement, so XIRR can't be calculated. Request the detailed one for full results.");
+    render(RVCAS.analyse(p,d));
+  }catch(e){
+    if(e&&e.name==='PasswordException') say(e.code===2?"Wrong password. Try again (for NSDL/CDSL it's your PAN in capitals).":"This PDF is password protected. Enter the password and try again.",true);
+    else { say("Couldn't read this file. Is it the CAS PDF?",true); console.error(e); }
+  }
+};
+$("demo").onclick=async()=>{
+  const d=await data(), D=(y,m,dd)=>new Date(Date.UTC(y,m,dd)), end=D(2026,11,18);
+  const bySlug={}; for(const i in d.isin){const x=d.isin[i]; if(x[0]&&x[2]==='D'&&!bySlug[x[0]]) bySlug[x[0]]=i;}
+  const want=[['parag-parikh-flexi-cap-fund',10000,2021],['hdfc-flexi-cap-fund',3000,2023],['kotak-flexi-cap-fund',2000,2023],
+              ['motilal-oswal-midcap-fund',5000,2022],['sbi-small-cap-fund',4000,2022],['icici-prudential-large-cap-fund-erstwhile-bluechip-fund',3000,2023],
+              ['hdfc-liquid-fund',0,2026]];
+  const pool=Object.keys(bySlug), alt=c=>pool.find(s=>d.perf[s]&&d.perf[s][1]===c&&d.perf[s][3]!=null);
+  const cats={'parag-parikh-flexi-cap-fund':'flexi-cap','hdfc-flexi-cap-fund':'flexi-cap','kotak-flexi-cap-fund':'flexi-cap','motilal-oswal-midcap-fund':'mid-cap','sbi-small-cap-fund':'small-cap','icici-prudential-large-cap-fund-erstwhile-bluechip-fund':'large-cap','hdfc-liquid-fund':'liquid'};
+  const used=new Set();
+  const H=want.map(([slug,amt,y0])=>{
+    let s=bySlug[slug]?slug:null;
+    if(!s){ s=pool.find(x=>!used.has(x)&&d.perf[x]&&d.perf[x][1]===cats[slug]&&d.perf[x][3]!=null); }
+    if(!s) return null; used.add(s);
+    const r=(d.perf[s][3]!=null?d.perf[s][3]:0.11), tx=[]; let val=0;
+    if(amt){ for(let y=y0;y<2027;y++)for(let m=0;m<12;m++){ if(y===2026&&m>10)break; const dt=D(y,m,5); tx.push({d:dt,amt,units:1}); val+=amt*Math.pow(1+r,(end-dt)/31557600000); } }
+    else { const dt=D(2026,5,1); tx.push({d:dt,amt:145000,units:1}); val=145000*Math.pow(1+r,(end-dt)/31557600000); }
+    return {name:d.isin[bySlug[s]][3],isin:bySlug[s],folio:'demo',tx,value:Math.round(val),cost:tx.reduce((a,t)=>a+t.amt,0),valueDate:end};
+  }).filter(Boolean);
+  const a=RVCAS.analyse({holdings:H,statementDate:end},d); a.sample=true; render(a);
+  out.insertAdjacentHTML('afterbegin','<p class="note" style="color:var(--muted)">Sample portfolio: real funds, made-up investor, values grown at each fund\'s actual 3-year return.</p>');
+};
+})();
+</script>
+<script src="/rv-site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+name: Refresh fund pages
+
+# Weekly: pulls AMFI NAVs + full NAV history (api.mfapi.in), rebuilds /mutual-funds/,
+# the CAS analyser data and sitemap-funds.xml, then commits and pushes.
+on:
+  schedule:
+    - cron: "30 1 * * 0"   # Sunday 07:00 IST
+  workflow_dispatch: {}
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  funds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build fund pages
+        run: python _generator/funds.py --refresh
+      - name: Ping IndexNow
+        run: |
+          python - <<'PY'
+          import json, urllib.request, re
+          urls = re.findall(r"<loc>(.*?)</loc>", open("sitemap-funds.xml").read())
+          body = json.dumps({"host": "realvalueportfolio.com", "key": "5c7467b66bee4293bab82da7c54db7b3",
+                             "keyLocation": "https://realvalueportfolio.com/5c7467b66bee4293bab82da7c54db7b3.txt", "urlList": urls[:10000]}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json"})
+          try: print(urllib.request.urlopen(req, timeout=60).status)
+          except Exception as e: print("indexnow:", e)
+          PY
+      - name: Commit + push
+        run: |
+          git config user.name  "Real Value Bot"
+          git config user.email "bot@realvalueportfolio.com"
+          git add -A mutual-funds tools/data sitemap-funds.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh fund pages ($(date -u +%Y-%m-%d))"
+            git pull --rebase
+            git push
+          fi

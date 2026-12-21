@@ -35,3 +35,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://realvalueportfolio.com/sitemap.xml
+Sitemap: https://realvalueportfolio.com/sitemap-funds.xml
