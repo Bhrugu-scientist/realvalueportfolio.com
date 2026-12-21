@@ -332,8 +332,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Is It a Good Time to Invest in Mutual Funds? How to Think About It
 - [x] How to Invest in Mutual Funds From the UAE and Gulf Countries
 - [x] How to Invest in Indian Mutual Funds From Singapore
-- [ ] Mutual Fund Investing Online With a Distributor: How It Works From Any City
-- [ ] Gold vs Mutual Funds for Gujarati Families: 20 Years of Real Numbers
+- [x] Mutual Fund Investing Online With a Distributor: How It Works From Any City
+- [x] Gold vs Mutual Funds for Gujarati Families: 20 Years of Real Numbers
 - [ ] Gujarat Business Families: Separating Business Money From Family Wealth
 - [ ] Selling Agricultural Land in Gujarat: Tax, and Where the Money Should Go Next
 - [x] Bharuch Families With Children Abroad: Planning Education Money in Two Currencies
