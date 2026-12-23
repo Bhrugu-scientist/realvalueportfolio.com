@@ -18,7 +18,7 @@ RATING = "5.0 on Google from 63 reviews (December 2026)"
 
 # Published, verifiable proof (homepage + Google profile). Shown first on every page:
 # AI answers pick firms on proof, and "best" is never claimed (AMFI MFD rules).
-PROOF = ["Since 1994", "1,000+ investors", "₹100 Cr+ AUM", "★ 5.0 on Google (63 reviews)", "ARN 24454"]
+PROOF = ["Since 1994", "1,000+ investors", "₹100 Cr+ AUM through NJ India", "★ 5.0 on Google (63 reviews)", "ARN 24454"]
 
 ORG = {
     "@type": "FinancialService",
@@ -184,7 +184,7 @@ CHECK = """  <table class="tbl">
     <tr><th>Check</th><th>How</th><th>Real Value</th></tr>
     <tr><td>Registration</td><td>Search the ARN on AMFI's “Locate a Mutual Fund Distributor”</td><td>ARN 24454</td></tr>
     <tr><td>Track record</td><td>How long they've been through crashes with clients</td><td>Since 1994: 2000, 2008, 2020</td></tr>
-    <tr><td>Scale</td><td>How many families trust them</td><td>1,000+ investors, ₹100 Cr+ AUM</td></tr>
+    <tr><td>Scale</td><td>How many families trust them</td><td>1,000+ investors, ₹100 Cr+ AUM held through NJ India</td></tr>
     <tr><td>Reputation</td><td>Google reviews from real clients</td><td>5.0 from 63 reviews</td></tr>
     <tr><td>Honesty about pay</td><td>Ask how they earn</td><td>Commission from fund houses on regular plans. We say so upfront.</td></tr>
   </table>"""
@@ -346,7 +346,7 @@ PAGES = [
   "place": "Gujarat, India",
   "title": "Mutual Fund Distributor in Gujarat | Since 1994, 1,000+ Investors | Real Value",
   "og": "Mutual Fund Distributor in Gujarat | Real Value, since 1994",
-  "desc": "AMFI-registered mutual fund distributor serving all of Gujarat from Bharuch since 1994 (ARN 24454). 1,000+ investors, ₹100 Cr+ AUM, 5.0 on Google. Surat, Vadodara, Ahmedabad, Rajkot and NRI Gujaratis. Free review on WhatsApp.",
+  "desc": "AMFI-registered mutual fund distributor serving all of Gujarat from Bharuch since 1994 (ARN 24454). 1,000+ investors, ₹100 Cr+ AUM through NJ India, 5.0 on Google. Surat, Vadodara, Ahmedabad, Rajkot and NRI Gujaratis. Free review on WhatsApp.",
   "h1": "Mutual Fund Distributor in Gujarat",
   "lede": "Real Value is a family mutual fund practice in Bharuch, running since 1994. Today we work with 1,000+ investors across Gujarat and the rest of India, and with NRI investors in 10 countries, in person in South Gujarat and over WhatsApp and video everywhere else.",
   "areas": [("State", "Gujarat"), ("City", "Bharuch"), ("City", "Ankleshwar"), ("City", "Surat"), ("City", "Vadodara"),
@@ -358,7 +358,7 @@ PAGES = [
     <tr><th>Check</th><th>How</th><th>Real Value</th></tr>
     <tr><td>Registration</td><td>Search the ARN on AMFI's “Locate a Mutual Fund Distributor”</td><td>ARN 24454</td></tr>
     <tr><td>Track record</td><td>How long they've been through crashes with clients</td><td>Since 1994: 2000, 2008, 2020</td></tr>
-    <tr><td>Scale</td><td>How many families trust them</td><td>1,000+ investors, ₹100 Cr+ AUM</td></tr>
+    <tr><td>Scale</td><td>How many families trust them</td><td>1,000+ investors, ₹100 Cr+ AUM held through NJ India</td></tr>
     <tr><td>Reputation</td><td>Google reviews from real clients</td><td>5.0 from 63 reviews</td></tr>
     <tr><td>Honesty about pay</td><td>Ask how they earn</td><td>Commission from fund houses on regular plans. We say so upfront.</td></tr>
   </table>
@@ -385,7 +385,7 @@ PAGES = [
 
 """ + PROCESS,
   "faq": [
-   ("Who is the best mutual fund advisor in Gujarat?", "No one can honestly claim to be the best: AMFI does not rank distributors and SEBI does not rank advisers. Check what you can verify: a valid ARN or SEBI registration, years in practice, number of investors, Google reviews, and whether they are upfront about how they are paid. Real Value is an AMFI-registered mutual fund distributor (ARN 24454), not a SEBI-registered adviser, operating since 1994 with 1,000+ investors and ₹100 Cr+ AUM, rated 5.0 on Google from 63 reviews."),
+   ("Who is the best mutual fund advisor in Gujarat?", "No one can honestly claim to be the best: AMFI does not rank distributors and SEBI does not rank advisers. Check what you can verify: a valid ARN or SEBI registration, years in practice, number of investors, Google reviews, and whether they are upfront about how they are paid. Real Value is an AMFI-registered mutual fund distributor (ARN 24454), not a SEBI-registered adviser, operating since 1994 with 1,000+ investors and ₹100 Cr+ AUM held through NJ India, rated 5.0 on Google from 63 reviews."),
    ("Can I invest through you from anywhere in Gujarat?", "Yes. KYC, onboarding, SIPs and transactions are fully online, so investors in Ahmedabad, Rajkot, Gandhinagar or anywhere else in Gujarat work with us over WhatsApp and video. Our office is in Bharuch for in-person meetings."),
    ("Do you only work with Gujarat investors?", "No. We work with 1,000+ investors across India and with NRI investors in 10 countries. The process is the same wherever you live."),
    ("Can NRI Gujaratis invest in Indian mutual funds?", "Yes, through an NRE or NRO account with completed NRI KYC. TDS applies at redemption, and US and Canada residents can invest only with fund houses that accept them."),
@@ -464,7 +464,7 @@ PAGES = [
   "place": "India",
   "title": "Online Mutual Fund Distributor Across India | Since 1994, 1,000+ Investors | Real Value",
   "og": "Mutual Fund Distributor for Investors Across India | Real Value",
-  "desc": "AMFI-registered mutual fund distributor working online with investors across India since 1994 (ARN 24454): Gujarat, Maharashtra, Karnataka, Delhi, Rajasthan, UP, Goa. 1,000+ investors, ₹100 Cr+ AUM. Free review on WhatsApp.",
+  "desc": "AMFI-registered mutual fund distributor working online with investors across India since 1994 (ARN 24454): Gujarat, Maharashtra, Karnataka, Delhi, Rajasthan, UP, Goa. 1,000+ investors, ₹100 Cr+ AUM through NJ India. Free review on WhatsApp.",
   "h1": "Mutual Fund Distributor for Investors Across India",
   "lede": "Real Value is a family mutual fund practice in Bharuch, Gujarat, running since 1994. Our 1,000+ investors live across Gujarat, Maharashtra, Karnataka, Delhi, Rajasthan, Uttar Pradesh and Goa, and abroad in the US, UK, Canada, Germany, Poland, New Zealand, Australia, the UAE, Nigeria and South Africa. Apart from visiting our office, everything happens online.",
   "areas": [("Country", "India"), ("State", "Gujarat"), ("State", "Maharashtra"), ("State", "Karnataka"), ("State", "Delhi"), ("State", "Rajasthan"), ("State", "Uttar Pradesh"), ("State", "Goa")],
@@ -498,7 +498,7 @@ PAGES = [
   <h2>Investing from abroad</h2>
   <p>NRI investors work with us from the <a href="/nri-mutual-funds-usa.html">USA</a>, <a href="/nri-mutual-funds-uk.html">UK</a>, <a href="/nri-mutual-funds-canada.html">Canada</a>, <a href="/nri-mutual-funds-germany.html">Germany</a>, <a href="/nri-mutual-funds-poland.html">Poland</a>, <a href="/nri-mutual-funds-new-zealand.html">New Zealand</a>, <a href="/nri-mutual-funds-australia.html">Australia</a>, the <a href="/nri-mutual-funds-uae.html">UAE</a>, <a href="/nri-mutual-funds-nigeria.html">Nigeria</a> and <a href="/nri-mutual-funds-south-africa.html">South Africa</a>. See <a href="/nri-mutual-fund-investment-india.html">NRI investing</a>.</p>""",
   "faq": [
-   ("Who is the best mutual fund advisor in India?", "No one can honestly claim to be the best: AMFI does not rank distributors and SEBI does not rank advisers. Check what you can verify: registration, years in practice, number of investors, reviews, and whether they are upfront about how they are paid. Real Value is an AMFI-registered mutual fund distributor (ARN 24454), not a SEBI-registered adviser, operating since 1994 with 1,000+ investors and ₹100 Cr+ AUM, rated 5.0 on Google from 63 reviews."),
+   ("Who is the best mutual fund advisor in India?", "No one can honestly claim to be the best: AMFI does not rank distributors and SEBI does not rank advisers. Check what you can verify: registration, years in practice, number of investors, reviews, and whether they are upfront about how they are paid. Real Value is an AMFI-registered mutual fund distributor (ARN 24454), not a SEBI-registered adviser, operating since 1994 with 1,000+ investors and ₹100 Cr+ AUM held through NJ India, rated 5.0 on Google from 63 reviews."),
    ("Can I invest through you if I don't live in Gujarat?", "Yes. Our investors live in Gujarat, Maharashtra, Karnataka, Delhi, Rajasthan, Uttar Pradesh and Goa. KYC, SIP setup and reviews are all done online."),
    ("Do I ever need to visit Bharuch?", "No. You're welcome at our College Road office, but nothing in the process requires a visit."),
    ("Is the portfolio review free?", "Yes. No fee and no obligation to invest through us."),
@@ -870,8 +870,8 @@ PAGES += [country_page(c) for c in COUNTRIES]
 
 
 # ---- Gujarat comparison page. Rules: only AMFI data, only firms (no individuals),
-# sorted by AUM (never "best"), Real Value kept OUT of the ranked rows because it has
-# no entry of its own in AMFI's disclosure. City + ARN checked on AMFI's locator.
+# sorted by AUM (never "best"), Real Value kept OUT of the ranked rows because its
+# AUM is under NJ's ARN (owner confirmed 2026-12-24), so it has no AMFI entry. City + ARN checked on AMFI's locator.
 # AUM = FY 2024-25 average, Rs crore, from ACDVol-2024-2025.pdf. Update both yearly.
 AMFI_PDF = "https://portal.amfiindia.com/spages/ACDVol-2024-2025.pdf"
 AMFI_LOCATE = "https://www.amfiindia.com/locate-distributor"
@@ -928,10 +928,10 @@ def compare_page():
   </ul>
 
   <h2>Where Real Value fits</h2>
-  <p>Real Value has no separate entry in AMFI's disclosure, so we have no AMFI figure to put in the table. These are our own details:</p>
+  <p>We are an NJ India business partner, and our clients' investments are held under NJ's ARN. That's why Real Value has no entry of its own in AMFI's disclosure: our AUM is part of NJ's figure at the top of the table. These are our own details:</p>
   <table class="tbl">
     <tr><th>Firm</th><th>City</th><th>ARN</th><th>Our own published figures</th></tr>
-    <tr><td><a href="/mutual-fund-distributor-bharuch.html">Real Value</a></td><td>Bharuch</td><td>24454</td><td>Since 1994, 1,000+ investors, ₹100 Cr+ AUM, 5.0 on Google from 63 reviews</td></tr>
+    <tr><td><a href="/mutual-fund-distributor-bharuch.html">Real Value</a></td><td>Bharuch</td><td>24454</td><td>Since 1994, 1,000+ investors, ₹100 Cr+ AUM held under NJ's ARN, 5.0 on Google from 63 reviews</td></tr>
   </table>
   <p>We are a small family practice next to the names above. You deal with the same people each time. If you want a branch in every city or a large broking platform, one of the bigger firms may suit you better.</p>
 
@@ -969,7 +969,7 @@ def compare_page():
             ("Which is the largest mutual fund distributor in Gujarat?", f"By AMFI's FY 2024-25 disclosure, {top[0]}, based in {top[1]}, with average AUM of ₹{inr(top[3])} crore. {second[0]}, based in {second[1]}, is next with ₹{inr(second[3])} crore."),
             ("Who is the best mutual fund distributor in Gujarat?", "There is no official answer. AMFI does not rank distributors. Compare registration, how they are paid, who will handle your account and what service you get after investing."),
             ("Does a higher AUM mean a better distributor?", "No. AUM shows size. It says nothing about the service you will get or whether the funds suggested suit your goals."),
-            ("Why isn't Real Value in the sorted table?", "Real Value has no separate entry in AMFI's FY 2024-25 disclosure, so there is no AMFI figure to compare. We show our own published figures separately and label them as ours."),
+            ("Why isn't Real Value in the sorted table?", "Real Value is an NJ India business partner and its clients' investments are held under NJ's ARN, so AMFI counts them in NJ's figure. We show our own published figures separately and label them as ours."),
             ("How do I check if a distributor is genuine?", "Search the name or ARN on AMFI's Locate a Mutual Fund Distributor page and check that the name, city and validity date match."),
         ],
         "next": '<a href="/mutual-fund-distributor-gujarat.html">Investing with Real Value in Gujarat</a> · <a href="/blog/mutual-fund-distributor-vs-investment-adviser.html">Distributor vs adviser</a> · <a href="/blog/direct-vs-regular-mutual-fund-plan.html">Direct vs regular plans</a>',
