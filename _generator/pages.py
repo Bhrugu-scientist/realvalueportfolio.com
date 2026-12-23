@@ -61,6 +61,7 @@ ul,ol{margin:0 0 14px 20px}li{margin-bottom:7px}
 .tbl{width:100%;border-collapse:collapse;margin:8px 0 20px;font-size:15px}
 .tbl th,.tbl td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
 .tbl th{background:var(--soft)}
+@media(max-width:520px){.tbl{font-size:13.5px}.tbl th,.tbl td{padding:8px 7px}}
 .cta{background:var(--dark);color:#fff;border-radius:20px;padding:32px 30px;text-align:center;margin:36px 0}
 .cta h2{color:#fff;margin-top:0}
 .cta a{display:inline-block;background:#25D366;color:#0a2e17;font-weight:700;text-decoration:none;padding:14px 28px;border-radius:50px;margin-top:8px}
@@ -362,6 +363,8 @@ PAGES = [
     <tr><td>Honesty about pay</td><td>Ask how they earn</td><td>Commission from fund houses on regular plans. We say so upfront.</td></tr>
   </table>
   <p>One distinction matters. A <strong>mutual fund distributor</strong> (that's us) helps you pick, buy and hold funds and earns commission on regular plans. A <strong>SEBI-registered investment adviser</strong> charges you a fee for advice and can recommend direct plans. If you want fee-only advice, you need an adviser; if you want someone to plan, transact and stay with you through every market, a distributor is the usual choice. Read <a href="/blog/mutual-fund-distributor-vs-investment-adviser.html">distributor vs adviser</a>.</p>
+
+  <p>Want to see how we sit next to other firms? We compared <a href="/mutual-fund-distributors-gujarat-compared.html">mutual fund distributors based in Gujarat</a> using AMFI's data.</p>
 
   <h2>Where Gujarat's money actually sits</h2>
   <p>Gujarat has more business owners per capita than almost anywhere in India, and a savings culture that runs deep. The money is there. It is usually parked in fixed deposits, gold, property and capital locked inside the family business, four things most Gujarati families understand and trust.</p>
@@ -864,6 +867,116 @@ COUNTRIES = [
        ("How are Indian mutual fund gains taxed in South Africa?", "As capital gains: individuals include 40% of the net gain in taxable income, with credit for tax paid in India. Confirm with a South African tax adviser.")]),
 ]
 PAGES += [country_page(c) for c in COUNTRIES]
+
+
+# ---- Gujarat comparison page. Rules: only AMFI data, only firms (no individuals),
+# sorted by AUM (never "best"), Real Value kept OUT of the ranked rows because it has
+# no entry of its own in AMFI's disclosure. City + ARN checked on AMFI's locator.
+# AUM = FY 2024-25 average, Rs crore, from ACDVol-2024-2025.pdf. Update both yearly.
+AMFI_PDF = "https://portal.amfiindia.com/spages/ACDVol-2024-2025.pdf"
+AMFI_LOCATE = "https://www.amfiindia.com/locate-distributor"
+GUJARAT_FIRMS = [  # (name, city, ARN, average AUM in Rs crore)
+    ("NJ IndiaInvest Pvt Ltd", "Surat", "0155", 227080),
+    ("Prudent Corporate Advisory Services Ltd", "Ahmedabad", "9992", 99591),
+    ("Wealth First Portfolio Managers Ltd", "Ahmedabad", "13595", 4694),
+    ("Jhaveri Securities Ltd", "Vadodara", "3524", 2212),
+    ("Surat Commercial Pvt Ltd", "Surat", "95221", 377),
+    ("Marwadi Shares and Finance Ltd", "Rajkot", "42506", 302),
+    ("Credence Finvest", "Ahmedabad", "244907", 276),
+    ("Jainam Broking Ltd", "Surat", "39208", 251),
+    ("Madhuvan Securities Pvt Ltd", "Ahmedabad", "7858", 1726),
+    ("Shalibhadra Mutual Fund Distributors LLP", "Ahmedabad", "109950", 995),
+    ("Ashutosh Financial Services Pvt Ltd", "Rajkot", "189", 796),
+    ("Ckredence Investment Services Pvt Ltd", "Surat", "52902", 381),
+    ("Wealthstreet Financial Services Pvt Ltd", "Ahmedabad", "118251", 200),
+    ("Concept Investwell Pvt Ltd", "Surat", "143015", 154),
+    ("Dhanesvari Commodities Pvt Ltd", "Vadodara", "54850", 151),
+]
+
+
+def inr(n):
+    """Indian digit grouping: 227080 -> 2,27,080."""
+    s = str(n)
+    head, tail = s[:-3], s[-3:]
+    parts = []
+    while head:
+        parts.insert(0, head[-2:])
+        head = head[:-2]
+    return ",".join(parts + [tail])
+
+
+def compare_page():
+    firms = sorted(GUJARAT_FIRMS, key=lambda f: -f[3])
+    n = len(firms)
+    rows = "\n".join(f"    <tr><td>{a}</td><td>{c}</td><td>{arn}</td><td style='white-space:nowrap'>{inr(aum)}</td></tr>" for a, c, arn, aum in firms)
+    top, second = firms[0], firms[1]
+    body = f"""  <div class="card"><p style="margin:0"><strong>Who wrote this:</strong> Real Value, a mutual fund distributor in Bharuch (ARN 24454). We compete with some of these firms, and we are a business partner of NJ India, the largest one. So we used AMFI's numbers instead of our opinion, and we left ourselves out of the sorted table.</p></div>
+
+  <h2>{n} Gujarat firms, sorted by AUM</h2>
+  <table class="tbl">
+    <tr><th>Firm</th><th>City</th><th>ARN</th><th>AUM, ₹ crore</th></tr>
+{rows}
+  </table>
+  <p>AUM is the average for the year, from <a href="{AMFI_PDF}" target="_blank" rel="noopener">AMFI's distributor disclosure for FY 2024-25</a>, rounded to the nearest crore. City and ARN are from <a href="{AMFI_LOCATE}" target="_blank" rel="noopener">AMFI's distributor locator</a>, checked on 24 December 2026.</p>
+
+  <h3>How to read the table</h3>
+  <ul>
+    <li><strong>The order is size, not quality.</strong> AMFI doesn't rank distributors, and neither do we.</li>
+    <li><strong>AUM is firm-wide.</strong> It counts investors everywhere, not only in Gujarat.</li>
+    <li><strong>The list isn't complete.</strong> AMFI's disclosure doesn't show cities, so we checked firms one by one. Banks and individual distributors are left out. If your Gujarat firm belongs here, <a href="mailto:info@realvalueportfolio.com">write to us</a> and we'll check it and add it.</li>
+    <li><strong>Small practices are mostly missing.</strong> AMFI's disclosure covers distributors above set size limits.</li>
+  </ul>
+
+  <h2>Where Real Value fits</h2>
+  <p>Real Value has no separate entry in AMFI's disclosure, so we have no AMFI figure to put in the table. These are our own details:</p>
+  <table class="tbl">
+    <tr><th>Firm</th><th>City</th><th>ARN</th><th>Our own published figures</th></tr>
+    <tr><td><a href="/mutual-fund-distributor-bharuch.html">Real Value</a></td><td>Bharuch</td><td>24454</td><td>Since 1994, 1,000+ investors, ₹100 Cr+ AUM, 5.0 on Google from 63 reviews</td></tr>
+  </table>
+  <p>We are a small family practice next to the names above. You deal with the same people each time. If you want a branch in every city or a large broking platform, one of the bigger firms may suit you better.</p>
+
+  <h2>Large firm or small practice?</h2>
+  <table class="tbl">
+    <tr><th>What matters to you</th><th>What to ask</th></tr>
+    <tr><td>One person who knows your family's money</td><td>Who will handle my account, and how often does that person change?</td></tr>
+    <tr><td>Stocks, demat and funds in one place</td><td>Do you offer broking too, and what does it cost?</td></tr>
+    <tr><td>Help when markets fall</td><td>What did you tell clients in March 2020?</td></tr>
+    <tr><td>Knowing what you pay</td><td>What commission do you earn on each fund you suggest?</td></tr>
+    <tr><td>Service after the sale</td><td>Who handles nominee changes, redemptions and tax statements?</td></tr>
+  </table>
+  <p>Every distributor here earns commission from fund houses on regular plans, and so do we. If you want fee-only advice and direct plans, you need a SEBI-registered investment adviser. Read <a href="/blog/mutual-fund-distributor-vs-investment-adviser.html">distributor vs adviser</a>.</p>
+
+  <h2>Check any distributor in two minutes</h2>
+  <ol class="steps">
+    <li><strong>Look up the ARN</strong> on <a href="{AMFI_LOCATE}" target="_blank" rel="noopener">AMFI's locator</a>. The name, city and validity date should match what you were told.</li>
+    <li><strong>Ask how they are paid.</strong> A straight answer is a good sign.</li>
+    <li><strong>Never pay a distributor directly.</strong> Your money should go to the mutual fund, not to a person's bank account.</li>
+  </ol>"""
+    return {
+        "slug": "mutual-fund-distributors-gujarat-compared",
+        "crumb": "Mutual Fund Distributors in Gujarat Compared",
+        "place": "Gujarat, India",
+        "title": f"Mutual Fund Distributors in Gujarat: {n} Firms Compared by AUM (AMFI Data)",
+        "og": f"Mutual Fund Distributors in Gujarat: {n} Firms Compared",
+        "desc": f"{n} mutual fund distributors based in Gujarat, compared by city, ARN and AUM using AMFI's own data. Sorted by size, not opinion, with questions to ask before you choose one.",
+        "h1": "Mutual Fund Distributors in Gujarat, Compared",
+        "lede": f"The largest mutual fund distributor based in Gujarat is {top[0]} in {top[1]}, with average AUM of ₹{inr(top[3])} crore in FY 2024-25. {second[0]} in {second[1]} is next, with ₹{inr(second[3])} crore. Size alone won't tell you who suits you, so this page also covers what to ask.",
+        "areas": [("State", "Gujarat")],
+        "facts": ["Source: AMFI, FY 2024-25", "Sorted by AUM", "Checked 24 December 2026", "Written by Real Value, ARN 24454"],
+        "wa": "Hi, I read your comparison of Gujarat mutual fund distributors and I'd like a free portfolio review.",
+        "body": body,
+        "faq": [
+            ("Which is the largest mutual fund distributor in Gujarat?", f"By AMFI's FY 2024-25 disclosure, {top[0]}, based in {top[1]}, with average AUM of ₹{inr(top[3])} crore. {second[0]}, based in {second[1]}, is next with ₹{inr(second[3])} crore."),
+            ("Who is the best mutual fund distributor in Gujarat?", "There is no official answer. AMFI does not rank distributors. Compare registration, how they are paid, who will handle your account and what service you get after investing."),
+            ("Does a higher AUM mean a better distributor?", "No. AUM shows size. It says nothing about the service you will get or whether the funds suggested suit your goals."),
+            ("Why isn't Real Value in the sorted table?", "Real Value has no separate entry in AMFI's FY 2024-25 disclosure, so there is no AMFI figure to compare. We show our own published figures separately and label them as ours."),
+            ("How do I check if a distributor is genuine?", "Search the name or ARN on AMFI's Locate a Mutual Fund Distributor page and check that the name, city and validity date match."),
+        ],
+        "next": '<a href="/mutual-fund-distributor-gujarat.html">Investing with Real Value in Gujarat</a> · <a href="/blog/mutual-fund-distributor-vs-investment-adviser.html">Distributor vs adviser</a> · <a href="/blog/direct-vs-regular-mutual-fund-plan.html">Direct vs regular plans</a>',
+    }
+
+
+PAGES.append(compare_page())
 
 
 def main():
