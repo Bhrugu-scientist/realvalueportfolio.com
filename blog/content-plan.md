@@ -337,9 +337,9 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Gujarat Business Families: Separating Business Money From Family Wealth
 - [x] Selling Agricultural Land in Gujarat: Tax, and Where the Money Should Go Next
 - [x] Bharuch Families With Children Abroad: Planning Education Money in Two Currencies
-- [ ] Joint Family Investing in Gujarat: Whose Name, Whose PAN, Whose Tax?
+- [x] Joint Family Investing in Gujarat: Whose Name, Whose PAN, Whose Tax?
 - [x] Mutual Fund Distributor vs Investment Adviser in Gujarat: What Each Can Legally Do
-- [ ] Gujarati NRIs in the US: Investing Back Home Without Breaking FATCA Rules
+- [x] Gujarati NRIs in the US: Investing Back Home Without Breaking FATCA Rules
 - [ ] Gujarati NRIs in the UK: Mutual Funds in India, Tax in Both Countries
 - [ ] Gujarati NRIs in Canada: Can You Invest in Indian Mutual Funds?
 - [ ] Gujarati NRIs in Australia and New Zealand: The Indian Mutual Fund Guide
