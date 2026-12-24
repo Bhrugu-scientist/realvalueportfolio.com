@@ -62,9 +62,9 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);over
 .founders-section{max-width:1100px;margin:0 auto 60px;}
 .section-eyb{font-size:.74rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:28px;}
 
-.founder-card{background:var(--ink);border-radius:20px;overflow:hidden;display:grid;grid-template-columns:420px 1fr;}
-.founder-img-wrap{position:relative;overflow:hidden;background:#1a1a1a;min-height:480px;}
-.founder-img{width:100%;height:100%;object-fit:cover;object-position:center center;}
+.founder-card{background:var(--ink);border-radius:20px;overflow:hidden;display:grid;grid-template-columns:1fr;}
+.founder-img-wrap{position:relative;overflow:hidden;background:#1a1a1a;aspect-ratio:2/1;}
+.founder-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;}
 .founder-body{padding:52px 52px;display:flex;flex-direction:column;justify-content:center;}
 .founder-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:5px 13px;font-size:.72rem;font-weight:600;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:16px;width:fit-content;}
 .founder-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:#22a06b;flex-shrink:0;}
@@ -81,7 +81,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);over
 .ceo-section{max-width:1100px;margin:0 auto 60px;}
 .ceo-card{background:var(--white);border:1px solid var(--bdr);border-radius:20px;overflow:hidden;display:grid;grid-template-columns:420px 1fr;}
 .ceo-img-wrap{position:relative;overflow:hidden;background:#ebebeb;min-height:580px;}
-.ceo-img{width:100%;height:100%;object-fit:cover;object-position:top center;}
+.ceo-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;}
 .ceo-body{padding:48px 48px;display:flex;flex-direction:column;justify-content:center;}
 .ceo-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(74,126,255,.08);border:1px solid rgba(74,126,255,.2);border-radius:20px;padding:6px 14px;font-size:.72rem;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:18px;width:fit-content;}
 .ceo-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--blue);flex-shrink:0;}
@@ -128,10 +128,9 @@ footer{background:var(--dark);border-top:1px solid rgba(255,255,255,.05);padding
   .nlinks,.bgl{display:none;}
 }
 @media(max-width:960px){
-  .founder-card{grid-template-columns:1fr;}
-  .founder-img-wrap{min-height:320px;}
+  .founder-img-wrap{aspect-ratio:5/4;}
   .ceo-card{grid-template-columns:1fr;}
-  .ceo-img-wrap{min-height:380px;}
+  .ceo-img-wrap{min-height:0;aspect-ratio:4/5;}
   .values-grid{grid-template-columns:1fr 1fr;}
   .founder-stats{grid-template-columns:repeat(3,1fr);}
 }
@@ -225,7 +224,7 @@ footer{background:var(--dark);border-top:1px solid rgba(255,255,255,.05);padding
     <div class="section-eyb">Chief Executive Officer</div>
     <div class="ceo-card">
       <div class="ceo-img-wrap">
-        <img src="photos/bhrugu-v2.jpg" alt="Bhrugu Thakkar – CEO, Real Value Portfolio Management" class="ceo-img"/>
+        <img src="photos/bhrugu-thakkar-ceo.jpg" width="1000" height="1680" alt="Bhrugu Thakkar – CEO, Real Value Portfolio Management" class="ceo-img"/>
       </div>
       <div class="ceo-body">
         <div class="ceo-badge">Chief Executive Officer</div>
@@ -258,7 +257,7 @@ footer{background:var(--dark);border-top:1px solid rgba(255,255,255,.05);padding
     <div class="section-eyb">Founders &amp; Managing Directors</div>
     <div class="founder-card">
       <div class="founder-img-wrap">
-        <img src="photos/founders.jpg" alt="Hansa Thakkar and Dinesh Thakkar – Founders, Real Value Portfolio Management" class="founder-img"/>
+        <img src="photos/hansa-dinesh-thakkar-founders.jpg" width="1200" height="960" loading="lazy" alt="Hansa Thakkar and Dinesh Thakkar – Founders, Real Value Portfolio Management" class="founder-img"/>
       </div>
       <div class="founder-body">
         <div class="founder-badge">Founders &amp; Managing Directors</div>
