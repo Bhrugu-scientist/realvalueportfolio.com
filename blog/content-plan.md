@@ -340,8 +340,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Joint Family Investing in Gujarat: Whose Name, Whose PAN, Whose Tax?
 - [x] Mutual Fund Distributor vs Investment Adviser in Gujarat: What Each Can Legally Do
 - [x] Gujarati NRIs in the US: Investing Back Home Without Breaking FATCA Rules
-- [ ] Gujarati NRIs in the UK: Mutual Funds in India, Tax in Both Countries
-- [ ] Gujarati NRIs in Canada: Can You Invest in Indian Mutual Funds?
+- [x] Gujarati NRIs in the UK: Mutual Funds in India, Tax in Both Countries
+- [x] Gujarati NRIs in Canada: Can You Invest in Indian Mutual Funds?
 - [ ] Gujarati NRIs in Australia and New Zealand: The Indian Mutual Fund Guide
 - [ ] Sending Money Home to Gujarat: NRE vs NRO for Investing
 - [x] Inheriting Mutual Funds From Parents in Gujarat: The Transmission Process, Step by Step

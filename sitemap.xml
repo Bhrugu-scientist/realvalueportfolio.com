@@ -972,4 +972,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://realvalueportfolio.com/blog/gujarati-nris-uk-mutual-funds-tax.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://realvalueportfolio.com/blog/nri-canada-invest-indian-mutual-funds.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
