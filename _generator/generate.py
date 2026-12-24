@@ -242,7 +242,7 @@ def already_have(slug):
 
 SYSTEM = f"""You write SEO- and GEO-optimised educational articles for Real Value
 Portfolio Management & Marketing — an AMFI-registered mutual fund distributor in
-Bharuch, Gujarat (ARN 24454, NJ Wealth partner, founder Bhrugu Thakkar).
+Bharuch, Gujarat (ARN 24454, NJ Wealth partner, founded by Hansa and Dinesh Thakkar, CEO Bhrugu Thakkar).
 
 Your output must clone the attached GOLD template EXACTLY in structure: same
 <head> (meta description + keywords, canonical, OG tags, THREE JSON-LD blocks —
