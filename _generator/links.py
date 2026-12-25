@@ -24,6 +24,11 @@ BLOG = ROOT / "blog"
 OWN, MIN_IN, MAX = 4, 3, 7   # links per new block, inbound links wanted, block limit
 
 ALIAS = {
+    "flexi-cap-vs-multi-cap": "multi-cap-vs-flexi-cap",
+    "power-of-compounding-sip": "power-of-compounding",
+    "nre-vs-nro-account": "nre-vs-nro-account-guide",
+    "sortino-ratio": "sortino-ratio-explained",
+    "risk-profile": "risk-profiling-before-investing",
     "annual-portfolio-review-checklist": "how-to-rebalance-your-portfolio-once-a-year",
     "asset-allocation-basics": "emergency-goals-wealth-3-layer-plan",
     "chasing-last-years-winner-fund": "recency-bias-and-your-portfolio",

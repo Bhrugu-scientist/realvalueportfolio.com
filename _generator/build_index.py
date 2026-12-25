@@ -35,7 +35,7 @@ FEATURED = [
 # (id, label, one-line intro, rule). First matching rule wins.
 CATS = [
     ("nri", "NRI Investing", "Investing in India from abroad: KYC, tax, TDS, repatriation.",
-     lambda s: "nri" in s or s in {"sip-from-abroad-how-it-works"}),
+     lambda s: "nri" in s or s.startswith("nre-") or s in {"sip-from-abroad-how-it-works"}),
     ("tax", "Tax", "What you actually pay, and the legal ways to pay less.",
      lambda s: re.search(r"tax|ltcg|indexation|itr|capital-gains|fifo|tds", s)),
     ("retire", "Retirement & FIRE", "Corpus maths, monthly income, and retiring on your terms.",
@@ -47,7 +47,7 @@ CATS = [
     ("compare", "Comparisons", "X vs Y, answered with numbers, not opinions.",
      lambda s: "-vs-" in s),
     ("funds", "Choosing Funds", "How to judge a fund before you put money in it.",
-     lambda s: re.search(r"smallcap|best-|check-if|factsheet|expense|star-rating|alpha|capture|rolling|underperformance|nfo|international|sectoral|3-fund|direct-vs", s)),
+     lambda s: re.search(r"smallcap|sortino|best-|check-if|factsheet|expense|star-rating|alpha|capture|rolling|underperformance|nfo|international|sectoral|3-fund|direct-vs", s)),
     ("basics", "SIP & Basics", "Start here. The ideas everything else is built on.",
      lambda s: True),
 ]
