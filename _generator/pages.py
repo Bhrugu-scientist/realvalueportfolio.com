@@ -279,10 +279,10 @@ PAGES = [
   "slug": "mutual-fund-distributor-vadodara",
   "crumb": "Mutual Fund Distributor for Vadodara",
   "place": "Vadodara, Gujarat, India",
-  "title": "Mutual Fund Distributor for Vadodara | SIP &amp; Retirement Planning | Real Value (ARN 24454)",
-  "og": "Mutual Fund Distributor for Vadodara | Real Value",
+  "title": "Mutual Fund Distributor in Vadodara: SIP &amp; Retirement | Real Value",
+  "og": "Mutual Fund Distributor in Vadodara | Real Value",
   "desc": "Mutual fund distributor serving Vadodara families from Bharuch (ARN 24454, since 1994). SIP planning, portfolio review, retirement income and NRI investing, in person or fully online. Free review on WhatsApp.",
-  "h1": "Mutual Fund Distributor for Vadodara",
+  "h1": "Mutual Fund Distributor in Vadodara, Served From Bharuch",
   "lede": "Real Value works with Vadodara families from our office in Bharuch: salaried professionals, PSU and private-sector employees, retired parents and business owners. You can meet us in person or do the whole thing online.",
   "areas": [("City", "Vadodara"), ("City", "Bharuch"), ("City", "Anand"), ("City", "Karjan")],
   "wa": "Hi, I'm in Vadodara and I'd like a free mutual fund portfolio review.",
@@ -297,6 +297,17 @@ PAGES = [
 
 """ + PROCESS + """
 
+  <h2>How to check any mutual fund distributor in Vadodara</h2>
+  <p>Whoever you choose, these four checks take about ten minutes. Here are our own answers.</p>
+  <table class="tbl">
+    <tr><th>Check</th><th>How</th><th>Real Value</th></tr>
+    <tr><td>Registration</td><td>Search the ARN on AMFI's “Locate a Mutual Fund Distributor”</td><td>ARN 24454</td></tr>
+    <tr><td>Track record</td><td>Ask which market crashes they have been through with clients</td><td>Since 1994: 2000, 2008, 2020</td></tr>
+    <tr><td>How they're paid</td><td>Ask directly</td><td>Commission from fund houses on regular plans</td></tr>
+    <tr><td>Where they sit</td><td>Ask who you'll meet, and where</td><td>Bharuch office; Vadodara clients by call, WhatsApp or a visit</td></tr>
+  </table>
+  <p>To see how firms across the state compare on AMFI's data, read <a href="/mutual-fund-distributors-gujarat-compared.html">mutual fund distributors in Gujarat compared</a>.</p>
+
   <h2>Working with us from Vadodara</h2>
   <p>Our office is in Bharuch, on the way between Vadodara and Surat. Most Vadodara clients do the first meeting on a video call and the rest over WhatsApp. If you'd rather sit across a table, come to College Road.</p>""",
   "faq": [
@@ -305,16 +316,16 @@ PAGES = [
    ("I'm retiring soon. Can mutual funds give me a monthly income?", "A systematic withdrawal plan (SWP) can pay you a fixed amount every month from a mutual fund. Whether it suits you depends on your corpus, other income and risk. We compare it with FDs and other options for your case."),
    ("Is the review free?", "Yes, no fee and no obligation."),
   ],
-  "next": '<a href="/mutual-fund-distributor-bharuch.html">Our Bharuch office</a> · <a href="/blog/how-to-never-run-out-of-money-in-retirement.html">Making retirement money last</a> · <a href="/mutual-fund-distributor-gujarat.html">Across Gujarat</a>',
+  "next": '<a href="/blog/vadodara-salaried-families-1-crore-corpus-75000-salary.html">₹1 crore on a ₹75,000 salary in Vadodara</a> · <a href="/mutual-fund-distributor-bharuch.html">Our Bharuch office</a> · <a href="/blog/how-to-never-run-out-of-money-in-retirement.html">Making retirement money last</a> · <a href="/mutual-fund-distributor-gujarat.html">Across Gujarat</a>',
  },
  {
   "slug": "mutual-fund-distributor-surat",
   "crumb": "Mutual Fund Distributor for Surat",
   "place": "Surat, Gujarat, India",
-  "title": "Mutual Fund Distributor for Surat | Business Surplus &amp; SIP Planning | Real Value (ARN 24454)",
-  "og": "Mutual Fund Distributor for Surat | Real Value",
+  "title": "Mutual Fund Distributor in Surat: Business Surplus &amp; SIP | Real Value",
+  "og": "Mutual Fund Distributor in Surat | Real Value",
   "desc": "Mutual fund distributor serving Surat business families and professionals from Bharuch (ARN 24454, since 1994). Business surplus, SIPs, family wealth and NRI investing. Free review on WhatsApp.",
-  "h1": "Mutual Fund Distributor for Surat",
+  "h1": "Mutual Fund Distributor in Surat, Served From Bharuch",
   "lede": "Surat runs on business: textiles, diamonds, trading, manufacturing. Real Value works with Surat families from our Bharuch office, mostly on two questions: where should business surplus sit, and how do we build family wealth outside the business?",
   "areas": [("City", "Surat"), ("City", "Bharuch"), ("City", "Navsari"), ("City", "Kim")],
   "wa": "Hi, I'm in Surat and I'd like a free mutual fund portfolio review.",
@@ -330,6 +341,17 @@ PAGES = [
 
 """ + PROCESS + """
 
+  <h2>How to check any mutual fund distributor in Surat</h2>
+  <p>Whoever you choose, these four checks take about ten minutes. Here are our own answers.</p>
+  <table class="tbl">
+    <tr><th>Check</th><th>How</th><th>Real Value</th></tr>
+    <tr><td>Registration</td><td>Search the ARN on AMFI's “Locate a Mutual Fund Distributor”</td><td>ARN 24454</td></tr>
+    <tr><td>Track record</td><td>Ask which market crashes they have been through with clients</td><td>Since 1994: 2000, 2008, 2020</td></tr>
+    <tr><td>How they're paid</td><td>Ask directly</td><td>Commission from fund houses on regular plans</td></tr>
+    <tr><td>Where they sit</td><td>Ask who you'll meet, and where</td><td>Bharuch office; Surat clients by call, WhatsApp or a visit</td></tr>
+  </table>
+  <p>To see how firms across the state compare on AMFI's data, read <a href="/mutual-fund-distributors-gujarat-compared.html">mutual fund distributors in Gujarat compared</a>.</p>
+
   <h2>Working with us from Surat</h2>
   <p>Our office is in Bharuch. Surat clients usually do the first conversation on a call, share statements on WhatsApp, and visit College Road if they want to meet in person.</p>""",
   "faq": [
@@ -338,7 +360,7 @@ PAGES = [
    ("Should I invest in gold or mutual funds?", "Both can have a place. We look at how much of your wealth is already in gold and property before suggesting anything, and we don't recommend specific schemes on this page."),
    ("Is the review free?", "Yes, no fee and no obligation."),
   ],
-  "next": '<a href="/mutual-fund-distributor-bharuch.html">Our Bharuch office</a> · <a href="/blog/hni-wealth-management-gujarat.html">Wealth management in Gujarat</a> · <a href="/mutual-fund-distributor-gujarat.html">Across Gujarat</a>',
+  "next": '<a href="/blog/surat-business-owners-park-surplus-cash-3-to-12-months.html">Where Surat businesses can park surplus cash</a> · <a href="/mutual-fund-distributor-bharuch.html">Our Bharuch office</a> · <a href="/blog/hni-wealth-management-gujarat.html">Wealth management in Gujarat</a> · <a href="/mutual-fund-distributor-gujarat.html">Across Gujarat</a>',
  },
  {
   "slug": "mutual-fund-distributor-gujarat",

@@ -101,6 +101,8 @@ def card(a, cls="card"):
 
 
 def build():
+    import links
+    links.run()   # repair dead links, add "Read next" blocks
     arts = load()
     by = {a["slug"]: a for a in arts}
     feat = [by[s] for s in FEATURED if s in by]

@@ -268,7 +268,8 @@ Hard rules:
   Surat, Ahmedabad; GIDC salaries, business families, NRI relatives abroad).
 - Always keep the exact .disc disclaimer text (market-risk + ARN 24454).
 - Indian context, INR, plain clear English. Genuinely useful, non-thin content
-  (~700-1000 words). Link to 1-2 sibling articles by relative /blog/ path if natural.
+  (~700-1000 words). Do not link to other articles: a "Read next" block with real
+  links is added automatically, and invented links lead nowhere.
 - Return valid, complete, self-contained HTML — no markdown, no code fences.
 - In visible text, write quotation marks as curly quotes (“ ” ‘ ’), never a
   straight double quote. The html field must run all the way to </html>.
@@ -288,7 +289,8 @@ def generate(title, attempts=2):
 
 
 def _generate_once(title):
-    gold = strip_og_meta(GOLD.read_text(encoding="utf-8"))
+    import links
+    gold = links.BLOCK.sub("\n", strip_og_meta(GOLD.read_text(encoding="utf-8")))
     # Raw json_schema → use messages.create + json.loads(content text). (parse()
     # populates parsed_output only when given output_format=<type>, not a schema.)
     msg = get_client().messages.create(
