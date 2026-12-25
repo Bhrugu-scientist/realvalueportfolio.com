@@ -342,10 +342,10 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Gujarati NRIs in the US: Investing Back Home Without Breaking FATCA Rules
 - [x] Gujarati NRIs in the UK: Mutual Funds in India, Tax in Both Countries
 - [x] Gujarati NRIs in Canada: Can You Invest in Indian Mutual Funds?
-- [ ] Gujarati NRIs in Australia and New Zealand: The Indian Mutual Fund Guide
+- [x] Gujarati NRIs in Australia and New Zealand: The Indian Mutual Fund Guide
 - [x] Sending Money Home to Gujarat: NRE vs NRO for Investing
 - [x] Inheriting Mutual Funds From Parents in Gujarat: The Transmission Process, Step by Step
-- [ ] Retiring at 50 in Gujarat: How Big the Corpus Must Be
+- [x] Retiring at 50 in Gujarat: How Big the Corpus Must Be
 - [ ] Planning a Daughter's Wedding in Gujarat: The Real Cost and the Monthly SIP
 - [ ] SIP Meaning in Simple Words: What Actually Happens to Your ₹5,000 Every Month
 - [ ] How SIP Works, Step by Step: From Your Bank Account to Fund Units (With Real NAV Example)
