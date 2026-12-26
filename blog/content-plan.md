@@ -346,8 +346,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Sending Money Home to Gujarat: NRE vs NRO for Investing
 - [x] Inheriting Mutual Funds From Parents in Gujarat: The Transmission Process, Step by Step
 - [x] Retiring at 50 in Gujarat: How Big the Corpus Must Be
-- [ ] Planning a Daughter's Wedding in Gujarat: The Real Cost and the Monthly SIP
-- [ ] SIP Meaning in Simple Words: What Actually Happens to Your ₹5,000 Every Month
+- [x] Planning a Daughter's Wedding in Gujarat: The Real Cost and the Monthly SIP
+- [x] SIP Meaning in Simple Words: What Actually Happens to Your ₹5,000 Every Month
 - [ ] How SIP Works, Step by Step: From Your Bank Account to Fund Units (With Real NAV Example)
 - [ ] Real Estate Investing in India: The Real Return After Stamp Duty, Brokerage and Vacancy
 - [ ] FD vs SIP for 5 Years: The After-Tax Answer at the 20% and 30% Slab
