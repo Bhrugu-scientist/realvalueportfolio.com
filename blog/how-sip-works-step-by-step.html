@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#1a6645"/>
+<title>How SIP Works, Step by Step: Bank Account to Fund Units | Real Value</title>
+<meta name="description" content="How does a SIP actually move money from your bank to mutual fund units? Step-by-step mechanics with a real NAV allotment example. AMFI-registered MFD, ARN 24454."/>
+<meta name="keywords" content="how sip works, sip step by step, how is nav calculated for sip, sip units allotment, sip mandate process"/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<link rel="canonical" href="https://realvalueportfolio.com/blog/how-sip-works-step-by-step.html"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="How SIP Works, Step by Step: Bank Account to Fund Units"/>
+<meta property="og:description" content="The full mechanical journey of your SIP money, from mandate to NAV to units in your folio — with a real worked example."/>
+<meta property="og:url" content="https://realvalueportfolio.com/blog/how-sip-works-step-by-step.html"/>
+<meta property="og:image" content="https://realvalueportfolio.com/blog/og/how-sip-works-step-by-step.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://realvalueportfolio.com/blog/og/how-sip-works-step-by-step.png"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How SIP Works, Step by Step: From Your Bank Account to Fund Units (With Real NAV Example)","author":{"@type":"Person","name":"Bhrugu Thakkar","url":"https://realvalueportfolio.com/team.html"},"publisher":{"@type":"Organization","name":"Real Value Portfolio Management & Marketing"},"datePublished":"2026-12-27","dateModified":"2026-12-27","mainEntityOfPage":"https://realvalueportfolio.com/blog/how-sip-works-step-by-step.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What NAV is used for a SIP instalment?","acceptedAnswer":{"@type":"Answer","text":"For most equity and hybrid funds, if your money reaches the fund by the cut-off time (usually 3 PM) on the SIP date, you get that day's NAV. If it reaches after cut-off, or the SIP date is a non-business day, you get the next business day's NAV."}},{"@type":"Question","name":"Why do I get a different number of units every SIP instalment?","acceptedAnswer":{"@type":"Answer","text":"Your SIP amount is fixed, say ₹5,000, but the NAV changes daily with the market. Units allotted = amount divided by that day's NAV. A lower NAV buys more units, a higher NAV buys fewer units — this is exactly how rupee cost averaging works."}},{"@type":"Question","name":"What happens if my SIP bank debit fails?","acceptedAnswer":{"@type":"Answer","text":"If the auto-debit fails due to insufficient balance or a mandate issue, that instalment is simply skipped — no units are allotted and usually no penalty is charged by the fund, though your bank may charge a bounce fee. Your next instalment continues as scheduled."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realvalueportfolio.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realvalueportfolio.com/blog.html"},{"@type":"ListItem","position":3,"name":"How SIP Works Step by Step","item":"https://realvalueportfolio.com/blog/how-sip-works-step-by-step.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+</head>
+<body data-slug="how-sip-works-step-by-step">
+<div class="wrap">
+  <nav class="bc"><a href="/">Real Value</a> › <a href="/blog.html">Blog</a> › How SIP Works Step by Step</nav>
+  <h1>How SIP Works, Step by Step: From Your Bank Account to Fund Units (With Real NAV Example)</h1>
+  <div class="meta">By Bhrugu Thakkar · Real Value (ARN 24454) · December 2026 · 7 min read</div>
+
+  <div class="answer"><strong>Short answer:</strong> On your SIP date, money leaves your bank via an auto-debit mandate, reaches the fund, and gets converted into units using that day's NAV (amount ÷ NAV = units). The whole cycle — debit to units credited in your folio — usually takes 1–3 business days.</div>
+
+  <p>Most SIP investors in Bharuch and Ankleshwar set up the mandate once and never think about it again — which is exactly the point of a SIP. But understanding the mechanics underneath helps you make sense of why your unit count looks odd some months, why a bounced EMI-day debit isn't a disaster, and why the whole system is built to remove your emotions from the decision.</p>
+
+  <h2>The five steps, in order</h2>
+  <table class="tbl">
+    <tr><th>Step</th><th>What happens</th><th>Typical timing</th></tr>
+    <tr><td>1. Mandate trigger</td><td>Your bank's e-mandate (NACH) auto-debits the fixed SIP amount on the chosen date</td><td>SIP date, early morning</td></tr>
+    <tr><td>2. Funds transfer</td><td>Money moves from your bank to the mutual fund's collection account via the registrar (CAMS/KFintech)</td><td>Same day to next day</td></tr>
+    <tr><td>3. NAV applicability check</td><td>Registrar checks if funds were realised before the day's cut-off (usually 3 PM)</td><td>Same business day</td></tr>
+    <tr><td>4. Unit allotment</td><td>Units = SIP amount ÷ applicable NAV, calculated to 3 decimal places</td><td>End of that business day</td></tr>
+    <tr><td>5. Folio update & statement</td><td>Units credited to your folio; CAS/email statement reflects the new holding</td><td>Next 1–2 business days</td></tr>
+  </table>
+
+  <h2>Worked example: ₹5,000 SIP across three months</h2>
+  <p>Say Priya from Vadodara runs a ₹5,000 monthly SIP on the 5th of every month. Here's how the (illustrative) NAV movement changes her unit allotment:</p>
+  <table class="tbl">
+    <tr><th>Month</th><th>SIP amount</th><th>NAV (assumed)</th><th>Units allotted</th></tr>
+    <tr><td>Month 1</td><td>₹5,000</td><td>₹50.00</td><td>100.000</td></tr>
+    <tr><td>Month 2</td><td>₹5,000</td><td>₹45.00</td><td>111.111</td></tr>
+    <tr><td>Month 3</td><td>₹5,000</td><td>₹55.00</td><td>90.909</td></tr>
+  </table>
+  <p>Total invested over 3 months: ₹15,000. Total units: 100.000 + 111.111 + 90.909 = 302.020. Her average cost per unit = ₹15,000 ÷ 302.020 = ₹49.67 — lower than the simple average of the three NAVs (₹50), because more units were bought when the NAV dipped in Month 2. That's rupee cost averaging happening mechanically, not by any decision she made.</p>
+
+  <h2>Why the cut-off time matters</h2>
+  <p>SEBI rules link the “applicable NAV” to when cleared funds reach the fund house, not when you initiated the debit:</p>
+  <ul>
+    <li>Funds realised before the cut-off (commonly 3 PM for most open-ended schemes) → that day's NAV applies</li>
+    <li>Funds realised after cut-off, or on a non-business day → next business day's NAV applies</li>
+    <li>If your SIP date falls on a bank holiday, the debit usually shifts to the next working day automatically</li>
+  </ul>
+  <p>This is why two people with the same SIP date can occasionally see slightly different NAVs applied — bank processing speed varies.</p>
+
+  <h2>What if the debit fails?</h2>
+  <p>If your bank balance is short on the SIP date, the mandate simply fails for that cycle. No units get allotted, no interest or penalty accrues from the fund side (though your bank may charge a bounce fee, typically ₹100–₹500 depending on the bank). Your SIP resumes normally the next month — it doesn't cancel the mandate unless multiple consecutive instalments fail, depending on your bank's and the registrar's policy.</p>
+
+  <h2>The paper trail you should actually check</h2>
+  <ul>
+    <li><strong>Mandate confirmation</strong> — sent once when you set up the SIP, confirms the NACH registration with your bank</li>
+    <li><strong>Allotment SMS/email</strong> — sent after each instalment, showing units allotted and NAV used</li>
+    <li><strong>Consolidated Account Statement (CAS)</strong> — sent monthly by CAMS/KFintech or NSDL/CDSL, showing your full folio across all AMCs</li>
+  </ul>
+  <p>If your CAS unit count doesn't match the sum of your allotment emails, that's worth flagging immediately — not waiting till year-end.</p>
+
+  <h2>The takeaway</h2>
+  <p>A SIP isn't one event — it's a five-step pipeline that runs quietly every month, converting a fixed rupee amount into a variable number of units depending on the market's mood that day. You don't need to track the NAV daily. You just need to confirm, once a year, that the mandate is active, the amount matches your goal, and the folio statement adds up.</p>
+
+  <div class="cta">
+    <div style="font-size:20px;font-weight:700;">Want your SIP structure reviewed end to end?</div>
+    <div style="opacity:.8;margin-top:6px;">We'll check your mandates, folios, and whether your SIP amounts still match your goals.</div>
+    <a href="https://realvalueportfolio.com/#contact">Book a Free Review</a>
+  </div>
+
+  <!--rel--><nav class="rel" aria-label="Read next"><h2>Read next</h2><ul><li><a href="/blog/what-is-a-sip-and-how-does-it-actually-work.html">What is a SIP and How Does It Actually Work?</a></li><li><a href="/blog/sip-meaning-in-simple-words.html">SIP Meaning in Simple Words: What Actually Happens to Your ₹5,000 Every Month</a></li><li><a href="/blog/how-to-start-sip-online-step-by-step.html">How to Start a SIP Online, Step by Step (KYC to First Instalment)</a></li><li><a href="/blog/consolidated-account-statement-cas.html">What Is a Consolidated Account Statement (CAS)?</a></li></ul></nav><!--/rel-->
+
+  <div class="share"><span>Share:</span>
+    <a id="sh-wa" target="_blank" rel="noopener">WhatsApp</a>
+    <a id="sh-tw" target="_blank" rel="noopener">X</a>
+    <a id="sh-li" target="_blank" rel="noopener">LinkedIn</a>
+    <button id="sh-cp">Copy link</button></div>
+
+  <div id="rv-comments"></div>
+  <div class="disc">Mutual fund investments are subject to market risks. Read all scheme related documents carefully. Educational content, not personalised advice. Real Value — AMFI Registered Mutual Fund Distributor, ARN 24454.</div>
+</div>
+<script src="share.js"></script>
+<script src="comments.js"></script>
+<script src="/rv-site.js" defer></script>
+</body>
+</html>
