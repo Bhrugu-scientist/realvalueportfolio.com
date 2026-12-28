@@ -350,8 +350,8 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] SIP Meaning in Simple Words: What Actually Happens to Your ₹5,000 Every Month
 - [x] How SIP Works, Step by Step: From Your Bank Account to Fund Units (With Real NAV Example)
 - [x] Real Estate Investing in India: The Real Return After Stamp Duty, Brokerage and Vacancy
-- [ ] FD vs SIP for 5 Years: The After-Tax Answer at the 20% and 30% Slab
-- [ ] Mutual Fund Blogs Worth Reading in India: How to Spot Honest Advice From Sales Content
+- [x] FD vs SIP for 5 Years: The After-Tax Answer at the 20% and 30% Slab
+- [x] Mutual Fund Blogs Worth Reading in India: How to Spot Honest Advice From Sales Content
 
 ### 11b. Gujarat money (local authority)
 - [ ] Dhanteras Gold or a Diwali SIP? What ₹50,000 Became Over 10 Years
