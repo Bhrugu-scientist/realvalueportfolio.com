@@ -1015,6 +1015,7 @@ def main():
         if loc not in sm:
             sm = sm.replace("</urlset>", f"  <url>\n    <loc>{loc}</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n  </url>\n</urlset>", 1)
     (ROOT / "sitemap.xml").write_text(sm)
+    __import__("sitemap_dates").stamp()
 
 
 if __name__ == "__main__":

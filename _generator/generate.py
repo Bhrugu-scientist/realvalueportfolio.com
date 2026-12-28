@@ -398,6 +398,9 @@ def main():
             print(f"published: {slug}  ({title})")
         except Exception as e:  # noqa: BLE001 — keep the run alive
             print(f"error on '{title}': {e}", file=sys.stderr)
+    if published:
+        import sitemap_dates
+        sitemap_dates.stamp()
     print(f"done: {published} article(s)")
     if published == 0:
         sys.exit(1)  # nothing shipped → let the workflow surface it
