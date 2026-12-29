@@ -354,7 +354,7 @@ Gujarat examples wherever natural. Never "advisor" for Real Value. No scheme/AMC
 - [x] Mutual Fund Blogs Worth Reading in India: How to Spot Honest Advice From Sales Content
 
 ### 11b. Gujarat money (local authority)
-- [ ] Dhanteras Gold or a Diwali SIP? What ₹50,000 Became Over 10 Years
+- [x] Dhanteras Gold or a Diwali SIP? What ₹50,000 Became Over 10 Years
 - [hand] How Gujarat Invests: What AMFI Data Shows About Mutual Fund Money in the State
 
 ### 11c. Hisaab tie-ins (pair with the YouTube episode, embed the video)
@@ -366,7 +366,7 @@ Written by hand from the episode's verified data, NOT by the generator (marked [
 - [hand] Real Return Explained: The One Number That Decides If Your Money Is Growing
 
 ### 11d. High-intent planning (people ready to act)
-- [ ] ₹10,000 SIP for 15 Years: What You Get at 10%, 12% and 14%, After Tax
+- [x] ₹10,000 SIP for 15 Years: What You Get at 10%, 12% and 14%, After Tax
 - [ ] ₹25,000 SIP for 20 Years: The Honest Corpus Range
 - [ ] ₹1 Crore in 10 Years: The Monthly SIP You Actually Need
 - [ ] ₹50 Lakh Lumpsum: How to Deploy It Without Timing the Market
