@@ -40,3 +40,6 @@ ul,ol{margin:0 0 18px 22px;}li{margin-bottom:8px;}
 .rel a{display:block;padding:13px 0;font-weight:600;text-decoration:none;}
 .rel a:hover{text-decoration:underline;}
 p a,li a,td a{color:var(--green);}
+.amounts{font-size:15px;line-height:2;color:var(--muted);}
+.amounts a{white-space:nowrap;}
+h3{font-size:19px;font-weight:700;margin:24px 0 8px;}

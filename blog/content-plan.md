@@ -369,11 +369,11 @@ Written by hand from the episode's verified data, NOT by the generator (marked [
 - [x] ₹10,000 SIP for 15 Years: What You Get at 10%, 12% and 14%, After Tax
 - [ ] ₹25,000 SIP for 20 Years: The Honest Corpus Range
 - [ ] ₹1 Crore in 10 Years: The Monthly SIP You Actually Need
-- [ ] ₹50 Lakh Lumpsum: How to Deploy It Without Timing the Market
+- [hand] ₹50 Lakh Lumpsum: How to Deploy It Without Timing the Market
 - [ ] Child's Education in 15 Years: Engineering, Medical and Abroad Costs, Inflated
 - [ ] Home Down Payment in 5 Years: SIP, RD or FD?
 - [ ] Monthly Income for Parents From ₹50 Lakh: SWP vs FD vs Senior Citizen Scheme
-- [ ] Bonus or Windfall of ₹5 Lakh: The Order in Which to Use It
+- [hand] Bonus or Windfall of ₹5 Lakh: The Order in Which to Use It
 - [ ] Should You Prepay Your Home Loan or Start a SIP?
 - [ ] Health Emergency Fund for Parents: How Much and Where
 
@@ -392,3 +392,10 @@ Written by hand from the episode's verified data, NOT by the generator (marked [
 - [ ] What Is Sharpe Ratio, in Plain Words?
 - [ ] What Is a Benchmark and Why Your Fund Is Judged Against It
 - [ ] What Is SIP Pause and When Should You Use It?
+- [hand] How to Invest ₹1 Lakh in 2027: What to Do First, Second and Third
+- [hand] How to Invest ₹2 Lakh in 2027: Half for Safety, Half for Growth
+- [hand] How to Invest ₹5 Lakh in 2027: Three Splits for Three Goals
+- [hand] How to Invest ₹15 Lakh in 2027: Prepay the Home Loan or Invest?
+- [hand] How to Invest ₹20 Lakh in 2027: Build It, Balance It, Save the Tax
+- [hand] How to Invest ₹25 Lakh in 2027: Monthly Income Without Running Out
+- [hand] How to Invest ₹2 Crore in 2027: Four Buckets, Two Names, One Will
